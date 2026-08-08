@@ -1,0 +1,1909 @@
+target,model,feature,effect_value,importance,rank
+persistence,ridge,categorical__CNT_Costa Rica,0.3861140202294523,0.3861140202294523,1
+persistence,ridge,categorical__CNT_Colombia,0.3447133522331388,0.3447133522331388,2
+persistence,ridge,categorical__CNT_Mexico,0.33369166665952027,0.33369166665952027,3
+persistence,ridge,categorical__CNT_Peru,0.3030942073946707,0.3030942073946707,4
+persistence,ridge,categorical__CNT_Chile,0.23409026242456685,0.23409026242456685,5
+persistence,ridge,categorical__CNT_Portugal,0.23090160113638203,0.23090160113638203,6
+persistence,ridge,categorical__CNT_Australia,-0.20871953087570436,0.20871953087570436,7
+persistence,ridge,categorical__CNT_Hong Kong (China),-0.2063399362943566,0.2063399362943566,8
+persistence,ridge,categorical__CNT_Türkiye,0.20583994051473595,0.20583994051473595,9
+persistence,ridge,categorical__CNT_Poland,-0.201187890636167,0.201187890636167,10
+persistence,ridge,categorical__CNT_Slovenia,-0.19881217432809903,0.19881217432809903,11
+persistence,ridge,categorical__CNT_Norway,-0.19555435882903094,0.19555435882903094,12
+persistence,ridge,categorical__CNT_Jamaica,0.1954733197312195,0.1954733197312195,13
+persistence,ridge,categorical__CNT_Latvia,-0.192035412895349,0.192035412895349,14
+persistence,ridge,categorical__CNT_Slovak Republic,-0.18413012368730236,0.18413012368730236,15
+persistence,ridge,categorical__CNT_New Zealand,-0.1812577425566584,0.1812577425566584,16
+persistence,ridge,categorical__CNT_Singapore,-0.1774347351650328,0.1774347351650328,17
+persistence,ridge,categorical__CNT_Czech Republic,-0.16793699089548425,0.16793699089548425,18
+persistence,ridge,categorical__CNT_Romania,0.16629400882407006,0.16629400882407006,19
+persistence,ridge,categorical__CNT_Netherlands,-0.16608734335995565,0.16608734335995565,20
+persistence,ridge,categorical__CNT_Lithuania,-0.16169373823094546,0.16169373823094546,21
+persistence,ridge,categorical__CNT_Estonia,-0.1439262102493732,0.1439262102493732,22
+persistence,ridge,categorical__IC180Q02JA_Strongly agree,0.14228585163547897,0.14228585163547897,23
+persistence,ridge,categorical__ST322Q07JA_Not applicable,0.14222878719439686,0.14222878719439686,24
+persistence,ridge,categorical__ST322Q07JA_Never or almost never,0.1375904466495486,0.1375904466495486,25
+persistence,ridge,categorical__CNT_Uruguay,0.12758296998199797,0.12758296998199797,26
+persistence,ridge,categorical__CNT_United Kingdom,-0.12558648693178198,0.12558648693178198,27
+persistence,ridge,categorical__IC174Q08JA_Every day or almost every day,0.12111561964173159,0.12111561964173159,28
+persistence,ridge,categorical__CNT_Austria,0.12057507116270808,0.12057507116270808,29
+persistence,ridge,categorical__CNT_Denmark,-0.11719625242517585,0.11719625242517585,30
+persistence,ridge,categorical__ST322Q07JA_All or almost all of the time,-0.10934543270244007,0.10934543270244007,31
+persistence,ridge,categorical__IC180Q03JA_Strongly agree,0.10393511019096512,0.10393511019096512,32
+persistence,ridge,categorical__CNT_Ukrainian regions (18 of 27),-0.10093161624640518,0.10093161624640518,33
+persistence,ridge,categorical__IC182Q01JA_Strongly agree,0.09923078087689298,0.09923078087689298,34
+persistence,ridge,categorical__CNT_Republic of Moldova,0.09704522489786853,0.09704522489786853,35
+persistence,ridge,categorical__ST322Q06JA_Never or almost never,0.09680856431765199,0.09680856431765199,36
+persistence,ridge,categorical__ST322Q07JA_More than half of the time,-0.09567736878540531,0.09567736878540531,37
+persistence,ridge,categorical__ST322Q06JA_More than half of the time,-0.09463933458161852,0.09463933458161852,38
+persistence,ridge,categorical__CNT_Macao (China),-0.09324468589379102,0.09324468589379102,39
+persistence,ridge,categorical__CNT_Iceland,0.09320975024931286,0.09320975024931286,40
+persistence,ridge,categorical__ST322Q06JA_Not applicable,0.09106227944262026,0.09106227944262026,41
+persistence,ridge,categorical__ST322Q01JA_Never or almost never,-0.09059634960263785,0.09059634960263785,42
+persistence,ridge,categorical__CNT_Korea,-0.08858377921800824,0.08858377921800824,43
+persistence,ridge,categorical__CNT_Belgium,-0.0883102967212992,0.0883102967212992,44
+persistence,ridge,categorical__IC180Q08JA_Strongly disagree,0.08639208183728998,0.08639208183728998,45
+persistence,ridge,categorical__CNT_Ireland,-0.08566948691005041,0.08566948691005041,46
+persistence,ridge,categorical__ST322Q01JA_All or almost all of the time,0.08421964554061588,0.08421964554061588,47
+persistence,ridge,categorical__IC180Q08JA_Strongly agree,-0.08373635416619045,0.08373635416619045,48
+persistence,ridge,categorical__IC174Q08JA_Never or almost never,-0.0832149809886632,0.0832149809886632,49
+persistence,ridge,categorical__IC176Q01JA_Every day or almost every day,0.08125157996765173,0.08125157996765173,50
+persistence,ridge,categorical__IC182Q03JA_Strongly agree,0.07597094271771881,0.07597094271771881,51
+persistence,ridge,categorical__CNT_Montenegro,0.07128777335493104,0.07128777335493104,52
+persistence,ridge,categorical__ST322Q02JA_All or almost all of the time,0.07015754482836219,0.07015754482836219,53
+persistence,ridge,categorical__CNT_Malta,-0.06966230463084784,0.06966230463084784,54
+persistence,ridge,categorical__IC176Q06JA_Every day or almost every day,0.06946995308277754,0.06946995308277754,55
+persistence,ridge,categorical__ST322Q07JA_About half of the time,-0.06892213211985698,0.06892213211985698,56
+persistence,ridge,categorical__CNT_Greece,0.06877045930165675,0.06877045930165675,57
+persistence,ridge,categorical__IC182Q01JA_Strongly disagree,-0.06871125222453721,0.06871125222453721,58
+persistence,ridge,categorical__IC180Q02JA_Disagree,-0.06855060857210947,0.06855060857210947,59
+persistence,ridge,categorical__IC180Q07JA_Strongly disagree,-0.06510219562638637,0.06510219562638637,60
+persistence,ridge,categorical__IC180Q02JA_Strongly disagree,-0.06290377046134409,0.06290377046134409,61
+persistence,ridge,categorical__ST322Q02JA_Less than half of the time,-0.06252719830919067,0.06252719830919067,62
+persistence,ridge,categorical__IC180Q03JA_Strongly disagree,-0.06107964083709683,0.06107964083709683,63
+persistence,ridge,categorical__IC179Q05JA_Strongly agree,0.059541569457021624,0.059541569457021624,64
+persistence,ridge,numeric__ESCS,0.057330069038174024,0.057330069038174024,65
+persistence,ridge,categorical__IC176Q06JA_Never or almost never,-0.05718470888041994,0.05718470888041994,66
+persistence,ridge,categorical__ST322Q01JA_Less than half of the time,-0.0563785872593406,0.0563785872593406,67
+persistence,ridge,categorical__ST322Q01JA_Not applicable,0.055153541198980464,0.055153541198980464,68
+persistence,ridge,categorical__ST004D01T_Male,0.054580913468233225,0.054580913468233225,69
+persistence,ridge,categorical__ST004D01T_Female,-0.05458091346818617,0.05458091346818617,70
+persistence,ridge,categorical__CNT_Brazil,0.052612387983385585,0.052612387983385585,71
+persistence,ridge,categorical__CNT_Germany,0.05045688435900122,0.05045688435900122,72
+persistence,ridge,categorical__IC179Q03JA_Strongly agree,0.04905340343803202,0.04905340343803202,73
+persistence,ridge,categorical__IC174Q08JA_About once or twice a year,-0.04878140752482829,0.04878140752482829,74
+persistence,ridge,categorical__CNT_Finland,0.048669261771358,0.048669261771358,75
+persistence,ridge,categorical__CNT_Chinese Taipei,0.048208342556117216,0.048208342556117216,76
+persistence,ridge,categorical__CNT_Italy,-0.04731988712570443,0.04731988712570443,77
+persistence,ridge,categorical__IC180Q07JA_Strongly agree,0.04670820394642427,0.04670820394642427,78
+persistence,ridge,categorical__IC174Q07JA_Every day or almost every day,0.0459182364730292,0.0459182364730292,79
+persistence,ridge,categorical__IC182Q01JA_Disagree,-0.045335169932229975,0.045335169932229975,80
+persistence,ridge,categorical__ST322Q06JA_All or almost all of the time,-0.04528623251455872,0.04528623251455872,81
+persistence,ridge,categorical__IC180Q03JA_Disagree,-0.045101855979214144,0.045101855979214144,82
+persistence,ridge,categorical__ST322Q04JA_All or almost all of the time,0.04439200996089724,0.04439200996089724,83
+persistence,ridge,categorical__IC182Q03JA_Strongly disagree,-0.042556770565320846,0.042556770565320846,84
+persistence,ridge,categorical__CNT_Serbia,0.0419353887434092,0.0419353887434092,85
+persistence,ridge,categorical__CNT_Croatia,-0.041837161837825744,0.041837161837825744,86
+persistence,ridge,categorical__IC176Q01JA_Never or almost never,-0.04149346314842674,0.04149346314842674,87
+persistence,ridge,categorical__IC174Q10JA_Every day or almost every day,-0.04099597689683344,0.04099597689683344,88
+persistence,ridge,categorical__IC182Q03JA_Disagree,-0.038101566609009534,0.038101566609009534,89
+persistence,ridge,categorical__ST322Q06JA_About half of the time,-0.037528722551090486,0.037528722551090486,90
+persistence,ridge,categorical__IC176Q08JA_Every day or almost every day,0.03711127034178491,0.03711127034178491,91
+persistence,ridge,categorical__IC176Q03JA_Every day or almost every day,0.03709022509488331,0.03709022509488331,92
+persistence,ridge,categorical__IC174Q01JA_Every day or almost every day,-0.036775208952303205,0.036775208952303205,93
+persistence,ridge,categorical__ST322Q02JA_About half of the time,-0.036208418187960195,0.036208418187960195,94
+persistence,ridge,numeric__weekday_gaming_level,-0.036146633993345056,0.036146633993345056,95
+persistence,ridge,categorical__IC176Q06JA_About once or twice a week,0.035391459426137105,0.035391459426137105,96
+persistence,ridge,numeric__weekend_gaming_level,-0.03464826556074329,0.03464826556074329,97
+persistence,ridge,categorical__IC176Q06JA_About once or twice a year,-0.03407739936703495,0.03407739936703495,98
+persistence,ridge,categorical__IC176Q02JA_About once or twice a year,-0.03287450502831934,0.03287450502831934,99
+persistence,ridge,categorical__IC174Q08JA_About once or twice a week,0.03238387945402553,0.03238387945402553,100
+persistence,ridge,categorical__ST250Q02JA_No,-0.031422560389731666,0.031422560389731666,101
+persistence,ridge,categorical__ST250Q02JA_Yes,0.03142256038965591,0.03142256038965591,102
+persistence,ridge,categorical__IC174Q01JA_About once or twice a week,0.031207424779110197,0.031207424779110197,103
+persistence,ridge,categorical__ST322Q01JA_More than half of the time,0.030634251384227235,0.030634251384227235,104
+persistence,ridge,categorical__ST322Q02JA_Not applicable,0.030546519204958312,0.030546519204958312,105
+persistence,ridge,categorical__IC179Q05JA_Strongly disagree,-0.03018402042529445,0.03018402042529445,106
+persistence,ridge,categorical__IC179Q03JA_Agree,-0.030115122714359174,0.030115122714359174,107
+persistence,ridge,categorical__IMMIG_Native student,-0.02943760851176789,0.02943760851176789,108
+persistence,ridge,categorical__IC174Q07JA_Never or almost never,-0.029276647987805625,0.029276647987805625,109
+persistence,ridge,categorical__IC176Q04JA_Never or almost never,0.02834729534297235,0.02834729534297235,110
+persistence,ridge,categorical__IC179Q05JA_Disagree,-0.028106730747844144,0.028106730747844144,111
+persistence,ridge,categorical__IC180Q07JA_Agree,0.026938455329849568,0.026938455329849568,112
+persistence,ridge,categorical__IC179Q06JA_Strongly agree,0.026814832215617035,0.026814832215617035,113
+persistence,ridge,categorical__IC179Q06JA_Disagree,-0.026172141650908032,0.026172141650908032,114
+persistence,ridge,categorical__ST322Q04JA_Less than half of the time,-0.025908714031342112,0.025908714031342112,115
+persistence,ridge,numeric__weekday_internet_entertainment_level,-0.02530773177341296,0.02530773177341296,116
+persistence,ridge,categorical__IC176Q02JA_Every day or almost every day,0.024745246218641496,0.024745246218641496,117
+persistence,ridge,categorical__IC176Q01JA_About once or twice a month,-0.023770491108664304,0.023770491108664304,118
+persistence,ridge,categorical__ST322Q04JA_About half of the time,-0.023406252399088764,0.023406252399088764,119
+persistence,ridge,categorical__IC176Q03JA_Never or almost never,-0.023402196051793438,0.023402196051793438,120
+persistence,ridge,categorical__ST322Q01JA_About half of the time,-0.023032501261785864,0.023032501261785864,121
+persistence,ridge,categorical__IC176Q03JA_About once or twice a year,-0.02254613968912047,0.02254613968912047,122
+persistence,ridge,numeric__weekend_internet_entertainment_level,-0.021541019748468043,0.021541019748468043,123
+persistence,ridge,categorical__IC174Q08JA_About once or twice a month,-0.02150311058213854,0.02150311058213854,124
+persistence,ridge,categorical__IMMIG_First-Generation student,0.021300416367663316,0.021300416367663316,125
+persistence,ridge,categorical__ST322Q02JA_Never or almost never,-0.02116731189183545,0.02116731189183545,126
+persistence,ridge,categorical__IC176Q01JA_About once or twice a year,-0.020732784119792232,0.020732784119792232,127
+persistence,ridge,categorical__IC182Q02JA_Disagree,-0.020375151939494827,0.020375151939494827,128
+persistence,ridge,categorical__IC179Q06JA_Strongly disagree,-0.020246552725474567,0.020246552725474567,129
+persistence,ridge,categorical__ST322Q03JA_Not applicable,-0.01961288862200747,0.01961288862200747,130
+persistence,ridge,categorical__IC179Q06JA_Agree,0.019603862160787338,0.019603862160787338,131
+persistence,ridge,categorical__IC174Q09JA_Every day or almost every day,-0.019570474224541744,0.019570474224541744,132
+persistence,ridge,categorical__ST322Q02JA_More than half of the time,0.01919886435572387,0.01919886435572387,133
+persistence,ridge,categorical__IC174Q09JA_Never or almost never,0.01873601648437515,0.01873601648437515,134
+persistence,ridge,categorical__IC174Q07JA_About once or twice a year,-0.018671340655819116,0.018671340655819116,135
+persistence,ridge,categorical__ST322Q03JA_About half of the time,0.01836186716759222,0.01836186716759222,136
+persistence,ridge,numeric__weekday_tutorials_level,0.018090738874669825,0.018090738874669825,137
+persistence,ridge,categorical__IC174Q10JA_About once or twice a month,0.018004522588261036,0.018004522588261036,138
+persistence,ridge,categorical__IC176Q08JA_Never or almost never,-0.017794272495990734,0.017794272495990734,139
+persistence,ridge,categorical__IC182Q02JA_Strongly agree,0.01752493230831872,0.01752493230831872,140
+persistence,ridge,numeric__GRADE,0.017391817979806424,0.017391817979806424,141
+persistence,ridge,categorical__IC179Q03JA_Disagree,-0.016708793482888736,0.016708793482888736,142
+persistence,ridge,categorical__IC176Q05JA_Every day or almost every day,0.01620599929800241,0.01620599929800241,143
+persistence,ridge,categorical__CNT_Bulgaria,0.016163466625693908,0.016163466625693908,144
+persistence,ridge,numeric__weekend_social_network_browsing_level,-0.016073536428843044,0.016073536428843044,145
+persistence,ridge,categorical__ST322Q04JA_Never or almost never,0.015898706725720878,0.015898706725720878,146
+persistence,ridge,categorical__IC179Q01JA_Strongly agree,0.015816624300725106,0.015816624300725106,147
+persistence,ridge,categorical__IC180Q08JA_Disagree,-0.015169989465020156,0.015169989465020156,148
+persistence,ridge,categorical__IC182Q01JA_Agree,0.014815641279773752,0.014815641279773752,149
+persistence,ridge,categorical__IC176Q03JA_About once or twice a week,0.014732006700772819,0.014732006700772819,150
+persistence,ridge,categorical__IC176Q08JA_About once or twice a year,-0.01451153579293246,0.01451153579293246,151
+persistence,ridge,categorical__CNT_Spain,-0.014352834070214773,0.014352834070214773,152
+persistence,ridge,categorical__IC176Q04JA_Every day or almost every day,-0.013650484145458084,0.013650484145458084,153
+persistence,ridge,numeric__weekday_practical_information_level,0.0136159018188463,0.0136159018188463,154
+persistence,ridge,categorical__IC176Q06JA_About once or twice a month,-0.013599304261589487,0.013599304261589487,155
+persistence,ridge,categorical__ST250Q04JA_Yes,0.0132985820462907,0.0132985820462907,156
+persistence,ridge,categorical__ST250Q04JA_No,-0.013298582046270789,0.013298582046270789,157
+persistence,ridge,categorical__IC174Q07JA_About once or twice a week,0.013210830947122382,0.013210830947122382,158
+persistence,ridge,categorical__IC179Q04JA_Strongly agree,0.0130103556722712,0.0130103556722712,159
+persistence,ridge,categorical__IC180Q08JA_Agree,0.012514261793778996,0.012514261793778996,160
+persistence,ridge,categorical__IC174Q09JA_About once or twice a week,0.012086844364349853,0.012086844364349853,161
+persistence,ridge,categorical__IC176Q07JA_Never or almost never,-0.01185370829249991,0.01185370829249991,162
+persistence,ridge,numeric__weekend_content_creation_level,-0.011626324103539304,0.011626324103539304,163
+persistence,ridge,categorical__IC174Q07JA_About once or twice a month,-0.011181078776411515,0.011181078776411515,164
+persistence,ridge,numeric__weekend_practical_information_level,0.011001276189742237,0.011001276189742237,165
+persistence,ridge,categorical__IC179Q04JA_Disagree,-0.010990059489078288,0.010990059489078288,166
+persistence,ridge,categorical__IC180Q02JA_Agree,-0.010831472601926937,0.010831472601926937,167
+persistence,ridge,categorical__IC174Q01JA_About once or twice a month,0.010533487979013555,0.010533487979013555,168
+persistence,ridge,categorical__ST322Q06JA_Less than half of the time,-0.010416554113044811,0.010416554113044811,169
+persistence,ridge,categorical__CNT_France,0.010085812705674992,0.010085812705674992,170
+persistence,ridge,categorical__IC174Q10JA_About once or twice a year,0.009303672429283207,0.009303672429283207,171
+persistence,ridge,categorical__IC174Q01JA_Never or almost never,-0.009182924015738376,0.009182924015738376,172
+persistence,ridge,categorical__IC174Q10JA_Never or almost never,0.009095820833530378,0.009095820833530378,173
+persistence,ridge,categorical__IC179Q01JA_Strongly disagree,-0.009012249987323378,0.009012249987323378,174
+persistence,ridge,categorical__IC176Q05JA_About once or twice a week,-0.008991988109097829,0.008991988109097829,175
+persistence,ridge,categorical__ST250Q05JA_Yes,0.008933559021893021,0.008933559021893021,176
+persistence,ridge,categorical__ST250Q05JA_No,-0.008933559021881397,0.008933559021881397,177
+persistence,ridge,categorical__IC176Q02JA_About once or twice a week,0.00885629019276529,0.00885629019276529,178
+persistence,ridge,categorical__ST322Q03JA_Less than half of the time,0.00880468367274238,0.00880468367274238,179
+persistence,ridge,categorical__IC176Q07JA_About once or twice a year,0.008573386020115134,0.008573386020115134,180
+persistence,ridge,categorical__IC180Q07JA_Disagree,-0.008544463649887094,0.008544463649887094,181
+persistence,ridge,categorical__ST322Q04JA_More than half of the time,-0.008449896104265917,0.008449896104265917,182
+persistence,ridge,categorical__IMMIG_Second-Generation student,0.008137192144133266,0.008137192144133266,183
+persistence,ridge,numeric__weekday_social_communication_level,-0.00802152792773686,0.00802152792773686,184
+persistence,ridge,categorical__ST322Q03JA_Never or almost never,-0.007909022456070235,0.007909022456070235,185
+persistence,ridge,categorical__CNT_Canada,0.007747664934067376,0.007747664934067376,186
+persistence,ridge,numeric__AGE,0.007598601646275765,0.007598601646275765,187
+persistence,ridge,numeric__weekday_content_creation_level,-0.007166689173498451,0.007166689173498451,188
+persistence,ridge,categorical__IC176Q04JA_About once or twice a week,-0.006318943303781233,0.006318943303781233,189
+persistence,ridge,categorical__ST322Q07JA_Less than half of the time,-0.005874300236448616,0.005874300236448616,190
+persistence,ridge,categorical__IC176Q03JA_About once or twice a month,-0.005873896054809738,0.005873896054809738,191
+persistence,ridge,categorical__IC174Q09JA_About once or twice a year,-0.0057316391479248765,0.0057316391479248765,192
+persistence,ridge,categorical__IC174Q09JA_About once or twice a month,-0.005520747476134192,0.005520747476134192,193
+persistence,ridge,categorical__IC176Q04JA_About once or twice a year,-0.005027656077396573,0.005027656077396573,194
+persistence,ridge,numeric__weekend_tutorials_level,-0.004891201761575058,0.004891201761575058,195
+persistence,ridge,categorical__IC176Q01JA_About once or twice a week,0.00474515840912033,0.00474515840912033,196
+persistence,ridge,categorical__IC182Q03JA_Agree,0.00468739445655793,0.00468739445655793,197
+persistence,ridge,categorical__IC174Q10JA_About once or twice a week,0.004591961045565348,0.004591961045565348,198
+persistence,ridge,categorical__IC179Q01JA_Agree,-0.0045424820320453035,0.0045424820320453035,199
+persistence,ridge,categorical__IC174Q01JA_About once or twice a year,0.004217220209731783,0.004217220209731783,200
+persistence,ridge,categorical__IC176Q02JA_Never or almost never,-0.004096992303002486,0.004096992303002486,201
+persistence,ridge,numeric__weekday_social_network_browsing_level,-0.0036449976455878224,0.0036449976455878224,202
+persistence,ridge,categorical__IC176Q02JA_About once or twice a month,0.003369960919847866,0.003369960919847866,203
+persistence,ridge,categorical__SC190Q09JA_Yes,-0.0033585034972390027,0.0033585034972390027,204
+persistence,ridge,categorical__SC190Q09JA_No,0.003358503497215069,0.003358503497215069,205
+persistence,ridge,categorical__IC176Q04JA_About once or twice a month,-0.003350211816423818,0.003350211816423818,206
+persistence,ridge,categorical__IC176Q05JA_Never or almost never,-0.003248321649846786,0.003248321649846786,207
+persistence,ridge,categorical__IC182Q02JA_Agree,0.0032478196882158297,0.0032478196882158297,208
+persistence,ridge,categorical__IC176Q07JA_About once or twice a week,0.00323895496654058,0.00323895496654058,209
+persistence,ridge,numeric__NEGSCLIM,0.0030758586827027198,0.0030758586827027198,210
+persistence,ridge,categorical__CNT_Hungary,0.00303432214272949,0.00303432214272949,211
+persistence,ridge,categorical__IC179Q04JA_Strongly disagree,-0.0030157315068189234,0.0030157315068189234,212
+persistence,ridge,categorical__IC176Q08JA_About once or twice a week,-0.002763453375337833,0.002763453375337833,213
+persistence,ridge,categorical__IC176Q05JA_About once or twice a month,-0.002560418330297063,0.002560418330297063,214
+persistence,ridge,categorical__ST322Q04JA_Not applicable,-0.0025258541519059484,0.0025258541519059484,215
+persistence,ridge,categorical__IC179Q01JA_Disagree,-0.0022618922813760945,0.0022618922813760945,216
+persistence,ridge,categorical__IC180Q03JA_Agree,0.0022463866253041955,0.0022463866253041955,217
+persistence,ridge,categorical__IC179Q03JA_Strongly disagree,-0.0022294872408946545,0.0022294872408946545,218
+persistence,ridge,numeric__DIGPREP,-0.002203731490747738,0.002203731490747738,219
+persistence,ridge,numeric__SCHSIZE,0.0020996759558742223,0.0020996759558742223,220
+persistence,ridge,categorical__IC176Q08JA_About once or twice a month,-0.0020420086776244397,0.0020420086776244397,221
+persistence,ridge,numeric__DIGDVPOL,-0.002038526246537923,0.002038526246537923,222
+persistence,ridge,categorical__CNT_Switzerland,0.001988821720568423,0.001988821720568423,223
+persistence,ridge,categorical__CNT_Argentina,-0.0017750016236499453,0.0017750016236499453,224
+persistence,ridge,numeric__OPENCUL,-0.001700313422784721,0.001700313422784721,225
+persistence,ridge,categorical__IC176Q05JA_About once or twice a year,-0.0014052712088689085,0.0014052712088689085,226
+persistence,ridge,categorical__IC179Q05JA_Agree,-0.0012508182839217844,0.0012508182839217844,227
+persistence,ridge,categorical__IC179Q04JA_Agree,0.0009954353234556687,0.0009954353234556687,228
+persistence,ridge,numeric__STUBEHA,-0.0008110816425792589,0.0008110816425792589,229
+persistence,ridge,categorical__IC176Q07JA_About once or twice a month,0.0006236021881602141,0.0006236021881602141,230
+persistence,ridge,categorical__ST322Q03JA_More than half of the time,0.0006023482193648773,0.0006023482193648773,231
+persistence,ridge,categorical__IC176Q07JA_Every day or almost every day,-0.0005822348824650593,0.0005822348824650593,232
+persistence,ridge,categorical__IC182Q02JA_Strongly disagree,-0.00039760005715738474,0.00039760005715738474,233
+persistence,ridge,numeric__STRATIO,-0.00028518859477375815,0.00028518859477375815,234
+persistence,ridge,categorical__ST322Q03JA_All or almost all of the time,-0.00024698798162785544,0.00024698798162785544,235
+persistence,ridge,numeric__weekend_social_communication_level,0.00013772360160475505,0.00013772360160475505,236
+persistence,decision_tree,categorical__ST322Q07JA_Never or almost never,0.1919439617354054,0.1919439617354054,1
+persistence,decision_tree,categorical__IC180Q02JA_Strongly agree,0.19192811008911942,0.19192811008911942,2
+persistence,decision_tree,categorical__ST322Q01JA_All or almost all of the time,0.1183257043697386,0.1183257043697386,3
+persistence,decision_tree,categorical__ST322Q07JA_Not applicable,0.06398722172514501,0.06398722172514501,4
+persistence,decision_tree,categorical__IC180Q02JA_Agree,0.05976240636528576,0.05976240636528576,5
+persistence,decision_tree,categorical__IC182Q03JA_Strongly agree,0.04034011966543098,0.04034011966543098,6
+persistence,decision_tree,categorical__ST322Q02JA_All or almost all of the time,0.031200822743565736,0.031200822743565736,7
+persistence,decision_tree,numeric__ESCS,0.028810208023039238,0.028810208023039238,8
+persistence,decision_tree,numeric__weekday_gaming_level,0.026553777265930473,0.026553777265930473,9
+persistence,decision_tree,categorical__ST322Q07JA_Less than half of the time,0.023721086096889964,0.023721086096889964,10
+persistence,decision_tree,numeric__weekend_gaming_level,0.02260669411339712,0.02260669411339712,11
+persistence,decision_tree,categorical__IC180Q03JA_Strongly agree,0.020066243040704555,0.020066243040704555,12
+persistence,decision_tree,numeric__STRATIO,0.016419860817338736,0.016419860817338736,13
+persistence,decision_tree,categorical__IC182Q01JA_Strongly agree,0.016115962032430476,0.016115962032430476,14
+persistence,decision_tree,categorical__IC182Q03JA_Disagree,0.015217760930608351,0.015217760930608351,15
+persistence,decision_tree,numeric__weekend_social_network_browsing_level,0.015204751734285215,0.015204751734285215,16
+persistence,decision_tree,categorical__IC182Q01JA_Agree,0.014907003439861977,0.014907003439861977,17
+persistence,decision_tree,categorical__ST322Q06JA_Never or almost never,0.014523837636804685,0.014523837636804685,18
+persistence,decision_tree,categorical__ST004D01T_Female,0.00751890156956404,0.00751890156956404,19
+persistence,decision_tree,categorical__IC176Q02JA_Every day or almost every day,0.007210433008028829,0.007210433008028829,20
+persistence,decision_tree,categorical__ST322Q01JA_More than half of the time,0.007163720167808417,0.007163720167808417,21
+persistence,decision_tree,categorical__ST322Q01JA_Not applicable,0.007130654493125853,0.007130654493125853,22
+persistence,decision_tree,categorical__CNT_Costa Rica,0.0066147065249367075,0.0066147065249367075,23
+persistence,decision_tree,numeric__weekday_social_network_browsing_level,0.006108747203582685,0.006108747203582685,24
+persistence,decision_tree,categorical__IC176Q03JA_Every day or almost every day,0.005887024978665452,0.005887024978665452,25
+persistence,decision_tree,categorical__IC176Q05JA_Every day or almost every day,0.005821877322438698,0.005821877322438698,26
+persistence,decision_tree,categorical__IC182Q03JA_Agree,0.0049766402091699176,0.0049766402091699176,27
+persistence,decision_tree,categorical__ST322Q01JA_Never or almost never,0.00475038490186155,0.00475038490186155,28
+persistence,decision_tree,categorical__IC174Q08JA_Never or almost never,0.0027879814394010717,0.0027879814394010717,29
+persistence,decision_tree,categorical__ST322Q06JA_Not applicable,0.0024916238224582557,0.0024916238224582557,30
+persistence,decision_tree,numeric__DIGPREP,0.001963965144212824,0.001963965144212824,31
+persistence,decision_tree,categorical__IC180Q08JA_Disagree,0.0018672717539867628,0.0018672717539867628,32
+persistence,decision_tree,numeric__weekend_social_communication_level,0.0018159098975536316,0.0018159098975536316,33
+persistence,decision_tree,numeric__SCHSIZE,0.0016249522254085775,0.0016249522254085775,34
+persistence,decision_tree,numeric__weekend_internet_entertainment_level,0.0015354319135875093,0.0015354319135875093,35
+persistence,decision_tree,numeric__AGE,0.001486674024834118,0.001486674024834118,36
+persistence,decision_tree,numeric__weekday_internet_entertainment_level,0.0013905503307918917,0.0013905503307918917,37
+persistence,decision_tree,categorical__ST322Q02JA_Never or almost never,0.0013820434066590412,0.0013820434066590412,38
+persistence,decision_tree,categorical__IC176Q01JA_Every day or almost every day,0.0013059374872991943,0.0013059374872991943,39
+persistence,decision_tree,categorical__IC180Q08JA_Strongly disagree,0.0012081183186728752,0.0012081183186728752,40
+persistence,decision_tree,categorical__IC176Q01JA_About once or twice a week,0.0011276587052826293,0.0011276587052826293,41
+persistence,decision_tree,categorical__IC180Q07JA_Agree,0.0009513249615331719,0.0009513249615331719,42
+persistence,decision_tree,categorical__ST004D01T_Male,0.0007344600594788593,0.0007344600594788593,43
+persistence,decision_tree,numeric__weekend_content_creation_level,0.0006741837196985052,0.0006741837196985052,44
+persistence,decision_tree,numeric__NEGSCLIM,0.0006208425654173916,0.0006208425654173916,45
+persistence,decision_tree,numeric__STUBEHA,0.00021244801955980417,0.00021244801955980417,46
+persistence,decision_tree,categorical__IC176Q03JA_About once or twice a year,0.0,0.0,47
+persistence,decision_tree,categorical__IC176Q02JA_Never or almost never,0.0,0.0,48
+persistence,decision_tree,categorical__IC176Q02JA_About once or twice a week,0.0,0.0,49
+persistence,decision_tree,categorical__IC176Q03JA_About once or twice a week,0.0,0.0,50
+persistence,decision_tree,categorical__IC176Q03JA_About once or twice a month,0.0,0.0,51
+persistence,decision_tree,categorical__IC176Q02JA_About once or twice a month,0.0,0.0,52
+persistence,decision_tree,categorical__IC176Q05JA_About once or twice a week,0.0,0.0,53
+persistence,decision_tree,categorical__IC176Q03JA_Never or almost never,0.0,0.0,54
+persistence,decision_tree,categorical__IC176Q04JA_About once or twice a week,0.0,0.0,55
+persistence,decision_tree,categorical__IC176Q04JA_About once or twice a month,0.0,0.0,56
+persistence,decision_tree,categorical__IC176Q04JA_Every day or almost every day,0.0,0.0,57
+persistence,decision_tree,categorical__IC176Q02JA_About once or twice a year,0.0,0.0,58
+persistence,decision_tree,categorical__IC176Q01JA_Never or almost never,0.0,0.0,59
+persistence,decision_tree,categorical__IC176Q04JA_About once or twice a year,0.0,0.0,60
+persistence,decision_tree,categorical__IC176Q07JA_About once or twice a month,0.0,0.0,61
+persistence,decision_tree,categorical__IC176Q07JA_About once or twice a week,0.0,0.0,62
+persistence,decision_tree,categorical__IC176Q07JA_About once or twice a year,0.0,0.0,63
+persistence,decision_tree,categorical__IC176Q07JA_Every day or almost every day,0.0,0.0,64
+persistence,decision_tree,categorical__IC176Q07JA_Never or almost never,0.0,0.0,65
+persistence,decision_tree,categorical__IC176Q08JA_About once or twice a month,0.0,0.0,66
+persistence,decision_tree,categorical__IC176Q08JA_About once or twice a week,0.0,0.0,67
+persistence,decision_tree,categorical__IC176Q08JA_About once or twice a year,0.0,0.0,68
+persistence,decision_tree,categorical__IC176Q08JA_Every day or almost every day,0.0,0.0,69
+persistence,decision_tree,categorical__IC176Q05JA_About once or twice a year,0.0,0.0,70
+persistence,decision_tree,categorical__IC176Q05JA_Never or almost never,0.0,0.0,71
+persistence,decision_tree,categorical__IC176Q06JA_About once or twice a month,0.0,0.0,72
+persistence,decision_tree,categorical__IC176Q06JA_About once or twice a week,0.0,0.0,73
+persistence,decision_tree,categorical__IC176Q06JA_About once or twice a year,0.0,0.0,74
+persistence,decision_tree,categorical__IC176Q06JA_Every day or almost every day,0.0,0.0,75
+persistence,decision_tree,categorical__IC176Q06JA_Never or almost never,0.0,0.0,76
+persistence,decision_tree,categorical__IC174Q07JA_About once or twice a month,0.0,0.0,77
+persistence,decision_tree,categorical__IC174Q01JA_Never or almost never,0.0,0.0,78
+persistence,decision_tree,categorical__IC174Q01JA_Every day or almost every day,0.0,0.0,79
+persistence,decision_tree,categorical__IC174Q01JA_About once or twice a year,0.0,0.0,80
+persistence,decision_tree,categorical__IC174Q01JA_About once or twice a week,0.0,0.0,81
+persistence,decision_tree,categorical__IC174Q01JA_About once or twice a month,0.0,0.0,82
+persistence,decision_tree,categorical__IC176Q08JA_Never or almost never,0.0,0.0,83
+persistence,decision_tree,categorical__IC174Q07JA_About once or twice a week,0.0,0.0,84
+persistence,decision_tree,categorical__IC174Q08JA_Every day or almost every day,0.0,0.0,85
+persistence,decision_tree,categorical__IC174Q09JA_About once or twice a month,0.0,0.0,86
+persistence,decision_tree,categorical__IC174Q07JA_Every day or almost every day,0.0,0.0,87
+persistence,decision_tree,categorical__IC174Q07JA_About once or twice a year,0.0,0.0,88
+persistence,decision_tree,categorical__IC174Q08JA_About once or twice a month,0.0,0.0,89
+persistence,decision_tree,categorical__IC176Q04JA_Never or almost never,0.0,0.0,90
+persistence,decision_tree,categorical__IC176Q05JA_About once or twice a month,0.0,0.0,91
+persistence,decision_tree,numeric__weekday_practical_information_level,0.0,0.0,92
+persistence,decision_tree,categorical__ST250Q04JA_Yes,0.0,0.0,93
+persistence,decision_tree,categorical__ST250Q04JA_No,0.0,0.0,94
+persistence,decision_tree,categorical__ST250Q02JA_Yes,0.0,0.0,95
+persistence,decision_tree,categorical__ST250Q02JA_No,0.0,0.0,96
+persistence,decision_tree,categorical__IC176Q01JA_About once or twice a month,0.0,0.0,97
+persistence,decision_tree,categorical__IC176Q01JA_About once or twice a year,0.0,0.0,98
+persistence,decision_tree,categorical__ST250Q05JA_Yes,0.0,0.0,99
+persistence,decision_tree,categorical__ST250Q05JA_No,0.0,0.0,100
+persistence,decision_tree,numeric__weekend_practical_information_level,0.0,0.0,101
+persistence,decision_tree,numeric__weekday_social_communication_level,0.0,0.0,102
+persistence,decision_tree,numeric__weekday_tutorials_level,0.0,0.0,103
+persistence,decision_tree,numeric__weekday_content_creation_level,0.0,0.0,104
+persistence,decision_tree,numeric__GRADE,0.0,0.0,105
+persistence,decision_tree,numeric__DIGDVPOL,0.0,0.0,106
+persistence,decision_tree,numeric__weekend_tutorials_level,0.0,0.0,107
+persistence,decision_tree,numeric__OPENCUL,0.0,0.0,108
+persistence,decision_tree,categorical__ST322Q03JA_About half of the time,0.0,0.0,109
+persistence,decision_tree,categorical__ST322Q02JA_Not applicable,0.0,0.0,110
+persistence,decision_tree,categorical__ST322Q02JA_More than half of the time,0.0,0.0,111
+persistence,decision_tree,categorical__ST322Q02JA_Less than half of the time,0.0,0.0,112
+persistence,decision_tree,categorical__ST322Q02JA_About half of the time,0.0,0.0,113
+persistence,decision_tree,categorical__IC174Q10JA_Never or almost never,0.0,0.0,114
+persistence,decision_tree,categorical__IC174Q10JA_Every day or almost every day,0.0,0.0,115
+persistence,decision_tree,categorical__ST322Q01JA_Less than half of the time,0.0,0.0,116
+persistence,decision_tree,categorical__IC174Q10JA_About once or twice a year,0.0,0.0,117
+persistence,decision_tree,categorical__ST322Q01JA_About half of the time,0.0,0.0,118
+persistence,decision_tree,categorical__IC174Q09JA_About once or twice a week,0.0,0.0,119
+persistence,decision_tree,categorical__IC174Q09JA_About once or twice a year,0.0,0.0,120
+persistence,decision_tree,categorical__IC174Q09JA_Every day or almost every day,0.0,0.0,121
+persistence,decision_tree,categorical__IC174Q09JA_Never or almost never,0.0,0.0,122
+persistence,decision_tree,categorical__IC174Q10JA_About once or twice a month,0.0,0.0,123
+persistence,decision_tree,categorical__IC174Q10JA_About once or twice a week,0.0,0.0,124
+persistence,decision_tree,categorical__IC174Q07JA_Never or almost never,0.0,0.0,125
+persistence,decision_tree,categorical__IC174Q08JA_About once or twice a year,0.0,0.0,126
+persistence,decision_tree,categorical__IC174Q08JA_About once or twice a week,0.0,0.0,127
+persistence,decision_tree,categorical__ST322Q06JA_Less than half of the time,0.0,0.0,128
+persistence,decision_tree,categorical__ST322Q06JA_More than half of the time,0.0,0.0,129
+persistence,decision_tree,categorical__ST322Q07JA_About half of the time,0.0,0.0,130
+persistence,decision_tree,categorical__ST322Q07JA_More than half of the time,0.0,0.0,131
+persistence,decision_tree,categorical__IC179Q01JA_Agree,0.0,0.0,132
+persistence,decision_tree,categorical__ST322Q04JA_Less than half of the time,0.0,0.0,133
+persistence,decision_tree,categorical__ST322Q04JA_More than half of the time,0.0,0.0,134
+persistence,decision_tree,categorical__ST322Q06JA_All or almost all of the time,0.0,0.0,135
+persistence,decision_tree,categorical__ST322Q06JA_About half of the time,0.0,0.0,136
+persistence,decision_tree,categorical__ST322Q07JA_All or almost all of the time,0.0,0.0,137
+persistence,decision_tree,categorical__ST322Q03JA_All or almost all of the time,0.0,0.0,138
+persistence,decision_tree,categorical__ST322Q03JA_More than half of the time,0.0,0.0,139
+persistence,decision_tree,categorical__ST322Q03JA_Less than half of the time,0.0,0.0,140
+persistence,decision_tree,categorical__IC179Q04JA_Agree,0.0,0.0,141
+persistence,decision_tree,categorical__IC179Q03JA_Strongly disagree,0.0,0.0,142
+persistence,decision_tree,categorical__IC179Q03JA_Strongly agree,0.0,0.0,143
+persistence,decision_tree,categorical__IC179Q03JA_Disagree,0.0,0.0,144
+persistence,decision_tree,categorical__IC179Q03JA_Agree,0.0,0.0,145
+persistence,decision_tree,categorical__IC179Q01JA_Strongly disagree,0.0,0.0,146
+persistence,decision_tree,categorical__IC179Q01JA_Strongly agree,0.0,0.0,147
+persistence,decision_tree,categorical__IC179Q01JA_Disagree,0.0,0.0,148
+persistence,decision_tree,categorical__IC179Q06JA_Agree,0.0,0.0,149
+persistence,decision_tree,categorical__IC179Q05JA_Strongly disagree,0.0,0.0,150
+persistence,decision_tree,categorical__IC179Q04JA_Disagree,0.0,0.0,151
+persistence,decision_tree,categorical__IC179Q04JA_Strongly agree,0.0,0.0,152
+persistence,decision_tree,categorical__IC179Q05JA_Disagree,0.0,0.0,153
+persistence,decision_tree,categorical__IC179Q05JA_Strongly agree,0.0,0.0,154
+persistence,decision_tree,categorical__IC179Q04JA_Strongly disagree,0.0,0.0,155
+persistence,decision_tree,categorical__IC179Q05JA_Agree,0.0,0.0,156
+persistence,decision_tree,categorical__IC180Q03JA_Agree,0.0,0.0,157
+persistence,decision_tree,categorical__IC180Q02JA_Strongly disagree,0.0,0.0,158
+persistence,decision_tree,categorical__IC180Q02JA_Disagree,0.0,0.0,159
+persistence,decision_tree,categorical__IC179Q06JA_Strongly disagree,0.0,0.0,160
+persistence,decision_tree,categorical__IC179Q06JA_Disagree,0.0,0.0,161
+persistence,decision_tree,categorical__IC179Q06JA_Strongly agree,0.0,0.0,162
+persistence,decision_tree,categorical__IC180Q03JA_Disagree,0.0,0.0,163
+persistence,decision_tree,categorical__IC180Q03JA_Strongly disagree,0.0,0.0,164
+persistence,decision_tree,categorical__IC180Q08JA_Agree,0.0,0.0,165
+persistence,decision_tree,categorical__IC180Q07JA_Strongly disagree,0.0,0.0,166
+persistence,decision_tree,categorical__ST322Q04JA_Not applicable,0.0,0.0,167
+persistence,decision_tree,categorical__ST322Q04JA_Never or almost never,0.0,0.0,168
+persistence,decision_tree,categorical__ST322Q03JA_Not applicable,0.0,0.0,169
+persistence,decision_tree,categorical__ST322Q04JA_About half of the time,0.0,0.0,170
+persistence,decision_tree,categorical__ST322Q04JA_All or almost all of the time,0.0,0.0,171
+persistence,decision_tree,categorical__ST322Q03JA_Never or almost never,0.0,0.0,172
+persistence,decision_tree,categorical__IC182Q02JA_Agree,0.0,0.0,173
+persistence,decision_tree,categorical__IC182Q01JA_Strongly disagree,0.0,0.0,174
+persistence,decision_tree,categorical__IC182Q01JA_Disagree,0.0,0.0,175
+persistence,decision_tree,categorical__IC180Q08JA_Strongly agree,0.0,0.0,176
+persistence,decision_tree,categorical__IC180Q07JA_Disagree,0.0,0.0,177
+persistence,decision_tree,categorical__IC180Q07JA_Strongly agree,0.0,0.0,178
+persistence,decision_tree,categorical__IC182Q02JA_Strongly disagree,0.0,0.0,179
+persistence,decision_tree,categorical__IC182Q02JA_Strongly agree,0.0,0.0,180
+persistence,decision_tree,categorical__SC190Q09JA_Yes,0.0,0.0,181
+persistence,decision_tree,categorical__CNT_Argentina,0.0,0.0,182
+persistence,decision_tree,categorical__CNT_Australia,0.0,0.0,183
+persistence,decision_tree,categorical__CNT_Austria,0.0,0.0,184
+persistence,decision_tree,categorical__CNT_Belgium,0.0,0.0,185
+persistence,decision_tree,categorical__CNT_Brazil,0.0,0.0,186
+persistence,decision_tree,categorical__IC182Q03JA_Strongly disagree,0.0,0.0,187
+persistence,decision_tree,categorical__IC182Q02JA_Disagree,0.0,0.0,188
+persistence,decision_tree,categorical__CNT_Canada,0.0,0.0,189
+persistence,decision_tree,categorical__CNT_Chile,0.0,0.0,190
+persistence,decision_tree,categorical__CNT_Chinese Taipei,0.0,0.0,191
+persistence,decision_tree,categorical__CNT_Colombia,0.0,0.0,192
+persistence,decision_tree,categorical__CNT_Croatia,0.0,0.0,193
+persistence,decision_tree,categorical__CNT_Czech Republic,0.0,0.0,194
+persistence,decision_tree,categorical__CNT_Denmark,0.0,0.0,195
+persistence,decision_tree,categorical__CNT_Estonia,0.0,0.0,196
+persistence,decision_tree,categorical__CNT_Finland,0.0,0.0,197
+persistence,decision_tree,categorical__CNT_France,0.0,0.0,198
+persistence,decision_tree,categorical__CNT_Germany,0.0,0.0,199
+persistence,decision_tree,categorical__CNT_Greece,0.0,0.0,200
+persistence,decision_tree,categorical__CNT_Hong Kong (China),0.0,0.0,201
+persistence,decision_tree,categorical__CNT_Hungary,0.0,0.0,202
+persistence,decision_tree,categorical__CNT_Bulgaria,0.0,0.0,203
+persistence,decision_tree,categorical__SC190Q09JA_No,0.0,0.0,204
+persistence,decision_tree,categorical__CNT_Ireland,0.0,0.0,205
+persistence,decision_tree,categorical__CNT_Iceland,0.0,0.0,206
+persistence,decision_tree,categorical__CNT_Italy,0.0,0.0,207
+persistence,decision_tree,categorical__CNT_Jamaica,0.0,0.0,208
+persistence,decision_tree,categorical__CNT_Lithuania,0.0,0.0,209
+persistence,decision_tree,categorical__CNT_Macao (China),0.0,0.0,210
+persistence,decision_tree,categorical__CNT_Korea,0.0,0.0,211
+persistence,decision_tree,categorical__CNT_Latvia,0.0,0.0,212
+persistence,decision_tree,categorical__CNT_Montenegro,0.0,0.0,213
+persistence,decision_tree,categorical__CNT_Netherlands,0.0,0.0,214
+persistence,decision_tree,categorical__CNT_New Zealand,0.0,0.0,215
+persistence,decision_tree,categorical__CNT_Norway,0.0,0.0,216
+persistence,decision_tree,categorical__CNT_Peru,0.0,0.0,217
+persistence,decision_tree,categorical__CNT_Poland,0.0,0.0,218
+persistence,decision_tree,categorical__CNT_Malta,0.0,0.0,219
+persistence,decision_tree,categorical__CNT_Mexico,0.0,0.0,220
+persistence,decision_tree,categorical__CNT_Republic of Moldova,0.0,0.0,221
+persistence,decision_tree,categorical__CNT_Portugal,0.0,0.0,222
+persistence,decision_tree,categorical__CNT_Romania,0.0,0.0,223
+persistence,decision_tree,categorical__CNT_Serbia,0.0,0.0,224
+persistence,decision_tree,categorical__CNT_Slovenia,0.0,0.0,225
+persistence,decision_tree,categorical__CNT_Spain,0.0,0.0,226
+persistence,decision_tree,categorical__CNT_Singapore,0.0,0.0,227
+persistence,decision_tree,categorical__CNT_Slovak Republic,0.0,0.0,228
+persistence,decision_tree,categorical__CNT_Türkiye,0.0,0.0,229
+persistence,decision_tree,categorical__CNT_Switzerland,0.0,0.0,230
+persistence,decision_tree,categorical__CNT_United Kingdom,0.0,0.0,231
+persistence,decision_tree,categorical__CNT_Ukrainian regions (18 of 27),0.0,0.0,232
+persistence,decision_tree,categorical__CNT_Uruguay,0.0,0.0,233
+persistence,decision_tree,categorical__IMMIG_First-Generation student,0.0,0.0,234
+persistence,decision_tree,categorical__IMMIG_Native student,0.0,0.0,235
+persistence,decision_tree,categorical__IMMIG_Second-Generation student,0.0,0.0,236
+attention_control,ridge,categorical__CNT_Georgia,0.9423175375513166,0.9423175375513166,1
+attention_control,ridge,categorical__CNT_Albania,0.6597506141010164,0.6597506141010164,2
+attention_control,ridge,categorical__CNT_Kosovo,0.6554923650397818,0.6554923650397818,3
+attention_control,ridge,categorical__CNT_North Macedonia,0.6201404598218386,0.6201404598218386,4
+attention_control,ridge,categorical__CNT_New Zealand,-0.5550968215528627,0.5550968215528627,5
+attention_control,ridge,categorical__CNT_Montenegro,0.5437068117595467,0.5437068117595467,6
+attention_control,ridge,categorical__CNT_Australia,-0.5070505148944733,0.5070505148944733,7
+attention_control,ridge,categorical__CNT_United Kingdom,-0.49853882133927746,0.49853882133927746,8
+attention_control,ridge,categorical__CNT_Uzbekistan,0.4959208065732384,0.4959208065732384,9
+attention_control,ridge,categorical__CNT_Ireland,-0.46208102780306776,0.46208102780306776,10
+attention_control,ridge,categorical__CNT_Malta,-0.4595670200665479,0.4595670200665479,11
+attention_control,ridge,categorical__CNT_Canada,-0.43823937267230534,0.43823937267230534,12
+attention_control,ridge,categorical__CNT_Belgium,-0.42904654567142353,0.42904654567142353,13
+attention_control,ridge,categorical__CNT_Chile,-0.4156285305067451,0.4156285305067451,14
+attention_control,ridge,categorical__CNT_Ukrainian regions (18 of 27),0.41337101570093004,0.41337101570093004,15
+attention_control,ridge,categorical__CNT_Spain,-0.39192264656296144,0.39192264656296144,16
+attention_control,ridge,categorical__CNT_Singapore,-0.3817617732795368,0.3817617732795368,17
+attention_control,ridge,categorical__CNT_Jordan,0.3799294373154286,0.3799294373154286,18
+attention_control,ridge,categorical__CNT_Republic of Moldova,0.3643535180049892,0.3643535180049892,19
+attention_control,ridge,categorical__CNT_Croatia,0.35923211538651634,0.35923211538651634,20
+attention_control,ridge,categorical__CNT_Morocco,0.33613433072580473,0.33613433072580473,21
+attention_control,ridge,categorical__CNT_Baku (Azerbaijan),0.31729979901029504,0.31729979901029504,22
+attention_control,ridge,categorical__CNT_Netherlands,-0.2997073505966951,0.2997073505966951,23
+attention_control,ridge,categorical__CNT_Palestinian Authority,0.28736811333369683,0.28736811333369683,24
+attention_control,ridge,categorical__CNT_Korea,0.28632621742868825,0.28632621742868825,25
+attention_control,ridge,categorical__CNT_Iceland,-0.28554136720171724,0.28554136720171724,26
+attention_control,ridge,categorical__CNT_Portugal,-0.2835796273911773,0.2835796273911773,27
+attention_control,ridge,categorical__CNT_Slovenia,0.28072596650586484,0.28072596650586484,28
+attention_control,ridge,categorical__CNT_Mexico,-0.27026449215579607,0.27026449215579607,29
+attention_control,ridge,categorical__CNT_Hungary,0.27005604811459255,0.27005604811459255,30
+attention_control,ridge,categorical__CNT_Kazakhstan,0.26639099634882135,0.26639099634882135,31
+attention_control,ridge,categorical__CNT_Saudi Arabia,0.26564849968638077,0.26564849968638077,32
+attention_control,ridge,categorical__CNT_Brunei Darussalam,-0.2647248419689986,0.2647248419689986,33
+attention_control,ridge,categorical__CNT_Brazil,-0.24939878294110923,0.24939878294110923,34
+attention_control,ridge,categorical__CNT_Uruguay,-0.24607288727743248,0.24607288727743248,35
+attention_control,ridge,categorical__CNT_Cambodia,0.2457837664477483,0.2457837664477483,36
+attention_control,ridge,categorical__CNT_Macao (China),-0.23848866148324194,0.23848866148324194,37
+attention_control,ridge,categorical__CNT_Hong Kong (China),-0.23501684931840802,0.23501684931840802,38
+attention_control,ridge,categorical__CNT_Indonesia,-0.2180254340669992,0.2180254340669992,39
+attention_control,ridge,categorical__CNT_Costa Rica,-0.21181042040542347,0.21181042040542347,40
+attention_control,ridge,categorical__CNT_Viet Nam,-0.2104413193774904,0.2104413193774904,41
+attention_control,ridge,categorical__CNT_Italy,-0.2053914076816968,0.2053914076816968,42
+attention_control,ridge,categorical__CNT_Mongolia,-0.19800316969812773,0.19800316969812773,43
+attention_control,ridge,categorical__CNT_Argentina,-0.18932081850674878,0.18932081850674878,44
+attention_control,ridge,categorical__ST322Q07JA_Not applicable,0.18304303537427585,0.18304303537427585,45
+attention_control,ridge,categorical__CNT_Paraguay,-0.18299279304611477,0.18299279304611477,46
+attention_control,ridge,categorical__CNT_Qatar,0.16849697991939752,0.16849697991939752,47
+attention_control,ridge,categorical__CNT_France,-0.16102386114214806,0.16102386114214806,48
+attention_control,ridge,categorical__ST322Q07JA_All or almost all of the time,-0.15351048145838492,0.15351048145838492,49
+attention_control,ridge,categorical__CNT_Guatemala,-0.15153070676993957,0.15153070676993957,50
+attention_control,ridge,categorical__CNT_Dominican Republic,0.1510828209785492,0.1510828209785492,51
+attention_control,ridge,categorical__CNT_Serbia,0.14737112077165082,0.14737112077165082,52
+attention_control,ridge,categorical__ST322Q07JA_Never or almost never,0.14591552446320166,0.14591552446320166,53
+attention_control,ridge,categorical__CNT_Romania,0.1444855411584844,0.1444855411584844,54
+attention_control,ridge,categorical__CNT_Slovak Republic,0.13364110391910355,0.13364110391910355,55
+attention_control,ridge,categorical__ST322Q03JA_Never or almost never,0.12627122107795696,0.12627122107795696,56
+attention_control,ridge,categorical__CNT_Chinese Taipei,-0.1258791349611501,0.1258791349611501,57
+attention_control,ridge,categorical__CNT_Czech Republic,-0.1247589498197816,0.1247589498197816,58
+attention_control,ridge,categorical__ST322Q03JA_All or almost all of the time,-0.12370837036649028,0.12370837036649028,59
+attention_control,ridge,categorical__CNT_Thailand,0.1221857176230814,0.1221857176230814,60
+attention_control,ridge,categorical__CNT_Bulgaria,0.11981499088473954,0.11981499088473954,61
+attention_control,ridge,categorical__CNT_Jamaica,-0.11752009241596735,0.11752009241596735,62
+attention_control,ridge,categorical__ST322Q07JA_More than half of the time,-0.11120268643795415,0.11120268643795415,63
+attention_control,ridge,categorical__ST004D01T_Female,-0.11010721457220862,0.11010721457220862,64
+attention_control,ridge,categorical__ST004D01T_Male,0.11010721455153272,0.11010721455153272,65
+attention_control,ridge,categorical__ST322Q03JA_Less than half of the time,0.09505912320107793,0.09505912320107793,66
+attention_control,ridge,categorical__CNT_Estonia,0.09438401612413883,0.09438401612413883,67
+attention_control,ridge,categorical__CNT_Germany,-0.07949446483925939,0.07949446483925939,68
+attention_control,ridge,categorical__CNT_Finland,0.07677158389381127,0.07677158389381127,69
+attention_control,ridge,categorical__CNT_United Arab Emirates,0.07152575142264556,0.07152575142264556,70
+attention_control,ridge,categorical__ST322Q03JA_More than half of the time,-0.07010975531445521,0.07010975531445521,71
+attention_control,ridge,categorical__IC176Q06JA_Every day or almost every day,0.06666308467517583,0.06666308467517583,72
+attention_control,ridge,categorical__IC179Q03JA_Strongly agree,-0.06390941685736413,0.06390941685736413,73
+attention_control,ridge,categorical__ST322Q06JA_Never or almost never,0.05913570373763285,0.05913570373763285,74
+attention_control,ridge,categorical__CNT_Greece,-0.058543326679714354,0.058543326679714354,75
+attention_control,ridge,categorical__ST322Q03JA_Not applicable,-0.0572928858885631,0.0572928858885631,76
+attention_control,ridge,categorical__ST322Q07JA_About half of the time,-0.05644462799400958,0.05644462799400958,77
+attention_control,ridge,numeric__weekend_gaming_level,-0.051811393021398935,0.051811393021398935,78
+attention_control,ridge,categorical__IC174Q08JA_Never or almost never,-0.051556595504153736,0.051556595504153736,79
+attention_control,ridge,categorical__CNT_Peru,-0.05141462614201952,0.05141462614201952,80
+attention_control,ridge,categorical__IC179Q03JA_Strongly disagree,0.051333868479921246,0.051333868479921246,81
+attention_control,ridge,categorical__ST322Q02JA_Less than half of the time,0.050424740377581746,0.050424740377581746,82
+attention_control,ridge,categorical__CNT_Denmark,0.04856682253608561,0.04856682253608561,83
+attention_control,ridge,categorical__IC176Q06JA_Never or almost never,-0.045123930191117,0.045123930191117,84
+attention_control,ridge,categorical__ST322Q02JA_Never or almost never,-0.04390727147611776,0.04390727147611776,85
+attention_control,ridge,categorical__ST250Q05JA_Yes,-0.04237432727126353,0.04237432727126353,86
+attention_control,ridge,categorical__ST250Q05JA_No,0.04237432725268562,0.04237432725268562,87
+attention_control,ridge,categorical__IC180Q07JA_Strongly disagree,-0.04171483635647385,0.04171483635647385,88
+attention_control,ridge,categorical__IC174Q08JA_Every day or almost every day,0.0403604301468485,0.0403604301468485,89
+attention_control,ridge,categorical__IC174Q10JA_Every day or almost every day,-0.04031537942002519,0.04031537942002519,90
+attention_control,ridge,categorical__IC176Q07JA_Every day or almost every day,-0.039766886063729946,0.039766886063729946,91
+attention_control,ridge,numeric__GRADE,-0.03938780184993853,0.03938780184993853,92
+attention_control,ridge,categorical__CNT_Poland,-0.03780764060432169,0.03780764060432169,93
+attention_control,ridge,categorical__IC180Q03JA_Strongly agree,0.03520138058894507,0.03520138058894507,94
+attention_control,ridge,categorical__CNT_Lithuania,0.03495979106932027,0.03495979106932027,95
+attention_control,ridge,numeric__ESCS,-0.03472028018554401,0.03472028018554401,96
+attention_control,ridge,categorical__IC180Q08JA_Strongly disagree,0.033899216510161964,0.033899216510161964,97
+attention_control,ridge,numeric__SCHSIZE,-0.03357513671247121,0.03357513671247121,98
+attention_control,ridge,categorical__IC174Q07JA_Never or almost never,-0.03349475023928399,0.03349475023928399,99
+attention_control,ridge,categorical__ST322Q06JA_All or almost all of the time,-0.03339521391343351,0.03339521391343351,100
+attention_control,ridge,categorical__ST322Q01JA_All or almost all of the time,0.03270446869815259,0.03270446869815259,101
+attention_control,ridge,categorical__ST322Q04JA_Not applicable,-0.0320011606257398,0.0320011606257398,102
+attention_control,ridge,categorical__IC176Q05JA_Every day or almost every day,0.031621293466984314,0.031621293466984314,103
+attention_control,ridge,categorical__ST322Q06JA_About half of the time,-0.031561249788076,0.031561249788076,104
+attention_control,ridge,categorical__ST322Q06JA_Not applicable,0.03129365213476027,0.03129365213476027,105
+attention_control,ridge,categorical__CNT_Malaysia,0.031117322426137815,0.031117322426137815,106
+attention_control,ridge,categorical__CNT_Colombia,-0.031072291827224964,0.031072291827224964,107
+attention_control,ridge,categorical__IC179Q04JA_Strongly disagree,-0.030078566798073775,0.030078566798073775,108
+attention_control,ridge,categorical__ST322Q03JA_About half of the time,0.029780667280604047,0.029780667280604047,109
+attention_control,ridge,categorical__IC174Q07JA_Every day or almost every day,0.02940085348796814,0.02940085348796814,110
+attention_control,ridge,categorical__CNT_Latvia,0.028699566297194903,0.028699566297194903,111
+attention_control,ridge,numeric__weekday_social_network_browsing_level,-0.027553860671121092,0.027553860671121092,112
+attention_control,ridge,categorical__IC176Q07JA_Never or almost never,0.027043301108330378,0.027043301108330378,113
+attention_control,ridge,categorical__IC174Q01JA_Every day or almost every day,0.026467975512487363,0.026467975512487363,114
+attention_control,ridge,categorical__ST322Q01JA_Not applicable,-0.025889253404347553,0.025889253404347553,115
+attention_control,ridge,categorical__IC179Q01JA_Strongly disagree,-0.025275564111839687,0.025275564111839687,116
+attention_control,ridge,categorical__IMMIG_First-Generation student,0.025243818519108153,0.025243818519108153,117
+attention_control,ridge,categorical__CNT_El Salvador,-0.024979125791676625,0.024979125791676625,118
+attention_control,ridge,categorical__CNT_Türkiye,-0.024919695912808855,0.024919695912808855,119
+attention_control,ridge,categorical__IC174Q01JA_About once or twice a year,-0.02486938726076011,0.02486938726076011,120
+attention_control,ridge,categorical__IC180Q08JA_Agree,-0.024857220102083445,0.024857220102083445,121
+attention_control,ridge,categorical__IC179Q06JA_Strongly agree,0.02484861732928131,0.02484861732928131,122
+attention_control,ridge,categorical__IC174Q08JA_About once or twice a week,0.024709637055177404,0.024709637055177404,123
+attention_control,ridge,categorical__IC180Q07JA_Strongly agree,0.024639007800767346,0.024639007800767346,124
+attention_control,ridge,categorical__ST322Q06JA_Less than half of the time,-0.02461589308027394,0.02461589308027394,125
+attention_control,ridge,categorical__IC176Q08JA_Never or almost never,-0.02433484947820159,0.02433484947820159,126
+attention_control,ridge,categorical__CNT_Switzerland,-0.023881439373171248,0.023881439373171248,127
+attention_control,ridge,categorical__CNT_Panama,-0.023614908643022934,0.023614908643022934,128
+attention_control,ridge,categorical__IC179Q01JA_Agree,0.023240166551367,0.023240166551367,129
+attention_control,ridge,numeric__weekend_social_network_browsing_level,-0.023139580712226434,0.023139580712226434,130
+attention_control,ridge,categorical__IC180Q02JA_Disagree,-0.023109931176915788,0.023109931176915788,131
+attention_control,ridge,categorical__ST322Q04JA_About half of the time,0.023086152209253006,0.023086152209253006,132
+attention_control,ridge,categorical__IC182Q02JA_Strongly agree,-0.022836927345785706,0.022836927345785706,133
+attention_control,ridge,categorical__ST322Q04JA_Never or almost never,0.022820729219023547,0.022820729219023547,134
+attention_control,ridge,categorical__IMMIG_Native student,-0.022574330590454373,0.022574330590454373,135
+attention_control,ridge,categorical__IC180Q03JA_Disagree,-0.022307888724819123,0.022307888724819123,136
+attention_control,ridge,categorical__IC180Q02JA_Strongly disagree,0.02180276561191829,0.02180276561191829,137
+attention_control,ridge,numeric__weekday_practical_information_level,0.021591624938660067,0.021591624938660067,138
+attention_control,ridge,categorical__ST322Q02JA_Not applicable,-0.02157538208819505,0.02157538208819505,139
+attention_control,ridge,categorical__ST250Q04JA_Yes,-0.02154600082899245,0.02154600082899245,140
+attention_control,ridge,categorical__ST250Q04JA_No,0.021546000821828934,0.021546000821828934,141
+attention_control,ridge,categorical__ST322Q01JA_About half of the time,-0.02145602599002575,0.02145602599002575,142
+attention_control,ridge,numeric__weekday_gaming_level,-0.020985775045998366,0.020985775045998366,143
+attention_control,ridge,numeric__weekday_internet_entertainment_level,-0.020877304377026788,0.020877304377026788,144
+attention_control,ridge,categorical__ST322Q02JA_About half of the time,0.02024754858022428,0.02024754858022428,145
+attention_control,ridge,numeric__STUBEHA,0.019264135383439643,0.019264135383439643,146
+attention_control,ridge,categorical__IC179Q03JA_Disagree,0.018549458033242032,0.018549458033242032,147
+attention_control,ridge,categorical__IC182Q02JA_Disagree,0.01822946914333498,0.01822946914333498,148
+attention_control,ridge,categorical__IC176Q01JA_Every day or almost every day,0.018056388684275695,0.018056388684275695,149
+attention_control,ridge,categorical__IC174Q08JA_About once or twice a year,-0.017613518778354525,0.017613518778354525,150
+attention_control,ridge,numeric__weekend_practical_information_level,0.017588211587960645,0.017588211587960645,151
+attention_control,ridge,categorical__IC176Q05JA_About once or twice a year,-0.017517301899885276,0.017517301899885276,152
+attention_control,ridge,categorical__IC179Q04JA_Disagree,0.017104519862547147,0.017104519862547147,153
+attention_control,ridge,numeric__AGE,0.016938488846350536,0.016938488846350536,154
+attention_control,ridge,categorical__IC176Q06JA_About once or twice a year,-0.016156843545731287,0.016156843545731287,155
+attention_control,ridge,categorical__IC179Q06JA_Strongly disagree,-0.015978047700754505,0.015978047700754505,156
+attention_control,ridge,categorical__IC176Q04JA_Every day or almost every day,0.015907452861152093,0.015907452861152093,157
+attention_control,ridge,categorical__IC179Q05JA_Strongly agree,0.015652714824427323,0.015652714824427323,158
+attention_control,ridge,categorical__ST322Q04JA_All or almost all of the time,-0.015063970240540202,0.015063970240540202,159
+attention_control,ridge,categorical__IC176Q04JA_Never or almost never,0.014692713938917981,0.014692713938917981,160
+attention_control,ridge,categorical__IC180Q07JA_Agree,0.014584751632910606,0.014584751632910606,161
+attention_control,ridge,categorical__IC180Q03JA_Strongly disagree,-0.014263088421623025,0.014263088421623025,162
+attention_control,ridge,categorical__IC174Q10JA_About once or twice a year,0.014247417028135867,0.014247417028135867,163
+attention_control,ridge,categorical__IC182Q03JA_Strongly agree,0.01422294339918968,0.01422294339918968,164
+attention_control,ridge,categorical__IC176Q01JA_Never or almost never,-0.01397568490744681,0.01397568490744681,165
+attention_control,ridge,categorical__IC180Q08JA_Disagree,-0.013745875810518305,0.013745875810518305,166
+attention_control,ridge,categorical__ST250Q02JA_No,-0.013540048897681012,0.013540048897681012,167
+attention_control,ridge,categorical__ST250Q02JA_Yes,0.013540048877138389,0.013540048877138389,168
+attention_control,ridge,numeric__OPENCUL,-0.013515917768870166,0.013515917768870166,169
+attention_control,ridge,categorical__IC179Q04JA_Agree,0.013200395078008785,0.013200395078008785,170
+attention_control,ridge,categorical__IC176Q06JA_About once or twice a month,-0.013019216540588444,0.013019216540588444,171
+attention_control,ridge,numeric__STRATIO,0.012708552088287224,0.012708552088287224,172
+attention_control,ridge,categorical__IC179Q05JA_Strongly disagree,-0.012373873722179327,0.012373873722179327,173
+attention_control,ridge,categorical__IC176Q02JA_Every day or almost every day,0.012275124655484849,0.012275124655484849,174
+attention_control,ridge,categorical__IC174Q07JA_About once or twice a week,0.012221020090312298,0.012221020090312298,175
+attention_control,ridge,categorical__IC176Q03JA_Every day or almost every day,-0.011875618831559603,0.011875618831559603,176
+attention_control,ridge,numeric__weekend_internet_entertainment_level,-0.011807663442316749,0.011807663442316749,177
+attention_control,ridge,categorical__IC176Q08JA_Every day or almost every day,0.011711803399541393,0.011711803399541393,178
+attention_control,ridge,categorical__IC174Q10JA_Never or almost never,0.011640853516091882,0.011640853516091882,179
+attention_control,ridge,categorical__IC174Q10JA_About once or twice a month,0.011573789138489625,0.011573789138489625,180
+attention_control,ridge,categorical__ST322Q01JA_Never or almost never,0.011432077467241087,0.011432077467241087,181
+attention_control,ridge,categorical__IC182Q03JA_Disagree,-0.011390119186093195,0.011390119186093195,182
+attention_control,ridge,categorical__IC176Q02JA_About once or twice a month,-0.010838477363864401,0.010838477363864401,183
+attention_control,ridge,categorical__IC179Q01JA_Strongly agree,0.010776747596537368,0.010776747596537368,184
+attention_control,ridge,categorical__IC176Q04JA_About once or twice a month,-0.01068339273120727,0.01068339273120727,185
+attention_control,ridge,categorical__IC176Q04JA_About once or twice a year,-0.01056485972946739,0.01056485972946739,186
+attention_control,ridge,categorical__IC174Q07JA_About once or twice a year,-0.010472949924388466,0.010472949924388466,187
+attention_control,ridge,categorical__IC174Q09JA_About once or twice a week,0.01040662637430721,0.01040662637430721,188
+attention_control,ridge,categorical__IC176Q03JA_About once or twice a month,0.010282023402111753,0.010282023402111753,189
+attention_control,ridge,categorical__ST322Q04JA_More than half of the time,0.010088811275615317,0.010088811275615317,190
+attention_control,ridge,categorical__IC176Q01JA_About once or twice a week,0.009706799184697433,0.009706799184697433,191
+attention_control,ridge,categorical__IC176Q05JA_About once or twice a month,-0.00940840253610773,0.00940840253610773,192
+attention_control,ridge,categorical__IC176Q04JA_About once or twice a week,-0.009351914344539332,0.009351914344539332,193
+attention_control,ridge,categorical__IC180Q02JA_Strongly agree,0.009342105052148731,0.009342105052148731,194
+attention_control,ridge,categorical__ST322Q01JA_More than half of the time,0.009301110948317655,0.009301110948317655,195
+attention_control,ridge,numeric__weekend_tutorials_level,0.009168792702925912,0.009168792702925912,196
+attention_control,ridge,categorical__IC179Q06JA_Agree,-0.008993893686212761,0.008993893686212761,197
+attention_control,ridge,categorical__ST322Q04JA_Less than half of the time,-0.008930561845078466,0.008930561845078466,198
+attention_control,ridge,categorical__IC176Q08JA_About once or twice a month,0.008766640905616766,0.008766640905616766,199
+attention_control,ridge,categorical__IC179Q01JA_Disagree,-0.008741350043964712,0.008741350043964712,200
+attention_control,ridge,categorical__IC176Q01JA_About once or twice a year,-0.008740982248958836,0.008740982248958836,201
+attention_control,ridge,categorical__IC174Q01JA_Never or almost never,0.008317651544559716,0.008317651544559716,202
+attention_control,ridge,categorical__IC174Q09JA_Never or almost never,-0.008054093764555738,0.008054093764555738,203
+attention_control,ridge,categorical__IC180Q02JA_Agree,-0.00803493948501128,0.00803493948501128,204
+attention_control,ridge,categorical__ST322Q07JA_Less than half of the time,-0.007800763962661505,0.007800763962661505,205
+attention_control,ridge,categorical__IC176Q03JA_About once or twice a week,0.007796017788650126,0.007796017788650126,206
+attention_control,ridge,categorical__IC176Q06JA_About once or twice a week,0.0076369056009285554,0.0076369056009285554,207
+attention_control,ridge,categorical__IC182Q01JA_Disagree,-0.007536818032971679,0.007536818032971679,208
+attention_control,ridge,categorical__IC182Q01JA_Agree,0.007234642285748617,0.007234642285748617,209
+attention_control,ridge,categorical__IC182Q01JA_Strongly disagree,0.007065165556551492,0.007065165556551492,210
+attention_control,ridge,categorical__IC182Q01JA_Strongly agree,-0.006762989816010496,0.006762989816010496,211
+attention_control,ridge,numeric__weekend_social_communication_level,-0.006614960107264072,0.006614960107264072,212
+attention_control,ridge,categorical__IC176Q05JA_Never or almost never,-0.0065775248572657674,0.0065775248572657674,213
+attention_control,ridge,numeric__weekday_social_communication_level,-0.006232159083375108,0.006232159083375108,214
+attention_control,ridge,categorical__ST322Q01JA_Less than half of the time,-0.00609237771812092,0.00609237771812092,215
+attention_control,ridge,categorical__IC179Q03JA_Agree,-0.0059739096549639836,0.0059739096549639836,216
+attention_control,ridge,categorical__IC174Q01JA_About once or twice a week,-0.005636516535484198,0.005636516535484198,217
+attention_control,ridge,numeric__weekend_content_creation_level,0.005503457673603858,0.005503457673603858,218
+attention_control,ridge,categorical__IC176Q03JA_Never or almost never,-0.005483131600623273,0.005483131600623273,219
+attention_control,ridge,categorical__ST322Q02JA_All or almost all of the time,-0.005125680645622751,0.005125680645622751,220
+attention_control,ridge,categorical__IC176Q01JA_About once or twice a month,-0.005046520717468158,0.005046520717468158,221
+attention_control,ridge,categorical__IC182Q02JA_Agree,0.004909417448916762,0.004909417448916762,222
+attention_control,ridge,categorical__IC176Q08JA_About once or twice a year,0.004741687262052493,0.004741687262052493,223
+attention_control,ridge,categorical__IC180Q08JA_Strongly agree,0.0047038794024231775,0.0047038794024231775,224
+attention_control,ridge,numeric__DIGDVPOL,-0.004610044271627423,0.004610044271627423,225
+attention_control,ridge,categorical__IC176Q07JA_About once or twice a month,0.004290054709280206,0.004290054709280206,226
+attention_control,ridge,categorical__IC174Q01JA_About once or twice a month,-0.004279723264332307,0.004279723264332307,227
+attention_control,ridge,numeric__weekday_tutorials_level,0.004266746953821735,0.004266746953821735,228
+attention_control,ridge,categorical__CNT_Philippines,0.004264943122108181,0.004264943122108181,229
+attention_control,ridge,categorical__IC176Q07JA_About once or twice a year,0.00423102030247677,0.00423102030247677,230
+attention_control,ridge,categorical__IC176Q07JA_About once or twice a week,0.004202509940244161,0.004202509940244161,231
+attention_control,ridge,categorical__IC174Q08JA_About once or twice a month,0.004100047074134933,0.004100047074134933,232
+attention_control,ridge,categorical__IC176Q02JA_About once or twice a week,-0.0037329683414848314,0.0037329683414848314,233
+attention_control,ridge,categorical__IC182Q03JA_Strongly disagree,-0.0036208939437288854,0.0036208939437288854,234
+attention_control,ridge,categorical__IC179Q05JA_Agree,-0.003203338855502845,0.003203338855502845,235
+attention_control,ridge,categorical__CNT_Austria,-0.003162928615386617,0.003162928615386617,236
+attention_control,ridge,categorical__IC174Q10JA_About once or twice a week,0.002853319734525107,0.002853319734525107,237
+attention_control,ridge,categorical__IMMIG_Second-Generation student,-0.0026694879277631947,0.0026694879277631947,238
+attention_control,ridge,numeric__DIGPREP,0.002620806379803138,0.002620806379803138,239
+attention_control,ridge,categorical__IC180Q07JA_Disagree,0.002491076913183889,0.002491076913183889,240
+attention_control,ridge,categorical__IC176Q02JA_Never or almost never,0.0023812519441394247,0.0023812519441394247,241
+attention_control,ridge,categorical__IC174Q07JA_About once or twice a month,0.002345826579031448,0.002345826579031448,242
+attention_control,ridge,numeric__NEGSCLIM,-0.0020039539812333664,0.0020039539812333664,243
+attention_control,ridge,categorical__IC174Q09JA_Every day or almost every day,-0.0019633064992678343,0.0019633064992678343,244
+attention_control,ridge,categorical__IC176Q05JA_About once or twice a week,0.0018819358229739812,0.0018819358229739812,245
+attention_control,ridge,categorical__IC180Q03JA_Agree,0.0013695965578367302,0.0013695965578367302,246
+attention_control,ridge,categorical__IC176Q08JA_About once or twice a week,-0.0008852820928300819,0.0008852820928300819,247
+attention_control,ridge,categorical__ST322Q06JA_More than half of the time,-0.0008569990995117274,0.0008569990995117274,248
+attention_control,ridge,categorical__IC182Q03JA_Agree,0.000788069726507259,0.000788069726507259,249
+attention_control,ridge,categorical__IC176Q03JA_About once or twice a year,-0.0007192907634999658,0.0007192907634999658,250
+attention_control,ridge,categorical__SC190Q09JA_Yes,-0.0006280205093226153,0.0006280205093226153,251
+attention_control,ridge,categorical__SC190Q09JA_No,0.0006280205070515868,0.0006280205070515868,252
+attention_control,ridge,categorical__IC174Q09JA_About once or twice a year,-0.00037542799487987765,0.00037542799487987765,253
+attention_control,ridge,categorical__IC182Q02JA_Strongly disagree,-0.00030195925979384125,0.00030195925979384125,254
+attention_control,ridge,numeric__weekday_content_creation_level,-0.0002920204115105338,0.0002920204115105338,255
+attention_control,ridge,categorical__IC179Q04JA_Strongly agree,-0.000226348148330794,0.000226348148330794,256
+attention_control,ridge,categorical__IC179Q06JA_Disagree,0.00012332404814564715,0.00012332404814564715,257
+attention_control,ridge,categorical__IC176Q02JA_About once or twice a year,-8.493089568120901e-05,8.493089568120901e-05,258
+attention_control,ridge,categorical__IC179Q05JA_Disagree,-7.550225269372935e-05,7.550225269372935e-05,259
+attention_control,ridge,categorical__ST322Q02JA_More than half of the time,-6.395474918014697e-05,6.395474918014697e-05,260
+attention_control,ridge,categorical__IC174Q09JA_About once or twice a month,-1.3798118872886468e-05,1.3798118872886468e-05,261
+attention_control,decision_tree,categorical__ST322Q03JA_All or almost all of the time,0.17308700808097316,0.17308700808097316,1
+attention_control,decision_tree,categorical__ST322Q07JA_Never or almost never,0.14121503896086324,0.14121503896086324,2
+attention_control,decision_tree,numeric__DIGDVPOL,0.12798466681250406,0.12798466681250406,3
+attention_control,decision_tree,categorical__ST322Q07JA_Not applicable,0.07582441679896253,0.07582441679896253,4
+attention_control,decision_tree,categorical__ST004D01T_Female,0.07526585555054416,0.07526585555054416,5
+attention_control,decision_tree,numeric__weekend_social_network_browsing_level,0.07149555204053178,0.07149555204053178,6
+attention_control,decision_tree,categorical__ST322Q03JA_More than half of the time,0.06747979743485293,0.06747979743485293,7
+attention_control,decision_tree,numeric__SCHSIZE,0.035570827121825056,0.035570827121825056,8
+attention_control,decision_tree,numeric__weekend_gaming_level,0.03187771716486894,0.03187771716486894,9
+attention_control,decision_tree,categorical__CNT_Canada,0.027919007033279104,0.027919007033279104,10
+attention_control,decision_tree,categorical__CNT_Cambodia,0.026261040478565714,0.026261040478565714,11
+attention_control,decision_tree,categorical__ST004D01T_Male,0.025079289093600753,0.025079289093600753,12
+attention_control,decision_tree,categorical__CNT_Kazakhstan,0.01492612762628653,0.01492612762628653,13
+attention_control,decision_tree,numeric__NEGSCLIM,0.013607083831732173,0.013607083831732173,14
+attention_control,decision_tree,categorical__CNT_Spain,0.0120106403342518,0.0120106403342518,15
+attention_control,decision_tree,categorical__CNT_Australia,0.00737513872408948,0.00737513872408948,16
+attention_control,decision_tree,categorical__CNT_United Kingdom,0.0071122330797155,0.0071122330797155,17
+attention_control,decision_tree,numeric__ESCS,0.0060409647392339425,0.0060409647392339425,18
+attention_control,decision_tree,numeric__weekend_practical_information_level,0.005615278499165346,0.005615278499165346,19
+attention_control,decision_tree,categorical__ST322Q07JA_Less than half of the time,0.0048456889554582975,0.0048456889554582975,20
+attention_control,decision_tree,numeric__OPENCUL,0.0048138607294216295,0.0048138607294216295,21
+attention_control,decision_tree,categorical__ST322Q01JA_Never or almost never,0.004648601816865704,0.004648601816865704,22
+attention_control,decision_tree,numeric__weekend_content_creation_level,0.004015734498866232,0.004015734498866232,23
+attention_control,decision_tree,numeric__weekday_practical_information_level,0.003950162203156395,0.003950162203156395,24
+attention_control,decision_tree,numeric__DIGPREP,0.0037126012414298586,0.0037126012414298586,25
+attention_control,decision_tree,numeric__GRADE,0.0034128446927310543,0.0034128446927310543,26
+attention_control,decision_tree,categorical__ST322Q04JA_Never or almost never,0.002928239610788966,0.002928239610788966,27
+attention_control,decision_tree,numeric__STUBEHA,0.002776932418101473,0.002776932418101473,28
+attention_control,decision_tree,categorical__ST322Q06JA_Never or almost never,0.0025399879586074287,0.0025399879586074287,29
+attention_control,decision_tree,numeric__STRATIO,0.002455998652163034,0.002455998652163034,30
+attention_control,decision_tree,categorical__ST322Q02JA_Less than half of the time,0.002415475954890372,0.002415475954890372,31
+attention_control,decision_tree,categorical__IC180Q07JA_Agree,0.0020666749305801742,0.0020666749305801742,32
+attention_control,decision_tree,categorical__CNT_Paraguay,0.0017291036437916884,0.0017291036437916884,33
+attention_control,decision_tree,categorical__ST322Q04JA_Not applicable,0.0012539021446938976,0.0012539021446938976,34
+attention_control,decision_tree,categorical__IC182Q02JA_Agree,0.001242890183697371,0.001242890183697371,35
+attention_control,decision_tree,numeric__weekday_content_creation_level,0.0011189304654941501,0.0011189304654941501,36
+attention_control,decision_tree,categorical__ST322Q03JA_Never or almost never,0.0011047586686207594,0.0011047586686207594,37
+attention_control,decision_tree,categorical__SC190Q09JA_Yes,0.0008478650161089157,0.0008478650161089157,38
+attention_control,decision_tree,categorical__ST322Q03JA_Not applicable,0.0007927042593736527,0.0007927042593736527,39
+attention_control,decision_tree,numeric__weekend_tutorials_level,0.0006747129123288851,0.0006747129123288851,40
+attention_control,decision_tree,categorical__IC179Q01JA_Strongly disagree,0.0005121273595875325,0.0005121273595875325,41
+attention_control,decision_tree,numeric__AGE,0.0003925182773963883,0.0003925182773963883,42
+attention_control,decision_tree,categorical__IMMIG_Second-Generation student,0.0,0.0,43
+attention_control,decision_tree,categorical__CNT_Uruguay,0.0,0.0,44
+attention_control,decision_tree,numeric__weekday_gaming_level,0.0,0.0,45
+attention_control,decision_tree,categorical__CNT_Viet Nam,0.0,0.0,46
+attention_control,decision_tree,categorical__CNT_Uzbekistan,0.0,0.0,47
+attention_control,decision_tree,categorical__CNT_Poland,0.0,0.0,48
+attention_control,decision_tree,categorical__CNT_Portugal,0.0,0.0,49
+attention_control,decision_tree,categorical__CNT_Qatar,0.0,0.0,50
+attention_control,decision_tree,categorical__CNT_Republic of Moldova,0.0,0.0,51
+attention_control,decision_tree,categorical__IC176Q04JA_Every day or almost every day,0.0,0.0,52
+attention_control,decision_tree,categorical__IC176Q04JA_Never or almost never,0.0,0.0,53
+attention_control,decision_tree,categorical__IC176Q05JA_About once or twice a month,0.0,0.0,54
+attention_control,decision_tree,categorical__IC176Q05JA_About once or twice a week,0.0,0.0,55
+attention_control,decision_tree,categorical__IC176Q05JA_About once or twice a year,0.0,0.0,56
+attention_control,decision_tree,categorical__IC176Q05JA_Every day or almost every day,0.0,0.0,57
+attention_control,decision_tree,categorical__IC176Q05JA_Never or almost never,0.0,0.0,58
+attention_control,decision_tree,categorical__CNT_North Macedonia,0.0,0.0,59
+attention_control,decision_tree,categorical__CNT_Palestinian Authority,0.0,0.0,60
+attention_control,decision_tree,categorical__CNT_Panama,0.0,0.0,61
+attention_control,decision_tree,categorical__CNT_Peru,0.0,0.0,62
+attention_control,decision_tree,categorical__CNT_Philippines,0.0,0.0,63
+attention_control,decision_tree,categorical__CNT_Switzerland,0.0,0.0,64
+attention_control,decision_tree,categorical__CNT_Ukrainian regions (18 of 27),0.0,0.0,65
+attention_control,decision_tree,categorical__CNT_United Arab Emirates,0.0,0.0,66
+attention_control,decision_tree,categorical__CNT_Thailand,0.0,0.0,67
+attention_control,decision_tree,categorical__CNT_Türkiye,0.0,0.0,68
+attention_control,decision_tree,numeric__weekday_social_communication_level,0.0,0.0,69
+attention_control,decision_tree,categorical__IC176Q08JA_About once or twice a month,0.0,0.0,70
+attention_control,decision_tree,categorical__IC176Q07JA_Never or almost never,0.0,0.0,71
+attention_control,decision_tree,categorical__IC176Q07JA_Every day or almost every day,0.0,0.0,72
+attention_control,decision_tree,categorical__IC176Q08JA_About once or twice a week,0.0,0.0,73
+attention_control,decision_tree,categorical__IC174Q01JA_About once or twice a month,0.0,0.0,74
+attention_control,decision_tree,categorical__IC176Q08JA_About once or twice a year,0.0,0.0,75
+attention_control,decision_tree,categorical__IC176Q08JA_Every day or almost every day,0.0,0.0,76
+attention_control,decision_tree,categorical__IC176Q08JA_Never or almost never,0.0,0.0,77
+attention_control,decision_tree,categorical__IC174Q01JA_Never or almost never,0.0,0.0,78
+attention_control,decision_tree,categorical__IC174Q07JA_About once or twice a month,0.0,0.0,79
+attention_control,decision_tree,categorical__IC174Q07JA_About once or twice a week,0.0,0.0,80
+attention_control,decision_tree,categorical__IC174Q07JA_About once or twice a year,0.0,0.0,81
+attention_control,decision_tree,categorical__IC174Q07JA_Every day or almost every day,0.0,0.0,82
+attention_control,decision_tree,categorical__IC174Q01JA_About once or twice a week,0.0,0.0,83
+attention_control,decision_tree,categorical__IC174Q01JA_About once or twice a year,0.0,0.0,84
+attention_control,decision_tree,categorical__IC174Q01JA_Every day or almost every day,0.0,0.0,85
+attention_control,decision_tree,categorical__IC174Q08JA_About once or twice a year,0.0,0.0,86
+attention_control,decision_tree,categorical__IC174Q08JA_Every day or almost every day,0.0,0.0,87
+attention_control,decision_tree,categorical__IC174Q08JA_Never or almost never,0.0,0.0,88
+attention_control,decision_tree,categorical__IC174Q09JA_About once or twice a month,0.0,0.0,89
+attention_control,decision_tree,categorical__IC174Q09JA_About once or twice a week,0.0,0.0,90
+attention_control,decision_tree,categorical__IC174Q09JA_About once or twice a year,0.0,0.0,91
+attention_control,decision_tree,categorical__IC174Q09JA_Every day or almost every day,0.0,0.0,92
+attention_control,decision_tree,categorical__IC174Q09JA_Never or almost never,0.0,0.0,93
+attention_control,decision_tree,categorical__IC174Q10JA_About once or twice a month,0.0,0.0,94
+attention_control,decision_tree,categorical__IC174Q10JA_About once or twice a week,0.0,0.0,95
+attention_control,decision_tree,categorical__IC174Q10JA_About once or twice a year,0.0,0.0,96
+attention_control,decision_tree,categorical__IC174Q10JA_Every day or almost every day,0.0,0.0,97
+attention_control,decision_tree,categorical__IC174Q10JA_Never or almost never,0.0,0.0,98
+attention_control,decision_tree,categorical__IC174Q07JA_Never or almost never,0.0,0.0,99
+attention_control,decision_tree,categorical__IC174Q08JA_About once or twice a month,0.0,0.0,100
+attention_control,decision_tree,categorical__IC174Q08JA_About once or twice a week,0.0,0.0,101
+attention_control,decision_tree,categorical__IC176Q01JA_Every day or almost every day,0.0,0.0,102
+attention_control,decision_tree,categorical__IC176Q01JA_About once or twice a year,0.0,0.0,103
+attention_control,decision_tree,categorical__ST322Q01JA_About half of the time,0.0,0.0,104
+attention_control,decision_tree,categorical__IC176Q01JA_Never or almost never,0.0,0.0,105
+attention_control,decision_tree,categorical__IC176Q02JA_Every day or almost every day,0.0,0.0,106
+attention_control,decision_tree,categorical__IC176Q02JA_About once or twice a month,0.0,0.0,107
+attention_control,decision_tree,categorical__IC176Q02JA_About once or twice a week,0.0,0.0,108
+attention_control,decision_tree,categorical__IC176Q02JA_About once or twice a year,0.0,0.0,109
+attention_control,decision_tree,categorical__IC176Q03JA_About once or twice a year,0.0,0.0,110
+attention_control,decision_tree,categorical__IC176Q03JA_Every day or almost every day,0.0,0.0,111
+attention_control,decision_tree,categorical__IC176Q03JA_Never or almost never,0.0,0.0,112
+attention_control,decision_tree,categorical__IC176Q04JA_About once or twice a month,0.0,0.0,113
+attention_control,decision_tree,categorical__IC176Q04JA_About once or twice a week,0.0,0.0,114
+attention_control,decision_tree,categorical__IC176Q02JA_Never or almost never,0.0,0.0,115
+attention_control,decision_tree,categorical__IC176Q03JA_About once or twice a month,0.0,0.0,116
+attention_control,decision_tree,categorical__IC176Q03JA_About once or twice a week,0.0,0.0,117
+attention_control,decision_tree,categorical__ST322Q01JA_Less than half of the time,0.0,0.0,118
+attention_control,decision_tree,categorical__ST322Q01JA_All or almost all of the time,0.0,0.0,119
+attention_control,decision_tree,categorical__IC176Q04JA_About once or twice a year,0.0,0.0,120
+attention_control,decision_tree,categorical__ST322Q01JA_More than half of the time,0.0,0.0,121
+attention_control,decision_tree,categorical__ST322Q02JA_All or almost all of the time,0.0,0.0,122
+attention_control,decision_tree,categorical__IC176Q06JA_About once or twice a month,0.0,0.0,123
+attention_control,decision_tree,categorical__IC176Q06JA_About once or twice a week,0.0,0.0,124
+attention_control,decision_tree,categorical__IC176Q06JA_About once or twice a year,0.0,0.0,125
+attention_control,decision_tree,categorical__IC176Q06JA_Every day or almost every day,0.0,0.0,126
+attention_control,decision_tree,categorical__IC176Q06JA_Never or almost never,0.0,0.0,127
+attention_control,decision_tree,categorical__IC176Q07JA_About once or twice a month,0.0,0.0,128
+attention_control,decision_tree,categorical__IC176Q07JA_About once or twice a week,0.0,0.0,129
+attention_control,decision_tree,categorical__IC176Q07JA_About once or twice a year,0.0,0.0,130
+attention_control,decision_tree,categorical__CNT_New Zealand,0.0,0.0,131
+attention_control,decision_tree,categorical__CNT_Slovenia,0.0,0.0,132
+attention_control,decision_tree,numeric__weekday_social_network_browsing_level,0.0,0.0,133
+attention_control,decision_tree,categorical__ST322Q04JA_More than half of the time,0.0,0.0,134
+attention_control,decision_tree,categorical__ST322Q04JA_Less than half of the time,0.0,0.0,135
+attention_control,decision_tree,categorical__ST322Q04JA_All or almost all of the time,0.0,0.0,136
+attention_control,decision_tree,categorical__ST322Q04JA_About half of the time,0.0,0.0,137
+attention_control,decision_tree,categorical__ST322Q03JA_About half of the time,0.0,0.0,138
+attention_control,decision_tree,categorical__ST322Q03JA_Less than half of the time,0.0,0.0,139
+attention_control,decision_tree,categorical__ST322Q02JA_Never or almost never,0.0,0.0,140
+attention_control,decision_tree,categorical__ST322Q02JA_Not applicable,0.0,0.0,141
+attention_control,decision_tree,categorical__ST322Q01JA_Not applicable,0.0,0.0,142
+attention_control,decision_tree,categorical__ST322Q02JA_About half of the time,0.0,0.0,143
+attention_control,decision_tree,categorical__ST322Q02JA_More than half of the time,0.0,0.0,144
+attention_control,decision_tree,categorical__ST322Q07JA_All or almost all of the time,0.0,0.0,145
+attention_control,decision_tree,categorical__ST322Q06JA_Not applicable,0.0,0.0,146
+attention_control,decision_tree,categorical__ST322Q07JA_About half of the time,0.0,0.0,147
+attention_control,decision_tree,categorical__ST322Q07JA_More than half of the time,0.0,0.0,148
+attention_control,decision_tree,categorical__ST322Q06JA_All or almost all of the time,0.0,0.0,149
+attention_control,decision_tree,categorical__IC179Q03JA_Disagree,0.0,0.0,150
+attention_control,decision_tree,categorical__IC179Q03JA_Strongly agree,0.0,0.0,151
+attention_control,decision_tree,categorical__IC179Q03JA_Strongly disagree,0.0,0.0,152
+attention_control,decision_tree,categorical__IC179Q04JA_Agree,0.0,0.0,153
+attention_control,decision_tree,categorical__IC179Q04JA_Disagree,0.0,0.0,154
+attention_control,decision_tree,categorical__IC179Q04JA_Strongly agree,0.0,0.0,155
+attention_control,decision_tree,categorical__IC179Q04JA_Strongly disagree,0.0,0.0,156
+attention_control,decision_tree,categorical__IC179Q05JA_Agree,0.0,0.0,157
+attention_control,decision_tree,categorical__IC179Q05JA_Disagree,0.0,0.0,158
+attention_control,decision_tree,categorical__IC179Q05JA_Strongly agree,0.0,0.0,159
+attention_control,decision_tree,categorical__IC179Q05JA_Strongly disagree,0.0,0.0,160
+attention_control,decision_tree,categorical__IC179Q06JA_Agree,0.0,0.0,161
+attention_control,decision_tree,categorical__IC179Q01JA_Agree,0.0,0.0,162
+attention_control,decision_tree,categorical__ST322Q06JA_Less than half of the time,0.0,0.0,163
+attention_control,decision_tree,categorical__ST322Q06JA_More than half of the time,0.0,0.0,164
+attention_control,decision_tree,categorical__ST322Q06JA_About half of the time,0.0,0.0,165
+attention_control,decision_tree,categorical__IC180Q02JA_Agree,0.0,0.0,166
+attention_control,decision_tree,categorical__IC179Q06JA_Strongly disagree,0.0,0.0,167
+attention_control,decision_tree,categorical__IC179Q06JA_Strongly agree,0.0,0.0,168
+attention_control,decision_tree,categorical__IC180Q02JA_Disagree,0.0,0.0,169
+attention_control,decision_tree,categorical__IC180Q03JA_Agree,0.0,0.0,170
+attention_control,decision_tree,categorical__IC180Q03JA_Disagree,0.0,0.0,171
+attention_control,decision_tree,categorical__IC180Q02JA_Strongly disagree,0.0,0.0,172
+attention_control,decision_tree,categorical__IC180Q02JA_Strongly agree,0.0,0.0,173
+attention_control,decision_tree,categorical__IC180Q07JA_Disagree,0.0,0.0,174
+attention_control,decision_tree,categorical__IC180Q07JA_Strongly agree,0.0,0.0,175
+attention_control,decision_tree,categorical__IC180Q07JA_Strongly disagree,0.0,0.0,176
+attention_control,decision_tree,categorical__IC180Q08JA_Agree,0.0,0.0,177
+attention_control,decision_tree,categorical__IC180Q08JA_Disagree,0.0,0.0,178
+attention_control,decision_tree,categorical__IC180Q08JA_Strongly agree,0.0,0.0,179
+attention_control,decision_tree,categorical__IC180Q03JA_Strongly agree,0.0,0.0,180
+attention_control,decision_tree,categorical__IC180Q03JA_Strongly disagree,0.0,0.0,181
+attention_control,decision_tree,categorical__IC182Q01JA_Agree,0.0,0.0,182
+attention_control,decision_tree,categorical__IC180Q08JA_Strongly disagree,0.0,0.0,183
+attention_control,decision_tree,categorical__IC182Q01JA_Strongly agree,0.0,0.0,184
+attention_control,decision_tree,categorical__IC182Q01JA_Disagree,0.0,0.0,185
+attention_control,decision_tree,categorical__IC182Q02JA_Disagree,0.0,0.0,186
+attention_control,decision_tree,categorical__IC182Q02JA_Strongly agree,0.0,0.0,187
+attention_control,decision_tree,categorical__IC182Q02JA_Strongly disagree,0.0,0.0,188
+attention_control,decision_tree,categorical__IC182Q01JA_Strongly disagree,0.0,0.0,189
+attention_control,decision_tree,categorical__IC182Q03JA_Agree,0.0,0.0,190
+attention_control,decision_tree,categorical__IC182Q03JA_Disagree,0.0,0.0,191
+attention_control,decision_tree,categorical__IC182Q03JA_Strongly disagree,0.0,0.0,192
+attention_control,decision_tree,categorical__IC182Q03JA_Strongly agree,0.0,0.0,193
+attention_control,decision_tree,categorical__IC179Q06JA_Disagree,0.0,0.0,194
+attention_control,decision_tree,categorical__IC179Q01JA_Disagree,0.0,0.0,195
+attention_control,decision_tree,categorical__IC179Q01JA_Strongly agree,0.0,0.0,196
+attention_control,decision_tree,categorical__IC179Q03JA_Agree,0.0,0.0,197
+attention_control,decision_tree,categorical__CNT_Austria,0.0,0.0,198
+attention_control,decision_tree,categorical__CNT_Argentina,0.0,0.0,199
+attention_control,decision_tree,categorical__CNT_Albania,0.0,0.0,200
+attention_control,decision_tree,categorical__SC190Q09JA_No,0.0,0.0,201
+attention_control,decision_tree,categorical__CNT_Baku (Azerbaijan),0.0,0.0,202
+attention_control,decision_tree,categorical__CNT_Belgium,0.0,0.0,203
+attention_control,decision_tree,categorical__CNT_Brazil,0.0,0.0,204
+attention_control,decision_tree,categorical__CNT_Brunei Darussalam,0.0,0.0,205
+attention_control,decision_tree,categorical__CNT_Costa Rica,0.0,0.0,206
+attention_control,decision_tree,categorical__CNT_Croatia,0.0,0.0,207
+attention_control,decision_tree,categorical__CNT_Czech Republic,0.0,0.0,208
+attention_control,decision_tree,categorical__CNT_Denmark,0.0,0.0,209
+attention_control,decision_tree,categorical__CNT_Bulgaria,0.0,0.0,210
+attention_control,decision_tree,categorical__CNT_Chile,0.0,0.0,211
+attention_control,decision_tree,categorical__CNT_Chinese Taipei,0.0,0.0,212
+attention_control,decision_tree,categorical__CNT_Colombia,0.0,0.0,213
+attention_control,decision_tree,categorical__CNT_France,0.0,0.0,214
+attention_control,decision_tree,categorical__CNT_Georgia,0.0,0.0,215
+attention_control,decision_tree,categorical__CNT_Germany,0.0,0.0,216
+attention_control,decision_tree,categorical__CNT_Greece,0.0,0.0,217
+attention_control,decision_tree,categorical__CNT_Guatemala,0.0,0.0,218
+attention_control,decision_tree,categorical__CNT_Hong Kong (China),0.0,0.0,219
+attention_control,decision_tree,categorical__CNT_Hungary,0.0,0.0,220
+attention_control,decision_tree,categorical__CNT_Iceland,0.0,0.0,221
+attention_control,decision_tree,categorical__CNT_Indonesia,0.0,0.0,222
+attention_control,decision_tree,categorical__CNT_Ireland,0.0,0.0,223
+attention_control,decision_tree,categorical__CNT_Italy,0.0,0.0,224
+attention_control,decision_tree,categorical__CNT_Jamaica,0.0,0.0,225
+attention_control,decision_tree,categorical__CNT_Dominican Republic,0.0,0.0,226
+attention_control,decision_tree,categorical__CNT_El Salvador,0.0,0.0,227
+attention_control,decision_tree,categorical__CNT_Estonia,0.0,0.0,228
+attention_control,decision_tree,categorical__CNT_Finland,0.0,0.0,229
+attention_control,decision_tree,categorical__CNT_Latvia,0.0,0.0,230
+attention_control,decision_tree,categorical__CNT_Kosovo,0.0,0.0,231
+attention_control,decision_tree,categorical__CNT_Korea,0.0,0.0,232
+attention_control,decision_tree,categorical__CNT_Jordan,0.0,0.0,233
+attention_control,decision_tree,categorical__CNT_Malta,0.0,0.0,234
+attention_control,decision_tree,categorical__CNT_Lithuania,0.0,0.0,235
+attention_control,decision_tree,categorical__CNT_Malaysia,0.0,0.0,236
+attention_control,decision_tree,categorical__CNT_Macao (China),0.0,0.0,237
+attention_control,decision_tree,categorical__ST250Q02JA_No,0.0,0.0,238
+attention_control,decision_tree,categorical__ST250Q02JA_Yes,0.0,0.0,239
+attention_control,decision_tree,categorical__ST250Q04JA_No,0.0,0.0,240
+attention_control,decision_tree,categorical__ST250Q04JA_Yes,0.0,0.0,241
+attention_control,decision_tree,categorical__ST250Q05JA_No,0.0,0.0,242
+attention_control,decision_tree,categorical__IMMIG_First-Generation student,0.0,0.0,243
+attention_control,decision_tree,categorical__IMMIG_Native student,0.0,0.0,244
+attention_control,decision_tree,numeric__weekday_tutorials_level,0.0,0.0,245
+attention_control,decision_tree,categorical__IC176Q01JA_About once or twice a week,0.0,0.0,246
+attention_control,decision_tree,categorical__IC176Q01JA_About once or twice a month,0.0,0.0,247
+attention_control,decision_tree,categorical__ST250Q05JA_Yes,0.0,0.0,248
+attention_control,decision_tree,categorical__CNT_Mexico,0.0,0.0,249
+attention_control,decision_tree,categorical__CNT_Morocco,0.0,0.0,250
+attention_control,decision_tree,categorical__CNT_Netherlands,0.0,0.0,251
+attention_control,decision_tree,categorical__CNT_Montenegro,0.0,0.0,252
+attention_control,decision_tree,categorical__CNT_Mongolia,0.0,0.0,253
+attention_control,decision_tree,numeric__weekend_internet_entertainment_level,0.0,0.0,254
+attention_control,decision_tree,categorical__CNT_Slovak Republic,0.0,0.0,255
+attention_control,decision_tree,numeric__weekend_social_communication_level,0.0,0.0,256
+attention_control,decision_tree,categorical__CNT_Romania,0.0,0.0,257
+attention_control,decision_tree,categorical__CNT_Saudi Arabia,0.0,0.0,258
+attention_control,decision_tree,categorical__CNT_Serbia,0.0,0.0,259
+attention_control,decision_tree,categorical__CNT_Singapore,0.0,0.0,260
+attention_control,decision_tree,numeric__weekday_internet_entertainment_level,0.0,0.0,261
+life_satisfaction,ridge,categorical__CNT_Saudi Arabia,0.6028221610606207,0.6028221610606207,1
+life_satisfaction,ridge,categorical__CNT_United Arab Emirates,0.2406189872762594,0.2406189872762594,2
+life_satisfaction,ridge,categorical__CNT_Brazil,-0.22127902721056794,0.22127902721056794,3
+life_satisfaction,ridge,categorical__CNT_Macao (China),-0.22030203936463053,0.22030203936463053,4
+life_satisfaction,ridge,categorical__CNT_Hong Kong (China),-0.20127716092981687,0.20127716092981687,5
+life_satisfaction,ridge,categorical__ST322Q07JA_Never or almost never,0.1596140519110955,0.1596140519110955,6
+life_satisfaction,ridge,categorical__ST322Q07JA_Not applicable,0.15484240378350742,0.15484240378350742,7
+life_satisfaction,ridge,categorical__CNT_New Zealand,-0.15429881128363224,0.15429881128363224,8
+life_satisfaction,ridge,categorical__IC176Q06JA_Every day or almost every day,0.14790927854784514,0.14790927854784514,9
+life_satisfaction,ridge,categorical__IC179Q01JA_Strongly agree,0.1369999975476304,0.1369999975476304,10
+life_satisfaction,ridge,categorical__ST322Q07JA_All or almost all of the time,-0.13654143219645112,0.13654143219645112,11
+life_satisfaction,ridge,categorical__ST322Q07JA_More than half of the time,-0.12579487370548653,0.12579487370548653,12
+life_satisfaction,ridge,categorical__IC182Q01JA_Strongly agree,0.11425204584148639,0.11425204584148639,13
+life_satisfaction,ridge,categorical__ST322Q06JA_Not applicable,0.11159856932758433,0.11159856932758433,14
+life_satisfaction,ridge,categorical__IC180Q03JA_Strongly agree,0.10377555490294685,0.10377555490294685,15
+life_satisfaction,ridge,categorical__CNT_Netherlands,0.10257156255109623,0.10257156255109623,16
+life_satisfaction,ridge,categorical__ST004D01T_Male,0.10032875032006612,0.10032875032006612,17
+life_satisfaction,ridge,categorical__ST004D01T_Female,-0.10032875031943667,0.10032875031943667,18
+life_satisfaction,ridge,categorical__IC179Q06JA_Strongly agree,0.0995180760032985,0.0995180760032985,19
+life_satisfaction,ridge,categorical__IC174Q09JA_Every day or almost every day,0.09666894928194841,0.09666894928194841,20
+life_satisfaction,ridge,categorical__IC176Q01JA_Every day or almost every day,0.09381136211511422,0.09381136211511422,21
+life_satisfaction,ridge,categorical__IC179Q01JA_Strongly disagree,-0.08761340125877581,0.08761340125877581,22
+life_satisfaction,ridge,categorical__IC176Q06JA_Never or almost never,-0.08713294809089955,0.08713294809089955,23
+life_satisfaction,ridge,categorical__CNT_Ireland,-0.08674673439452867,0.08674673439452867,24
+life_satisfaction,ridge,categorical__CNT_Mexico,0.08508267459690383,0.08508267459690383,25
+life_satisfaction,ridge,categorical__IC176Q01JA_Never or almost never,-0.08316251998730428,0.08316251998730428,26
+life_satisfaction,ridge,categorical__IC182Q01JA_Strongly disagree,-0.07412765582195975,0.07412765582195975,27
+life_satisfaction,ridge,categorical__IMMIG_Native student,0.07400996680195901,0.07400996680195901,28
+life_satisfaction,ridge,categorical__ST322Q06JA_About half of the time,-0.0729166660569481,0.0729166660569481,29
+life_satisfaction,ridge,categorical__IC176Q06JA_About once or twice a year,-0.07221975500774849,0.07221975500774849,30
+life_satisfaction,ridge,categorical__IC176Q07JA_Every day or almost every day,0.06930604024788967,0.06930604024788967,31
+life_satisfaction,ridge,categorical__ST322Q04JA_All or almost all of the time,0.06929633710013729,0.06929633710013729,32
+life_satisfaction,ridge,categorical__CNT_Panama,-0.06820225663870355,0.06820225663870355,33
+life_satisfaction,ridge,categorical__ST322Q06JA_Never or almost never,0.06316753124319312,0.06316753124319312,34
+life_satisfaction,ridge,categorical__IC179Q04JA_Strongly agree,0.06158732358704916,0.06158732358704916,35
+life_satisfaction,ridge,categorical__ST322Q01JA_Less than half of the time,-0.059909006590545634,0.059909006590545634,36
+life_satisfaction,ridge,categorical__ST322Q07JA_About half of the time,-0.059150157442792554,0.059150157442792554,37
+life_satisfaction,ridge,categorical__IC180Q03JA_Strongly disagree,-0.0586704393787079,0.0586704393787079,38
+life_satisfaction,ridge,categorical__IC179Q01JA_Disagree,-0.05730463963092465,0.05730463963092465,39
+life_satisfaction,ridge,categorical__ST322Q06JA_More than half of the time,-0.05597830388761595,0.05597830388761595,40
+life_satisfaction,ridge,categorical__IC176Q07JA_About once or twice a year,-0.05536487456005093,0.05536487456005093,41
+life_satisfaction,ridge,categorical__ST322Q06JA_Less than half of the time,-0.05264115568536447,0.05264115568536447,42
+life_satisfaction,ridge,categorical__IC176Q07JA_Never or almost never,-0.0518516443094168,0.0518516443094168,43
+life_satisfaction,ridge,categorical__IC180Q07JA_Strongly agree,0.051451987484087545,0.051451987484087545,44
+life_satisfaction,ridge,categorical__IC180Q08JA_Disagree,-0.0513281084797308,0.0513281084797308,45
+life_satisfaction,ridge,categorical__IMMIG_Second-Generation student,-0.049510723221987574,0.049510723221987574,46
+life_satisfaction,ridge,categorical__IC180Q08JA_Strongly agree,0.049160750471307135,0.049160750471307135,47
+life_satisfaction,ridge,categorical__ST250Q04JA_Yes,0.0489890284415025,0.0489890284415025,48
+life_satisfaction,ridge,categorical__ST250Q04JA_No,-0.04898902844091964,0.04898902844091964,49
+life_satisfaction,ridge,categorical__IC174Q09JA_About once or twice a year,-0.048675386563976616,0.048675386563976616,50
+life_satisfaction,ridge,categorical__ST250Q02JA_Yes,0.0484344772723654,0.0484344772723654,51
+life_satisfaction,ridge,categorical__ST250Q02JA_No,-0.048434477271851496,0.048434477271851496,52
+life_satisfaction,ridge,categorical__ST322Q01JA_All or almost all of the time,0.04833149508015678,0.04833149508015678,53
+life_satisfaction,ridge,categorical__IC174Q10JA_Every day or almost every day,0.04822098203304447,0.04822098203304447,54
+life_satisfaction,ridge,categorical__IC182Q03JA_Strongly disagree,-0.04729787710655414,0.04729787710655414,55
+life_satisfaction,ridge,categorical__ST322Q02JA_Less than half of the time,-0.0466355626095397,0.0466355626095397,56
+life_satisfaction,ridge,categorical__ST322Q02JA_All or almost all of the time,0.04447623785455094,0.04447623785455094,57
+life_satisfaction,ridge,categorical__IC182Q01JA_Disagree,-0.04281867159329933,0.04281867159329933,58
+life_satisfaction,ridge,categorical__IC179Q06JA_Strongly disagree,-0.04175301846298463,0.04175301846298463,59
+life_satisfaction,ridge,categorical__IC176Q07JA_About once or twice a week,0.041117291182303416,0.041117291182303416,60
+life_satisfaction,ridge,categorical__IC179Q06JA_Disagree,-0.039420638294779105,0.039420638294779105,61
+life_satisfaction,ridge,numeric__ESCS,0.03748837464381021,0.03748837464381021,62
+life_satisfaction,ridge,categorical__IC176Q03JA_Never or almost never,0.03702731264505363,0.03702731264505363,63
+life_satisfaction,ridge,categorical__ST322Q04JA_About half of the time,-0.03596226672140143,0.03596226672140143,64
+life_satisfaction,ridge,categorical__CNT_Slovenia,-0.03581790941474846,0.03581790941474846,65
+life_satisfaction,ridge,categorical__IC179Q03JA_Strongly disagree,0.03578934946100576,0.03578934946100576,66
+life_satisfaction,ridge,categorical__IC176Q04JA_Every day or almost every day,0.03577920118465355,0.03577920118465355,67
+life_satisfaction,ridge,categorical__IC179Q04JA_Disagree,-0.03575556859795244,0.03575556859795244,68
+life_satisfaction,ridge,categorical__IC176Q02JA_About once or twice a year,0.03406041402365487,0.03406041402365487,69
+life_satisfaction,ridge,categorical__IC180Q02JA_Strongly agree,0.03357569112141765,0.03357569112141765,70
+life_satisfaction,ridge,categorical__IC174Q09JA_Never or almost never,-0.033526917565942296,0.033526917565942296,71
+life_satisfaction,ridge,categorical__IC176Q08JA_Never or almost never,-0.03338307614436074,0.03338307614436074,72
+life_satisfaction,ridge,categorical__IC176Q02JA_Every day or almost every day,-0.032329591391212734,0.032329591391212734,73
+life_satisfaction,ridge,categorical__IC182Q02JA_Strongly agree,0.031830876190115855,0.031830876190115855,74
+life_satisfaction,ridge,categorical__IC174Q10JA_Never or almost never,-0.03176180487189616,0.03176180487189616,75
+life_satisfaction,ridge,categorical__IC182Q02JA_Disagree,-0.03136130812141029,0.03136130812141029,76
+life_satisfaction,ridge,categorical__IC180Q07JA_Disagree,-0.031332644161135674,0.031332644161135674,77
+life_satisfaction,ridge,categorical__IC180Q03JA_Disagree,-0.03117653862188285,0.03117653862188285,78
+life_satisfaction,ridge,categorical__IC180Q08JA_Agree,0.031159055554717707,0.031159055554717707,79
+life_satisfaction,ridge,categorical__IC176Q06JA_About once or twice a week,0.03054219593224227,0.03054219593224227,80
+life_satisfaction,ridge,categorical__IC182Q03JA_Agree,0.03045265443303541,0.03045265443303541,81
+life_satisfaction,ridge,categorical__IC174Q07JA_Every day or almost every day,0.030449153820294905,0.030449153820294905,82
+life_satisfaction,ridge,categorical__CNT_Spain,-0.029854174090590727,0.029854174090590727,83
+life_satisfaction,ridge,categorical__ST250Q05JA_Yes,0.02955748143999953,0.02955748143999953,84
+life_satisfaction,ridge,categorical__ST250Q05JA_No,-0.02955748143944819,0.02955748143944819,85
+life_satisfaction,ridge,categorical__IC176Q05JA_Every day or almost every day,0.029392720115898278,0.029392720115898278,86
+life_satisfaction,ridge,categorical__IC174Q10JA_About once or twice a year,-0.02907464612101321,0.02907464612101321,87
+life_satisfaction,ridge,categorical__IC180Q08JA_Strongly disagree,-0.028991697545716098,0.028991697545716098,88
+life_satisfaction,ridge,categorical__ST322Q04JA_Less than half of the time,-0.028588711105521324,0.028588711105521324,89
+life_satisfaction,ridge,categorical__IC176Q04JA_About once or twice a year,-0.026754520312070092,0.026754520312070092,90
+life_satisfaction,ridge,categorical__ST322Q04JA_Never or almost never,0.026571454815404648,0.026571454815404648,91
+life_satisfaction,ridge,categorical__IC176Q02JA_About once or twice a month,0.026352684877414986,0.026352684877414986,92
+life_satisfaction,ridge,categorical__IC182Q03JA_Strongly agree,0.025523531723294322,0.025523531723294322,93
+life_satisfaction,ridge,categorical__IC176Q08JA_About once or twice a week,0.02548996438927835,0.02548996438927835,94
+life_satisfaction,ridge,categorical__IC180Q02JA_Disagree,-0.02503398248935855,0.02503398248935855,95
+life_satisfaction,ridge,categorical__IC180Q07JA_Strongly disagree,-0.024763379539947065,0.024763379539947065,96
+life_satisfaction,ridge,numeric__weekend_tutorials_level,-0.024596645761875528,0.024596645761875528,97
+life_satisfaction,ridge,categorical__IMMIG_First-Generation student,-0.024499243579496774,0.024499243579496774,98
+life_satisfaction,ridge,categorical__IC176Q05JA_About once or twice a year,-0.02435393607481683,0.02435393607481683,99
+life_satisfaction,ridge,categorical__ST322Q03JA_All or almost all of the time,0.02271243029947869,0.02271243029947869,100
+life_satisfaction,ridge,categorical__IC176Q03JA_Every day or almost every day,-0.02181573885737295,0.02181573885737295,101
+life_satisfaction,ridge,categorical__IC179Q05JA_Strongly agree,0.021312478467018402,0.021312478467018402,102
+life_satisfaction,ridge,categorical__ST322Q02JA_About half of the time,-0.020818097245133584,0.020818097245133584,103
+life_satisfaction,ridge,categorical__ST322Q04JA_Not applicable,-0.020613241275561328,0.020613241275561328,104
+life_satisfaction,ridge,categorical__ST322Q02JA_Not applicable,0.020612428058297015,0.020612428058297015,105
+life_satisfaction,ridge,categorical__IC180Q02JA_Agree,-0.020393853614563244,0.020393853614563244,106
+life_satisfaction,ridge,categorical__ST322Q01JA_More than half of the time,0.02026675612253141,0.02026675612253141,107
+life_satisfaction,ridge,categorical__IC174Q01JA_About once or twice a year,-0.020180504833254797,0.020180504833254797,108
+life_satisfaction,ridge,categorical__IC176Q01JA_About once or twice a year,-0.01977836085993127,0.01977836085993127,109
+life_satisfaction,ridge,numeric__weekend_internet_entertainment_level,-0.019391540761087657,0.019391540761087657,110
+life_satisfaction,ridge,categorical__IC176Q06JA_About once or twice a month,-0.019098771380990823,0.019098771380990823,111
+life_satisfaction,ridge,categorical__IC179Q04JA_Strongly disagree,-0.019042079093981396,0.019042079093981396,112
+life_satisfaction,ridge,numeric__weekday_internet_entertainment_level,-0.018942442046331186,0.018942442046331186,113
+life_satisfaction,ridge,categorical__IC174Q07JA_About once or twice a year,-0.018524311342067213,0.018524311342067213,114
+life_satisfaction,ridge,categorical__IC174Q07JA_Never or almost never,-0.018522918940602356,0.018522918940602356,115
+life_satisfaction,ridge,categorical__IC179Q06JA_Agree,-0.018344419245065174,0.018344419245065174,116
+life_satisfaction,ridge,categorical__IC179Q03JA_Agree,-0.017961350735217374,0.017961350735217374,117
+life_satisfaction,ridge,categorical__IC174Q10JA_About once or twice a week,0.017907567958701444,0.017907567958701444,118
+life_satisfaction,ridge,categorical__ST322Q03JA_Not applicable,-0.017560789866192722,0.017560789866192722,119
+life_satisfaction,ridge,numeric__SCHSIZE,-0.017538479989388237,0.017538479989388237,120
+life_satisfaction,ridge,categorical__IC174Q09JA_About once or twice a month,-0.01597187796959241,0.01597187796959241,121
+life_satisfaction,ridge,categorical__IC176Q01JA_About once or twice a week,0.01560936560208483,0.01560936560208483,122
+life_satisfaction,ridge,categorical__IC176Q08JA_About once or twice a year,-0.015394369607072005,0.015394369607072005,123
+life_satisfaction,ridge,categorical__IC176Q02JA_Never or almost never,-0.01493919041484283,0.01493919041484283,124
+life_satisfaction,ridge,numeric__weekend_social_communication_level,0.014918205877713357,0.014918205877713357,125
+life_satisfaction,ridge,categorical__ST322Q01JA_Never or almost never,-0.014823377097461319,0.014823377097461319,126
+life_satisfaction,ridge,numeric__weekend_practical_information_level,0.014629834554322037,0.014629834554322037,127
+life_satisfaction,ridge,categorical__IC180Q03JA_Agree,-0.013928576901879272,0.013928576901879272,128
+life_satisfaction,ridge,numeric__weekend_content_creation_level,-0.013816230380823807,0.013816230380823807,129
+life_satisfaction,ridge,categorical__IC179Q05JA_Agree,-0.013779750643867612,0.013779750643867612,130
+life_satisfaction,ridge,categorical__IC176Q03JA_About once or twice a week,-0.013487984119871925,0.013487984119871925,131
+life_satisfaction,ridge,categorical__IC176Q08JA_About once or twice a month,0.013469103116213887,0.013469103116213887,132
+life_satisfaction,ridge,categorical__CNT_Hungary,-0.013317272157353859,0.013317272157353859,133
+life_satisfaction,ridge,categorical__IC176Q02JA_About once or twice a week,-0.013144317094560817,0.013144317094560817,134
+life_satisfaction,ridge,numeric__GRADE,0.012966678241382982,0.012966678241382982,135
+life_satisfaction,ridge,categorical__IC174Q01JA_Never or almost never,0.012889497178230697,0.012889497178230697,136
+life_satisfaction,ridge,numeric__weekend_gaming_level,-0.012424473673082194,0.012424473673082194,137
+life_satisfaction,ridge,categorical__ST322Q01JA_Not applicable,0.012262925265676123,0.012262925265676123,138
+life_satisfaction,ridge,categorical__ST322Q03JA_Never or almost never,-0.011905739795153698,0.011905739795153698,139
+life_satisfaction,ridge,categorical__IC180Q02JA_Strongly disagree,0.011852144983002763,0.011852144983002763,140
+life_satisfaction,ridge,numeric__STRATIO,0.011453157664543467,0.011453157664543467,141
+life_satisfaction,ridge,categorical__IC176Q05JA_About once or twice a month,-0.01122891703572657,0.01122891703572657,142
+life_satisfaction,ridge,categorical__IC176Q03JA_About once or twice a month,-0.010970969351573875,0.010970969351573875,143
+life_satisfaction,ridge,categorical__IC179Q05JA_Disagree,-0.010911360937461308,0.010911360937461308,144
+life_satisfaction,ridge,categorical__ST322Q04JA_More than half of the time,-0.010703572812727198,0.010703572812727198,145
+life_satisfaction,ridge,categorical__IC179Q03JA_Strongly agree,-0.0101703152649447,0.0101703152649447,146
+life_satisfaction,ridge,numeric__weekday_tutorials_level,-0.009907014278906877,0.009907014278906877,147
+life_satisfaction,ridge,categorical__IC176Q08JA_Every day or almost every day,0.00981837824642696,0.00981837824642696,148
+life_satisfaction,ridge,categorical__IC176Q03JA_About once or twice a year,0.00924737968421889,0.00924737968421889,149
+life_satisfaction,ridge,numeric__DIGPREP,0.008837958234719931,0.008837958234719931,150
+life_satisfaction,ridge,categorical__IC182Q03JA_Disagree,-0.008678309049345238,0.008678309049345238,151
+life_satisfaction,ridge,categorical__ST322Q02JA_Never or almost never,0.008567423899495299,0.008567423899495299,152
+life_satisfaction,ridge,numeric__weekday_social_network_browsing_level,0.008530186619797622,0.008530186619797622,153
+life_satisfaction,ridge,numeric__OPENCUL,0.008399591026086468,0.008399591026086468,154
+life_satisfaction,ridge,categorical__IC179Q01JA_Agree,0.007918043342491462,0.007918043342491462,155
+life_satisfaction,ridge,categorical__IC179Q03JA_Disagree,-0.007657683460382985,0.007657683460382985,156
+life_satisfaction,ridge,categorical__IC176Q04JA_About once or twice a month,-0.007509745301657615,0.007509745301657615,157
+life_satisfaction,ridge,categorical__IC174Q07JA_About once or twice a month,0.007152248762766442,0.007152248762766442,158
+life_satisfaction,ridge,categorical__IC174Q08JA_Never or almost never,-0.007125442892385824,0.007125442892385824,159
+life_satisfaction,ridge,categorical__ST322Q07JA_Less than half of the time,0.007030007650645836,0.007030007650645836,160
+life_satisfaction,ridge,numeric__weekday_content_creation_level,0.0068137269686171726,0.0068137269686171726,161
+life_satisfaction,ridge,categorical__IC179Q04JA_Agree,-0.006789675894658371,0.006789675894658371,162
+life_satisfaction,ridge,categorical__ST322Q06JA_All or almost all of the time,0.006770025059536159,0.006770025059536159,163
+life_satisfaction,ridge,numeric__weekday_practical_information_level,-0.006592488544708138,0.006592488544708138,164
+life_satisfaction,ridge,categorical__IC176Q01JA_About once or twice a month,-0.006479846869519651,0.006479846869519651,165
+life_satisfaction,ridge,categorical__ST322Q02JA_More than half of the time,-0.006202429957232394,0.006202429957232394,166
+life_satisfaction,ridge,categorical__ST322Q01JA_About half of the time,-0.0061287927799313045,0.0061287927799313045,167
+life_satisfaction,ridge,categorical__IC174Q01JA_About once or twice a week,0.00602411560329534,0.00602411560329534,168
+life_satisfaction,ridge,categorical__IC174Q01JA_Every day or almost every day,0.0057410974565830246,0.0057410974565830246,169
+life_satisfaction,ridge,categorical__ST322Q03JA_Less than half of the time,0.005366340136495394,0.005366340136495394,170
+life_satisfaction,ridge,numeric__NEGSCLIM,0.005314583332003782,0.005314583332003782,171
+life_satisfaction,ridge,categorical__IC174Q10JA_About once or twice a month,-0.005292098998355067,0.005292098998355067,172
+life_satisfaction,ridge,numeric__DIGDVPOL,-0.005114460803258684,0.005114460803258684,173
+life_satisfaction,ridge,categorical__IC180Q07JA_Agree,0.004644036217423856,0.004644036217423856,174
+life_satisfaction,ridge,categorical__IC176Q05JA_Never or almost never,0.004536809211833952,0.004536809211833952,175
+life_satisfaction,ridge,categorical__IC174Q01JA_About once or twice a month,-0.004474205404372964,0.004474205404372964,176
+life_satisfaction,ridge,numeric__weekend_social_network_browsing_level,0.004383301171497851,0.004383301171497851,177
+life_satisfaction,ridge,categorical__IC174Q08JA_About once or twice a month,0.004211000970252227,0.004211000970252227,178
+life_satisfaction,ridge,categorical__ST322Q03JA_About half of the time,0.003490424125746634,0.003490424125746634,179
+life_satisfaction,ridge,categorical__IC179Q05JA_Strongly disagree,0.0033786331147789487,0.0033786331147789487,180
+life_satisfaction,ridge,categorical__IC176Q04JA_Never or almost never,-0.0033644473529558685,0.0033644473529558685,181
+life_satisfaction,ridge,categorical__IC176Q07JA_About once or twice a month,-0.003206812560231787,0.003206812560231787,182
+life_satisfaction,ridge,categorical__IC174Q08JA_About once or twice a week,0.0029292452458649773,0.0029292452458649773,183
+life_satisfaction,ridge,numeric__weekday_gaming_level,-0.002714773853784518,0.002714773853784518,184
+life_satisfaction,ridge,categorical__IC182Q01JA_Agree,0.002694281574171869,0.002694281574171869,185
+life_satisfaction,ridge,categorical__SC190Q09JA_Yes,0.0021647385521894095,0.0021647385521894095,186
+life_satisfaction,ridge,categorical__SC190Q09JA_No,-0.0021647385517201473,0.0021647385517201473,187
+life_satisfaction,ridge,categorical__ST322Q03JA_More than half of the time,-0.0021026649000101425,0.0021026649000101425,188
+life_satisfaction,ridge,categorical__IC176Q04JA_About once or twice a week,0.00184951178250564,0.00184951178250564,189
+life_satisfaction,ridge,numeric__STUBEHA,-0.0017344636450473318,0.0017344636450473318,190
+life_satisfaction,ridge,categorical__IC176Q05JA_About once or twice a week,0.0016533237832990393,0.0016533237832990393,191
+life_satisfaction,ridge,numeric__AGE,-0.0015618131282060278,0.0015618131282060278,192
+life_satisfaction,ridge,categorical__IC174Q08JA_Every day or almost every day,-0.001516754890958984,0.001516754890958984,193
+life_satisfaction,ridge,categorical__IC174Q09JA_About once or twice a week,0.0015052328180319083,0.0015052328180319083,194
+life_satisfaction,ridge,numeric__weekday_social_communication_level,0.001502177428622332,0.001502177428622332,195
+life_satisfaction,ridge,categorical__IC174Q08JA_About once or twice a year,0.0015019515677257137,0.0015019515677257137,196
+life_satisfaction,ridge,categorical__IC182Q02JA_Agree,-0.0014772914562876786,0.0014772914562876786,197
+life_satisfaction,ridge,categorical__IC182Q02JA_Strongly disagree,0.0010077233880455558,0.0010077233880455558,198
+life_satisfaction,ridge,categorical__IC174Q07JA_About once or twice a week,-0.000554172299941603,0.000554172299941603,199
+life_satisfaction,decision_tree,categorical__CNT_Saudi Arabia,0.21403013484667474,0.21403013484667474,1
+life_satisfaction,decision_tree,categorical__ST322Q07JA_Never or almost never,0.14289693963679634,0.14289693963679634,2
+life_satisfaction,decision_tree,categorical__CNT_United Arab Emirates,0.10825955314005598,0.10825955314005598,3
+life_satisfaction,decision_tree,categorical__ST004D01T_Female,0.10676163511557414,0.10676163511557414,4
+life_satisfaction,decision_tree,numeric__ESCS,0.06105816246618902,0.06105816246618902,5
+life_satisfaction,decision_tree,categorical__IC176Q04JA_Every day or almost every day,0.04227378804428537,0.04227378804428537,6
+life_satisfaction,decision_tree,categorical__IC176Q06JA_Every day or almost every day,0.03615973987904918,0.03615973987904918,7
+life_satisfaction,decision_tree,numeric__STRATIO,0.030045919960736633,0.030045919960736633,8
+life_satisfaction,decision_tree,numeric__SCHSIZE,0.024902212998826192,0.024902212998826192,9
+life_satisfaction,decision_tree,categorical__ST322Q07JA_Not applicable,0.02026614133236421,0.02026614133236421,10
+life_satisfaction,decision_tree,categorical__IC179Q06JA_Strongly agree,0.015124791988088866,0.015124791988088866,11
+life_satisfaction,decision_tree,categorical__IC176Q05JA_Every day or almost every day,0.014636331476223074,0.014636331476223074,12
+life_satisfaction,decision_tree,categorical__IC176Q01JA_Every day or almost every day,0.014520934513652753,0.014520934513652753,13
+life_satisfaction,decision_tree,categorical__IC182Q01JA_Strongly agree,0.014230960993304145,0.014230960993304145,14
+life_satisfaction,decision_tree,categorical__IC176Q05JA_About once or twice a week,0.01417890842363738,0.01417890842363738,15
+life_satisfaction,decision_tree,categorical__IC174Q10JA_Never or almost never,0.013362523398728902,0.013362523398728902,16
+life_satisfaction,decision_tree,categorical__IC182Q02JA_Strongly disagree,0.013030931377198454,0.013030931377198454,17
+life_satisfaction,decision_tree,categorical__IC182Q02JA_Disagree,0.012889434399460876,0.012889434399460876,18
+life_satisfaction,decision_tree,categorical__ST322Q07JA_Less than half of the time,0.009960906550103111,0.009960906550103111,19
+life_satisfaction,decision_tree,categorical__ST322Q06JA_Never or almost never,0.00884863001404216,0.00884863001404216,20
+life_satisfaction,decision_tree,numeric__DIGPREP,0.00797759753898186,0.00797759753898186,21
+life_satisfaction,decision_tree,categorical__ST004D01T_Male,0.007758229803518531,0.007758229803518531,22
+life_satisfaction,decision_tree,categorical__IC176Q08JA_About once or twice a week,0.007476748682274571,0.007476748682274571,23
+life_satisfaction,decision_tree,categorical__IC180Q07JA_Disagree,0.006314914566829285,0.006314914566829285,24
+life_satisfaction,decision_tree,categorical__IC176Q06JA_Never or almost never,0.006120196228049507,0.006120196228049507,25
+life_satisfaction,decision_tree,categorical__CNT_Hong Kong (China),0.005779928814564601,0.005779928814564601,26
+life_satisfaction,decision_tree,categorical__ST322Q01JA_All or almost all of the time,0.005418301649499181,0.005418301649499181,27
+life_satisfaction,decision_tree,numeric__DIGDVPOL,0.004703914860263813,0.004703914860263813,28
+life_satisfaction,decision_tree,numeric__weekday_social_network_browsing_level,0.004463982080588746,0.004463982080588746,29
+life_satisfaction,decision_tree,categorical__IC174Q07JA_Every day or almost every day,0.004376547067421176,0.004376547067421176,30
+life_satisfaction,decision_tree,categorical__CNT_Mexico,0.0033186315684633166,0.0033186315684633166,31
+life_satisfaction,decision_tree,categorical__CNT_Spain,0.00321814728995168,0.00321814728995168,32
+life_satisfaction,decision_tree,numeric__weekday_gaming_level,0.0031648996609292073,0.0031648996609292073,33
+life_satisfaction,decision_tree,categorical__IC180Q08JA_Disagree,0.002913312547665073,0.002913312547665073,34
+life_satisfaction,decision_tree,categorical__IC176Q07JA_Never or almost never,0.0028447363852297596,0.0028447363852297596,35
+life_satisfaction,decision_tree,categorical__ST322Q02JA_All or almost all of the time,0.0026286093282434295,0.0026286093282434295,36
+life_satisfaction,decision_tree,numeric__OPENCUL,0.0020679323611940553,0.0020679323611940553,37
+life_satisfaction,decision_tree,categorical__IC174Q09JA_Never or almost never,0.0012086483307890002,0.0012086483307890002,38
+life_satisfaction,decision_tree,categorical__IC180Q02JA_Agree,0.0006218003536311946,0.0006218003536311946,39
+life_satisfaction,decision_tree,categorical__IC174Q10JA_About once or twice a month,0.00018434032692055973,0.00018434032692055973,40
+life_satisfaction,decision_tree,categorical__IC176Q02JA_About once or twice a year,0.0,0.0,41
+life_satisfaction,decision_tree,categorical__IC176Q02JA_About once or twice a week,0.0,0.0,42
+life_satisfaction,decision_tree,categorical__IC176Q02JA_About once or twice a month,0.0,0.0,43
+life_satisfaction,decision_tree,categorical__IC176Q01JA_Never or almost never,0.0,0.0,44
+life_satisfaction,decision_tree,categorical__IC176Q01JA_About once or twice a year,0.0,0.0,45
+life_satisfaction,decision_tree,categorical__IC176Q01JA_About once or twice a week,0.0,0.0,46
+life_satisfaction,decision_tree,categorical__IC176Q02JA_Never or almost never,0.0,0.0,47
+life_satisfaction,decision_tree,categorical__IC176Q02JA_Every day or almost every day,0.0,0.0,48
+life_satisfaction,decision_tree,numeric__weekday_content_creation_level,0.0,0.0,49
+life_satisfaction,decision_tree,numeric__weekday_social_communication_level,0.0,0.0,50
+life_satisfaction,decision_tree,numeric__weekday_practical_information_level,0.0,0.0,51
+life_satisfaction,decision_tree,numeric__weekday_internet_entertainment_level,0.0,0.0,52
+life_satisfaction,decision_tree,numeric__weekday_tutorials_level,0.0,0.0,53
+life_satisfaction,decision_tree,numeric__weekend_content_creation_level,0.0,0.0,54
+life_satisfaction,decision_tree,numeric__weekend_gaming_level,0.0,0.0,55
+life_satisfaction,decision_tree,numeric__STUBEHA,0.0,0.0,56
+life_satisfaction,decision_tree,numeric__NEGSCLIM,0.0,0.0,57
+life_satisfaction,decision_tree,categorical__ST250Q02JA_Yes,0.0,0.0,58
+life_satisfaction,decision_tree,categorical__ST250Q02JA_No,0.0,0.0,59
+life_satisfaction,decision_tree,categorical__ST250Q04JA_Yes,0.0,0.0,60
+life_satisfaction,decision_tree,categorical__ST250Q05JA_No,0.0,0.0,61
+life_satisfaction,decision_tree,categorical__ST250Q05JA_Yes,0.0,0.0,62
+life_satisfaction,decision_tree,categorical__ST250Q04JA_No,0.0,0.0,63
+life_satisfaction,decision_tree,categorical__IC176Q01JA_About once or twice a month,0.0,0.0,64
+life_satisfaction,decision_tree,numeric__weekend_tutorials_level,0.0,0.0,65
+life_satisfaction,decision_tree,numeric__weekend_social_communication_level,0.0,0.0,66
+life_satisfaction,decision_tree,numeric__weekend_practical_information_level,0.0,0.0,67
+life_satisfaction,decision_tree,numeric__GRADE,0.0,0.0,68
+life_satisfaction,decision_tree,numeric__AGE,0.0,0.0,69
+life_satisfaction,decision_tree,numeric__weekend_internet_entertainment_level,0.0,0.0,70
+life_satisfaction,decision_tree,numeric__weekend_social_network_browsing_level,0.0,0.0,71
+life_satisfaction,decision_tree,categorical__IC174Q01JA_About once or twice a month,0.0,0.0,72
+life_satisfaction,decision_tree,categorical__IC176Q08JA_Never or almost never,0.0,0.0,73
+life_satisfaction,decision_tree,categorical__IC176Q08JA_Every day or almost every day,0.0,0.0,74
+life_satisfaction,decision_tree,categorical__IC176Q08JA_About once or twice a year,0.0,0.0,75
+life_satisfaction,decision_tree,categorical__IC176Q08JA_About once or twice a month,0.0,0.0,76
+life_satisfaction,decision_tree,categorical__IC176Q07JA_Every day or almost every day,0.0,0.0,77
+life_satisfaction,decision_tree,categorical__IC176Q07JA_About once or twice a week,0.0,0.0,78
+life_satisfaction,decision_tree,categorical__IC176Q07JA_About once or twice a year,0.0,0.0,79
+life_satisfaction,decision_tree,categorical__IC176Q06JA_About once or twice a month,0.0,0.0,80
+life_satisfaction,decision_tree,categorical__IC176Q06JA_About once or twice a week,0.0,0.0,81
+life_satisfaction,decision_tree,categorical__IC176Q07JA_About once or twice a month,0.0,0.0,82
+life_satisfaction,decision_tree,categorical__IC176Q06JA_About once or twice a year,0.0,0.0,83
+life_satisfaction,decision_tree,categorical__IC176Q05JA_About once or twice a month,0.0,0.0,84
+life_satisfaction,decision_tree,categorical__IC176Q04JA_Never or almost never,0.0,0.0,85
+life_satisfaction,decision_tree,categorical__IC176Q05JA_About once or twice a year,0.0,0.0,86
+life_satisfaction,decision_tree,categorical__IC176Q05JA_Never or almost never,0.0,0.0,87
+life_satisfaction,decision_tree,categorical__IC176Q03JA_About once or twice a year,0.0,0.0,88
+life_satisfaction,decision_tree,categorical__IC176Q03JA_About once or twice a week,0.0,0.0,89
+life_satisfaction,decision_tree,categorical__IC176Q03JA_About once or twice a month,0.0,0.0,90
+life_satisfaction,decision_tree,categorical__IC176Q03JA_Every day or almost every day,0.0,0.0,91
+life_satisfaction,decision_tree,categorical__IC176Q04JA_About once or twice a year,0.0,0.0,92
+life_satisfaction,decision_tree,categorical__IC176Q03JA_Never or almost never,0.0,0.0,93
+life_satisfaction,decision_tree,categorical__IC176Q04JA_About once or twice a month,0.0,0.0,94
+life_satisfaction,decision_tree,categorical__IC176Q04JA_About once or twice a week,0.0,0.0,95
+life_satisfaction,decision_tree,categorical__IC174Q09JA_About once or twice a week,0.0,0.0,96
+life_satisfaction,decision_tree,categorical__IC174Q09JA_About once or twice a month,0.0,0.0,97
+life_satisfaction,decision_tree,categorical__IC174Q08JA_About once or twice a week,0.0,0.0,98
+life_satisfaction,decision_tree,categorical__IC174Q01JA_About once or twice a year,0.0,0.0,99
+life_satisfaction,decision_tree,categorical__IC174Q07JA_Never or almost never,0.0,0.0,100
+life_satisfaction,decision_tree,categorical__IC174Q08JA_About once or twice a month,0.0,0.0,101
+life_satisfaction,decision_tree,categorical__IC174Q01JA_Every day or almost every day,0.0,0.0,102
+life_satisfaction,decision_tree,categorical__IC174Q01JA_About once or twice a week,0.0,0.0,103
+life_satisfaction,decision_tree,categorical__ST322Q02JA_About half of the time,0.0,0.0,104
+life_satisfaction,decision_tree,categorical__ST322Q01JA_Not applicable,0.0,0.0,105
+life_satisfaction,decision_tree,categorical__ST322Q01JA_Never or almost never,0.0,0.0,106
+life_satisfaction,decision_tree,categorical__ST322Q01JA_More than half of the time,0.0,0.0,107
+life_satisfaction,decision_tree,categorical__ST322Q02JA_Less than half of the time,0.0,0.0,108
+life_satisfaction,decision_tree,categorical__ST322Q02JA_More than half of the time,0.0,0.0,109
+life_satisfaction,decision_tree,categorical__ST322Q02JA_Never or almost never,0.0,0.0,110
+life_satisfaction,decision_tree,categorical__ST322Q02JA_Not applicable,0.0,0.0,111
+life_satisfaction,decision_tree,categorical__ST322Q03JA_Never or almost never,0.0,0.0,112
+life_satisfaction,decision_tree,categorical__ST322Q03JA_Not applicable,0.0,0.0,113
+life_satisfaction,decision_tree,categorical__ST322Q04JA_About half of the time,0.0,0.0,114
+life_satisfaction,decision_tree,categorical__ST322Q04JA_All or almost all of the time,0.0,0.0,115
+life_satisfaction,decision_tree,categorical__ST322Q03JA_About half of the time,0.0,0.0,116
+life_satisfaction,decision_tree,categorical__ST322Q03JA_All or almost all of the time,0.0,0.0,117
+life_satisfaction,decision_tree,categorical__ST322Q03JA_Less than half of the time,0.0,0.0,118
+life_satisfaction,decision_tree,categorical__ST322Q03JA_More than half of the time,0.0,0.0,119
+life_satisfaction,decision_tree,categorical__ST322Q04JA_Not applicable,0.0,0.0,120
+life_satisfaction,decision_tree,categorical__ST322Q04JA_Never or almost never,0.0,0.0,121
+life_satisfaction,decision_tree,categorical__IC174Q08JA_Never or almost never,0.0,0.0,122
+life_satisfaction,decision_tree,categorical__IC174Q08JA_Every day or almost every day,0.0,0.0,123
+life_satisfaction,decision_tree,categorical__IC174Q08JA_About once or twice a year,0.0,0.0,124
+life_satisfaction,decision_tree,categorical__IC174Q10JA_About once or twice a week,0.0,0.0,125
+life_satisfaction,decision_tree,categorical__IC174Q09JA_About once or twice a year,0.0,0.0,126
+life_satisfaction,decision_tree,categorical__IC174Q09JA_Every day or almost every day,0.0,0.0,127
+life_satisfaction,decision_tree,categorical__IC174Q10JA_Every day or almost every day,0.0,0.0,128
+life_satisfaction,decision_tree,categorical__IC174Q10JA_About once or twice a year,0.0,0.0,129
+life_satisfaction,decision_tree,categorical__ST322Q01JA_Less than half of the time,0.0,0.0,130
+life_satisfaction,decision_tree,categorical__ST322Q01JA_About half of the time,0.0,0.0,131
+life_satisfaction,decision_tree,categorical__IC174Q01JA_Never or almost never,0.0,0.0,132
+life_satisfaction,decision_tree,categorical__IC174Q07JA_About once or twice a month,0.0,0.0,133
+life_satisfaction,decision_tree,categorical__IC174Q07JA_About once or twice a week,0.0,0.0,134
+life_satisfaction,decision_tree,categorical__IC174Q07JA_About once or twice a year,0.0,0.0,135
+life_satisfaction,decision_tree,categorical__IC179Q01JA_Strongly disagree,0.0,0.0,136
+life_satisfaction,decision_tree,categorical__IC179Q01JA_Strongly agree,0.0,0.0,137
+life_satisfaction,decision_tree,categorical__IC179Q01JA_Disagree,0.0,0.0,138
+life_satisfaction,decision_tree,categorical__IC179Q01JA_Agree,0.0,0.0,139
+life_satisfaction,decision_tree,categorical__ST322Q07JA_More than half of the time,0.0,0.0,140
+life_satisfaction,decision_tree,categorical__ST322Q06JA_Not applicable,0.0,0.0,141
+life_satisfaction,decision_tree,categorical__ST322Q07JA_About half of the time,0.0,0.0,142
+life_satisfaction,decision_tree,categorical__ST322Q07JA_All or almost all of the time,0.0,0.0,143
+life_satisfaction,decision_tree,categorical__ST322Q06JA_All or almost all of the time,0.0,0.0,144
+life_satisfaction,decision_tree,categorical__ST322Q06JA_Less than half of the time,0.0,0.0,145
+life_satisfaction,decision_tree,categorical__ST322Q06JA_About half of the time,0.0,0.0,146
+life_satisfaction,decision_tree,categorical__ST322Q06JA_More than half of the time,0.0,0.0,147
+life_satisfaction,decision_tree,categorical__ST322Q04JA_Less than half of the time,0.0,0.0,148
+life_satisfaction,decision_tree,categorical__ST322Q04JA_More than half of the time,0.0,0.0,149
+life_satisfaction,decision_tree,categorical__IC179Q04JA_Agree,0.0,0.0,150
+life_satisfaction,decision_tree,categorical__IC179Q03JA_Agree,0.0,0.0,151
+life_satisfaction,decision_tree,categorical__IC179Q06JA_Strongly disagree,0.0,0.0,152
+life_satisfaction,decision_tree,categorical__IC179Q06JA_Disagree,0.0,0.0,153
+life_satisfaction,decision_tree,categorical__IC179Q06JA_Agree,0.0,0.0,154
+life_satisfaction,decision_tree,categorical__IC180Q02JA_Disagree,0.0,0.0,155
+life_satisfaction,decision_tree,categorical__IC180Q03JA_Agree,0.0,0.0,156
+life_satisfaction,decision_tree,categorical__IC180Q03JA_Disagree,0.0,0.0,157
+life_satisfaction,decision_tree,categorical__IC179Q03JA_Strongly agree,0.0,0.0,158
+life_satisfaction,decision_tree,categorical__IC179Q03JA_Disagree,0.0,0.0,159
+life_satisfaction,decision_tree,categorical__IC179Q04JA_Strongly disagree,0.0,0.0,160
+life_satisfaction,decision_tree,categorical__IC179Q05JA_Agree,0.0,0.0,161
+life_satisfaction,decision_tree,categorical__IC179Q05JA_Strongly agree,0.0,0.0,162
+life_satisfaction,decision_tree,categorical__IC179Q05JA_Disagree,0.0,0.0,163
+life_satisfaction,decision_tree,categorical__IC179Q05JA_Strongly disagree,0.0,0.0,164
+life_satisfaction,decision_tree,categorical__IC179Q04JA_Disagree,0.0,0.0,165
+life_satisfaction,decision_tree,categorical__IC179Q04JA_Strongly agree,0.0,0.0,166
+life_satisfaction,decision_tree,categorical__IC179Q03JA_Strongly disagree,0.0,0.0,167
+life_satisfaction,decision_tree,categorical__IC180Q08JA_Strongly disagree,0.0,0.0,168
+life_satisfaction,decision_tree,categorical__IC180Q08JA_Strongly agree,0.0,0.0,169
+life_satisfaction,decision_tree,categorical__IC180Q08JA_Agree,0.0,0.0,170
+life_satisfaction,decision_tree,categorical__IC180Q07JA_Strongly disagree,0.0,0.0,171
+life_satisfaction,decision_tree,categorical__IC180Q07JA_Agree,0.0,0.0,172
+life_satisfaction,decision_tree,categorical__IC180Q07JA_Strongly agree,0.0,0.0,173
+life_satisfaction,decision_tree,categorical__IC180Q03JA_Strongly agree,0.0,0.0,174
+life_satisfaction,decision_tree,categorical__IC180Q03JA_Strongly disagree,0.0,0.0,175
+life_satisfaction,decision_tree,categorical__IC180Q02JA_Strongly disagree,0.0,0.0,176
+life_satisfaction,decision_tree,categorical__IC180Q02JA_Strongly agree,0.0,0.0,177
+life_satisfaction,decision_tree,categorical__IC182Q02JA_Strongly agree,0.0,0.0,178
+life_satisfaction,decision_tree,categorical__IC182Q03JA_Agree,0.0,0.0,179
+life_satisfaction,decision_tree,categorical__IC182Q01JA_Strongly disagree,0.0,0.0,180
+life_satisfaction,decision_tree,categorical__IC182Q01JA_Disagree,0.0,0.0,181
+life_satisfaction,decision_tree,categorical__IC182Q02JA_Agree,0.0,0.0,182
+life_satisfaction,decision_tree,categorical__IC182Q01JA_Agree,0.0,0.0,183
+life_satisfaction,decision_tree,categorical__CNT_Brazil,0.0,0.0,184
+life_satisfaction,decision_tree,categorical__SC190Q09JA_Yes,0.0,0.0,185
+life_satisfaction,decision_tree,categorical__SC190Q09JA_No,0.0,0.0,186
+life_satisfaction,decision_tree,categorical__IC182Q03JA_Strongly disagree,0.0,0.0,187
+life_satisfaction,decision_tree,categorical__IC182Q03JA_Disagree,0.0,0.0,188
+life_satisfaction,decision_tree,categorical__IC182Q03JA_Strongly agree,0.0,0.0,189
+life_satisfaction,decision_tree,categorical__CNT_Ireland,0.0,0.0,190
+life_satisfaction,decision_tree,categorical__CNT_Hungary,0.0,0.0,191
+life_satisfaction,decision_tree,categorical__CNT_Panama,0.0,0.0,192
+life_satisfaction,decision_tree,categorical__CNT_New Zealand,0.0,0.0,193
+life_satisfaction,decision_tree,categorical__CNT_Netherlands,0.0,0.0,194
+life_satisfaction,decision_tree,categorical__CNT_Macao (China),0.0,0.0,195
+life_satisfaction,decision_tree,categorical__CNT_Slovenia,0.0,0.0,196
+life_satisfaction,decision_tree,categorical__IMMIG_First-Generation student,0.0,0.0,197
+life_satisfaction,decision_tree,categorical__IMMIG_Native student,0.0,0.0,198
+life_satisfaction,decision_tree,categorical__IMMIG_Second-Generation student,0.0,0.0,199
+creative_self_efficacy,ridge,categorical__CNT_Colombia,0.4423794344555878,0.4423794344555878,1
+creative_self_efficacy,ridge,categorical__CNT_Brunei Darussalam,-0.374925024478965,0.374925024478965,2
+creative_self_efficacy,ridge,categorical__CNT_El Salvador,0.3458366827410201,0.3458366827410201,3
+creative_self_efficacy,ridge,categorical__CNT_Singapore,-0.30409977883555295,0.30409977883555295,4
+creative_self_efficacy,ridge,categorical__CNT_Panama,0.2870308439731248,0.2870308439731248,5
+creative_self_efficacy,ridge,categorical__CNT_Peru,0.2852392895335108,0.2852392895335108,6
+creative_self_efficacy,ridge,categorical__CNT_Latvia,-0.28354145703882366,0.28354145703882366,7
+creative_self_efficacy,ridge,categorical__CNT_Baku (Azerbaijan),0.2803912252037666,0.2803912252037666,8
+creative_self_efficacy,ridge,categorical__CNT_Estonia,-0.2620511161605356,0.2620511161605356,9
+creative_self_efficacy,ridge,categorical__CNT_Malaysia,-0.2541258445727244,0.2541258445727244,10
+creative_self_efficacy,ridge,categorical__CNT_Albania,0.25125665281730414,0.25125665281730414,11
+creative_self_efficacy,ridge,categorical__CNT_Thailand,-0.2508585903080443,0.2508585903080443,12
+creative_self_efficacy,ridge,categorical__CNT_Hong Kong (China),-0.24558529689203862,0.24558529689203862,13
+creative_self_efficacy,ridge,categorical__CNT_Croatia,0.2455262003602257,0.2455262003602257,14
+creative_self_efficacy,ridge,categorical__CNT_France,0.24314747594882247,0.24314747594882247,15
+creative_self_efficacy,ridge,categorical__CNT_Macao (China),-0.24027075196554512,0.24027075196554512,16
+creative_self_efficacy,ridge,categorical__CNT_Morocco,0.22362699355724594,0.22362699355724594,17
+creative_self_efficacy,ridge,categorical__CNT_Uzbekistan,0.2191779196352811,0.2191779196352811,18
+creative_self_efficacy,ridge,categorical__CNT_Slovak Republic,-0.20998216159121633,0.20998216159121633,19
+creative_self_efficacy,ridge,categorical__CNT_Norway,-0.20445040084773536,0.20445040084773536,20
+creative_self_efficacy,ridge,categorical__CNT_Czech Republic,-0.19704473183801824,0.19704473183801824,21
+creative_self_efficacy,ridge,categorical__CNT_Uruguay,0.18596377246275073,0.18596377246275073,22
+creative_self_efficacy,ridge,categorical__CNT_Türkiye,0.18584285159596262,0.18584285159596262,23
+creative_self_efficacy,ridge,categorical__CNT_Ukrainian regions (18 of 27),-0.18278794577739066,0.18278794577739066,24
+creative_self_efficacy,ridge,categorical__CNT_Saudi Arabia,0.1741353070906999,0.1741353070906999,25
+creative_self_efficacy,ridge,categorical__CNT_North Macedonia,0.1726987556344206,0.1726987556344206,26
+creative_self_efficacy,ridge,categorical__CNT_Chinese Taipei,-0.16922728105053503,0.16922728105053503,27
+creative_self_efficacy,ridge,categorical__CNT_Mexico,0.16504273805705152,0.16504273805705152,28
+creative_self_efficacy,ridge,categorical__CNT_New Zealand,-0.16502924643822592,0.16502924643822592,29
+creative_self_efficacy,ridge,categorical__CNT_Switzerland,0.1573276298315038,0.1573276298315038,30
+creative_self_efficacy,ridge,categorical__CNT_Denmark,-0.14633485836196833,0.14633485836196833,31
+creative_self_efficacy,ridge,categorical__CNT_Georgia,-0.1392071944029494,0.1392071944029494,32
+creative_self_efficacy,ridge,categorical__CNT_Slovenia,-0.13270232455427788,0.13270232455427788,33
+creative_self_efficacy,ridge,categorical__CNT_United Arab Emirates,0.13147197415956838,0.13147197415956838,34
+creative_self_efficacy,ridge,categorical__IC180Q02JA_Strongly agree,0.1306219705889194,0.1306219705889194,35
+creative_self_efficacy,ridge,categorical__CNT_Dominican Republic,0.12984910325261179,0.12984910325261179,36
+creative_self_efficacy,ridge,categorical__CNT_Lithuania,-0.12800996453767152,0.12800996453767152,37
+creative_self_efficacy,ridge,categorical__IC180Q07JA_Strongly agree,0.12094378733037668,0.12094378733037668,38
+creative_self_efficacy,ridge,categorical__CNT_Palestinian Authority,0.11967805739401985,0.11967805739401985,39
+creative_self_efficacy,ridge,categorical__CNT_Netherlands,-0.11908759011136087,0.11908759011136087,40
+creative_self_efficacy,ridge,categorical__CNT_Poland,-0.11334118332137912,0.11334118332137912,41
+creative_self_efficacy,ridge,numeric__ESCS,0.1132292911061435,0.1132292911061435,42
+creative_self_efficacy,ridge,categorical__IC182Q01JA_Strongly agree,0.1077105865149094,0.1077105865149094,43
+creative_self_efficacy,ridge,categorical__CNT_Korea,-0.10685824009244548,0.10685824009244548,44
+creative_self_efficacy,ridge,categorical__CNT_Brazil,-0.10388228830841775,0.10388228830841775,45
+creative_self_efficacy,ridge,categorical__CNT_United Kingdom,-0.10252334189112636,0.10252334189112636,46
+creative_self_efficacy,ridge,categorical__CNT_Costa Rica,0.09989208128896691,0.09989208128896691,47
+creative_self_efficacy,ridge,categorical__IC180Q02JA_Strongly disagree,-0.09743993071108147,0.09743993071108147,48
+creative_self_efficacy,ridge,categorical__IC180Q07JA_Strongly disagree,-0.09360924255802693,0.09360924255802693,49
+creative_self_efficacy,ridge,categorical__CNT_Australia,-0.09321620542370054,0.09321620542370054,50
+creative_self_efficacy,ridge,categorical__IC176Q06JA_Every day or almost every day,0.09228875508465696,0.09228875508465696,51
+creative_self_efficacy,ridge,categorical__IC182Q03JA_Strongly agree,0.08499964808493,0.08499964808493,52
+creative_self_efficacy,ridge,categorical__CNT_Greece,0.08348061291246489,0.08348061291246489,53
+creative_self_efficacy,ridge,categorical__IC179Q03JA_Strongly agree,0.08128478104418344,0.08128478104418344,54
+creative_self_efficacy,ridge,categorical__IC180Q03JA_Strongly agree,0.081027678509574,0.081027678509574,55
+creative_self_efficacy,ridge,categorical__CNT_Kazakhstan,0.08040642559401363,0.08040642559401363,56
+creative_self_efficacy,ridge,categorical__IC182Q01JA_Strongly disagree,-0.07697317470445965,0.07697317470445965,57
+creative_self_efficacy,ridge,categorical__IC174Q08JA_Every day or almost every day,0.07273144346340285,0.07273144346340285,58
+creative_self_efficacy,ridge,categorical__CNT_Jordan,0.07220159625190363,0.07220159625190363,59
+creative_self_efficacy,ridge,categorical__CNT_Montenegro,-0.07089856226539347,0.07089856226539347,60
+creative_self_efficacy,ridge,categorical__CNT_Belgium,-0.06913350898639332,0.06913350898639332,61
+creative_self_efficacy,ridge,categorical__IC174Q01JA_Never or almost never,-0.06688328814693884,0.06688328814693884,62
+creative_self_efficacy,ridge,categorical__IC176Q06JA_Never or almost never,-0.06397222613584069,0.06397222613584069,63
+creative_self_efficacy,ridge,categorical__IC174Q07JA_Never or almost never,-0.06066618495421864,0.06066618495421864,64
+creative_self_efficacy,ridge,categorical__ST322Q07JA_Not applicable,0.06043900921159591,0.06043900921159591,65
+creative_self_efficacy,ridge,categorical__CNT_Canada,0.058479256296758514,0.058479256296758514,66
+creative_self_efficacy,ridge,categorical__ST322Q03JA_Not applicable,0.052946786293196754,0.052946786293196754,67
+creative_self_efficacy,ridge,categorical__ST322Q04JA_All or almost all of the time,0.05282492006486861,0.05282492006486861,68
+creative_self_efficacy,ridge,categorical__ST322Q07JA_Never or almost never,0.052545691123553354,0.052545691123553354,69
+creative_self_efficacy,ridge,categorical__CNT_Romania,0.05119474673268759,0.05119474673268759,70
+creative_self_efficacy,ridge,categorical__CNT_Germany,0.050695079942344894,0.050695079942344894,71
+creative_self_efficacy,ridge,categorical__IC174Q08JA_Never or almost never,-0.04988503569553418,0.04988503569553418,72
+creative_self_efficacy,ridge,categorical__IC174Q09JA_Every day or almost every day,0.04711100877993017,0.04711100877993017,73
+creative_self_efficacy,ridge,categorical__IC182Q01JA_Disagree,-0.04693376075532579,0.04693376075532579,74
+creative_self_efficacy,ridge,categorical__ST322Q07JA_All or almost all of the time,-0.04684632377071985,0.04684632377071985,75
+creative_self_efficacy,ridge,categorical__IC182Q02JA_Strongly agree,0.046168869316216624,0.046168869316216624,76
+creative_self_efficacy,ridge,categorical__IC180Q07JA_Disagree,-0.046007011910072684,0.046007011910072684,77
+creative_self_efficacy,ridge,categorical__IC180Q03JA_Strongly disagree,-0.045021131678080625,0.045021131678080625,78
+creative_self_efficacy,ridge,categorical__IC180Q08JA_Strongly disagree,0.04483220246128292,0.04483220246128292,79
+creative_self_efficacy,ridge,categorical__CNT_Iceland,0.044117124440794485,0.044117124440794485,80
+creative_self_efficacy,ridge,categorical__IC180Q02JA_Disagree,-0.042997936292464296,0.042997936292464296,81
+creative_self_efficacy,ridge,categorical__IC174Q01JA_Every day or almost every day,0.04290755334518522,0.04290755334518522,82
+creative_self_efficacy,ridge,categorical__ST322Q07JA_More than half of the time,-0.04278293612327972,0.04278293612327972,83
+creative_self_efficacy,ridge,categorical__CNT_Malta,-0.04266986527507867,0.04266986527507867,84
+creative_self_efficacy,ridge,categorical__IC176Q03JA_Every day or almost every day,0.04187029958953836,0.04187029958953836,85
+creative_self_efficacy,ridge,categorical__IC179Q03JA_Disagree,-0.04180598880725025,0.04180598880725025,86
+creative_self_efficacy,ridge,categorical__IC180Q08JA_Strongly agree,-0.04174888388757764,0.04174888388757764,87
+creative_self_efficacy,ridge,categorical__IC180Q03JA_Disagree,-0.04142064043691805,0.04142064043691805,88
+creative_self_efficacy,ridge,categorical__IC182Q03JA_Strongly disagree,-0.04135733180029998,0.04135733180029998,89
+creative_self_efficacy,ridge,categorical__IC176Q06JA_About once or twice a year,-0.04109407785208268,0.04109407785208268,90
+creative_self_efficacy,ridge,categorical__CNT_Italy,-0.04043860027328821,0.04043860027328821,91
+creative_self_efficacy,ridge,categorical__ST322Q03JA_Never or almost never,-0.040101658640145844,0.040101658640145844,92
+creative_self_efficacy,ridge,categorical__IC174Q07JA_Every day or almost every day,0.039454179537457314,0.039454179537457314,93
+creative_self_efficacy,ridge,categorical__IC176Q04JA_Never or almost never,0.03817349125580118,0.03817349125580118,94
+creative_self_efficacy,ridge,categorical__CNT_Serbia,-0.03787942074198778,0.03787942074198778,95
+creative_self_efficacy,ridge,categorical__ST322Q06JA_Not applicable,0.03736441749641936,0.03736441749641936,96
+creative_self_efficacy,ridge,categorical__ST322Q02JA_Never or almost never,-0.03661618098285607,0.03661618098285607,97
+creative_self_efficacy,ridge,categorical__IC182Q03JA_Disagree,-0.035594555581191976,0.035594555581191976,98
+creative_self_efficacy,ridge,categorical__IC176Q03JA_Never or almost never,-0.035500798882003685,0.035500798882003685,99
+creative_self_efficacy,ridge,categorical__ST322Q02JA_Less than half of the time,-0.035046674798772,0.035046674798772,100
+creative_self_efficacy,ridge,categorical__ST322Q01JA_All or almost all of the time,0.03504330774900032,0.03504330774900032,101
+creative_self_efficacy,ridge,numeric__weekday_content_creation_level,0.034470326982991246,0.034470326982991246,102
+creative_self_efficacy,ridge,categorical__CNT_Mongolia,0.03413157521397513,0.03413157521397513,103
+creative_self_efficacy,ridge,categorical__ST322Q01JA_Never or almost never,-0.033086277835496836,0.033086277835496836,104
+creative_self_efficacy,ridge,categorical__ST322Q02JA_Not applicable,0.032222695703985324,0.032222695703985324,105
+creative_self_efficacy,ridge,categorical__ST322Q02JA_All or almost all of the time,0.03179194710556888,0.03179194710556888,106
+creative_self_efficacy,ridge,categorical__IC179Q05JA_Strongly agree,0.031487832180172294,0.031487832180172294,107
+creative_self_efficacy,ridge,categorical__IC176Q01JA_Never or almost never,-0.031240327731309945,0.031240327731309945,108
+creative_self_efficacy,ridge,categorical__CNT_Philippines,0.029091439392914423,0.029091439392914423,109
+creative_self_efficacy,ridge,categorical__IC174Q09JA_About once or twice a year,-0.029038056248376357,0.029038056248376357,110
+creative_self_efficacy,ridge,categorical__ST004D01T_Male,-0.028876001212815965,0.028876001212815965,111
+creative_self_efficacy,ridge,categorical__ST004D01T_Female,0.028876001212424916,0.028876001212424916,112
+creative_self_efficacy,ridge,categorical__IC174Q01JA_About once or twice a week,0.028356037687473114,0.028356037687473114,113
+creative_self_efficacy,ridge,categorical__IC182Q02JA_Disagree,-0.028327853812127286,0.028327853812127286,114
+creative_self_efficacy,ridge,categorical__IC176Q06JA_About once or twice a week,0.02744866901229781,0.02744866901229781,115
+creative_self_efficacy,ridge,categorical__ST322Q04JA_Less than half of the time,-0.0270943635070379,0.0270943635070379,116
+creative_self_efficacy,ridge,categorical__IC174Q07JA_About once or twice a week,0.027089379898075812,0.027089379898075812,117
+creative_self_efficacy,ridge,categorical__IC176Q04JA_Every day or almost every day,-0.02654143839481724,0.02654143839481724,118
+creative_self_efficacy,ridge,categorical__ST322Q06JA_More than half of the time,-0.02638486468940657,0.02638486468940657,119
+creative_self_efficacy,ridge,categorical__ST322Q01JA_Less than half of the time,-0.026367909130834873,0.026367909130834873,120
+creative_self_efficacy,ridge,categorical__IC176Q03JA_About once or twice a year,-0.02549420255274785,0.02549420255274785,121
+creative_self_efficacy,ridge,categorical__IC174Q08JA_About once or twice a year,-0.025490016827251244,0.025490016827251244,122
+creative_self_efficacy,ridge,categorical__IMMIG_Native student,-0.025329883382209175,0.025329883382209175,123
+creative_self_efficacy,ridge,categorical__IC176Q05JA_Every day or almost every day,0.02521315868399719,0.02521315868399719,124
+creative_self_efficacy,ridge,categorical__ST322Q01JA_More than half of the time,0.02449294236842781,0.02449294236842781,125
+creative_self_efficacy,ridge,categorical__CNT_Chile,-0.0241276152996387,0.0241276152996387,126
+creative_self_efficacy,ridge,categorical__IC179Q03JA_Strongly disagree,-0.023639399132216507,0.023639399132216507,127
+creative_self_efficacy,ridge,categorical__IC179Q05JA_Agree,-0.023583181462628874,0.023583181462628874,128
+creative_self_efficacy,ridge,categorical__IMMIG_First-Generation student,0.02327645905308601,0.02327645905308601,129
+creative_self_efficacy,ridge,categorical__CNT_Indonesia,0.023251150204785936,0.023251150204785936,130
+creative_self_efficacy,ridge,numeric__weekend_gaming_level,-0.021861251321403728,0.021861251321403728,131
+creative_self_efficacy,ridge,categorical__ST322Q06JA_About half of the time,-0.02180047627479301,0.02180047627479301,132
+creative_self_efficacy,ridge,categorical__CNT_Jamaica,0.021769532353035484,0.021769532353035484,133
+creative_self_efficacy,ridge,categorical__IC176Q08JA_Never or almost never,-0.021640374407488127,0.021640374407488127,134
+creative_self_efficacy,ridge,categorical__CNT_Ireland,-0.021587253293529302,0.021587253293529302,135
+creative_self_efficacy,ridge,categorical__ST322Q06JA_Less than half of the time,-0.020890878418501208,0.020890878418501208,136
+creative_self_efficacy,ridge,categorical__IC182Q02JA_Strongly disagree,-0.020607954644639263,0.020607954644639263,137
+creative_self_efficacy,ridge,categorical__IC176Q02JA_Never or almost never,0.02058823018341332,0.02058823018341332,138
+creative_self_efficacy,ridge,categorical__IC176Q07JA_Every day or almost every day,0.02043554744117402,0.02043554744117402,139
+creative_self_efficacy,ridge,numeric__weekend_content_creation_level,0.01943178764237633,0.01943178764237633,140
+creative_self_efficacy,ridge,categorical__IC179Q04JA_Strongly disagree,0.019036744525860447,0.019036744525860447,141
+creative_self_efficacy,ridge,categorical__IC180Q08JA_Disagree,-0.018699221625810166,0.018699221625810166,142
+creative_self_efficacy,ridge,categorical__IC180Q07JA_Agree,0.018672467137477177,0.018672467137477177,143
+creative_self_efficacy,ridge,categorical__ST322Q07JA_About half of the time,-0.01826800019061507,0.01826800019061507,144
+creative_self_efficacy,ridge,categorical__IC176Q03JA_About once or twice a week,0.017808231106129026,0.017808231106129026,145
+creative_self_efficacy,ridge,categorical__IC176Q07JA_Never or almost never,-0.017785869800516618,0.017785869800516618,146
+creative_self_efficacy,ridge,categorical__CNT_Bulgaria,-0.01758670975432445,0.01758670975432445,147
+creative_self_efficacy,ridge,categorical__IC174Q09JA_Never or almost never,-0.016614040998645458,0.016614040998645458,148
+creative_self_efficacy,ridge,numeric__weekday_tutorials_level,0.016331316617402596,0.016331316617402596,149
+creative_self_efficacy,ridge,categorical__CNT_Portugal,-0.016246083878306592,0.016246083878306592,150
+creative_self_efficacy,ridge,categorical__IC182Q01JA_Agree,0.01619634894444409,0.01619634894444409,151
+creative_self_efficacy,ridge,numeric__weekend_social_network_browsing_level,-0.016184830273067545,0.016184830273067545,152
+creative_self_efficacy,ridge,categorical__ST322Q06JA_Never or almost never,0.015868063034332792,0.015868063034332792,153
+creative_self_efficacy,ridge,categorical__IC174Q10JA_Never or almost never,-0.015862812320347898,0.015862812320347898,154
+creative_self_efficacy,ridge,categorical__ST322Q06JA_All or almost all of the time,0.015843738851765477,0.015843738851765477,155
+creative_self_efficacy,ridge,categorical__IC179Q03JA_Agree,-0.01583939310486346,0.01583939310486346,156
+creative_self_efficacy,ridge,categorical__IC180Q08JA_Agree,0.015615903051932606,0.015615903051932606,157
+creative_self_efficacy,ridge,categorical__IC179Q06JA_Disagree,-0.015553199987448552,0.015553199987448552,158
+creative_self_efficacy,ridge,categorical__CNT_Finland,-0.015490178984842395,0.015490178984842395,159
+creative_self_efficacy,ridge,categorical__IC174Q09JA_About once or twice a month,-0.01546917973286307,0.01546917973286307,160
+creative_self_efficacy,ridge,categorical__CNT_Qatar,0.015344365479060746,0.015344365479060746,161
+creative_self_efficacy,ridge,categorical__ST322Q04JA_Not applicable,-0.014958612013507575,0.014958612013507575,162
+creative_self_efficacy,ridge,categorical__IC176Q06JA_About once or twice a month,-0.014671120108907733,0.014671120108907733,163
+creative_self_efficacy,ridge,categorical__IC174Q07JA_About once or twice a year,-0.014431434744993223,0.014431434744993223,164
+creative_self_efficacy,ridge,categorical__IC174Q09JA_About once or twice a week,0.014010268199393706,0.014010268199393706,165
+creative_self_efficacy,ridge,categorical__IC176Q08JA_About once or twice a week,0.013999996113764497,0.013999996113764497,166
+creative_self_efficacy,ridge,categorical__ST322Q02JA_More than half of the time,0.013965133353222643,0.013965133353222643,167
+creative_self_efficacy,ridge,categorical__IC174Q08JA_About once or twice a week,0.013872266470936862,0.013872266470936862,168
+creative_self_efficacy,ridge,categorical__ST322Q03JA_Less than half of the time,-0.013229237890794839,0.013229237890794839,169
+creative_self_efficacy,ridge,numeric__weekday_gaming_level,-0.013184690541806161,0.013184690541806161,170
+creative_self_efficacy,ridge,categorical__CNT_Spain,-0.013015885439521474,0.013015885439521474,171
+creative_self_efficacy,ridge,categorical__ST322Q03JA_About half of the time,0.01281106759767695,0.01281106759767695,172
+creative_self_efficacy,ridge,categorical__ST322Q04JA_More than half of the time,0.012779771287082185,0.012779771287082185,173
+creative_self_efficacy,ridge,categorical__ST322Q04JA_Never or almost never,-0.012778950203161023,0.012778950203161023,174
+creative_self_efficacy,ridge,categorical__IC174Q01JA_About once or twice a year,-0.012518058258591846,0.012518058258591846,175
+creative_self_efficacy,ridge,categorical__IC179Q04JA_Strongly agree,-0.011767941681576416,0.011767941681576416,176
+creative_self_efficacy,ridge,categorical__IC176Q05JA_Never or almost never,-0.011687865508137905,0.011687865508137905,177
+creative_self_efficacy,ridge,categorical__IC176Q08JA_Every day or almost every day,0.011475306502040929,0.011475306502040929,178
+creative_self_efficacy,ridge,categorical__IC174Q08JA_About once or twice a month,-0.011228657412150175,0.011228657412150175,179
+creative_self_efficacy,ridge,categorical__IC179Q06JA_Strongly disagree,0.011132491847438647,0.011132491847438647,180
+creative_self_efficacy,ridge,categorical__IC179Q05JA_Disagree,-0.01099026521258946,0.01099026521258946,181
+creative_self_efficacy,ridge,categorical__ST322Q04JA_About half of the time,-0.010772765628382256,0.010772765628382256,182
+creative_self_efficacy,ridge,categorical__IC176Q02JA_About once or twice a year,-0.01066966252743524,0.01066966252743524,183
+creative_self_efficacy,ridge,categorical__IC176Q01JA_Every day or almost every day,0.010295796796846947,0.010295796796846947,184
+creative_self_efficacy,ridge,categorical__IC176Q02JA_About once or twice a month,-0.010144447072196385,0.010144447072196385,185
+creative_self_efficacy,ridge,numeric__weekend_tutorials_level,0.009999504988340633,0.009999504988340633,186
+creative_self_efficacy,ridge,categorical__ST322Q03JA_More than half of the time,-0.00990000509038326,0.00990000509038326,187
+creative_self_efficacy,ridge,categorical__IC180Q02JA_Agree,0.009815896414313255,0.009815896414313255,188
+creative_self_efficacy,ridge,numeric__weekday_social_network_browsing_level,0.009474501127507133,0.009474501127507133,189
+creative_self_efficacy,ridge,categorical__IC179Q04JA_Disagree,-0.009452079502231122,0.009452079502231122,190
+creative_self_efficacy,ridge,categorical__ST250Q05JA_Yes,-0.009367634314166068,0.009367634314166068,191
+creative_self_efficacy,ridge,categorical__ST250Q05JA_No,0.00936763431405884,0.00936763431405884,192
+creative_self_efficacy,ridge,categorical__IC174Q10JA_About once or twice a month,0.009323884295334794,0.009323884295334794,193
+creative_self_efficacy,ridge,categorical__IC174Q10JA_Every day or almost every day,0.00887678333603457,0.00887678333603457,194
+creative_self_efficacy,ridge,categorical__IC176Q04JA_About once or twice a week,-0.008873718740111601,0.008873718740111601,195
+creative_self_efficacy,ridge,categorical__IC174Q07JA_About once or twice a month,0.008554060263089434,0.008554060263089434,196
+creative_self_efficacy,ridge,categorical__ST250Q02JA_No,-0.008366789565304877,0.008366789565304877,197
+creative_self_efficacy,ridge,categorical__ST250Q02JA_Yes,0.008366789565068082,0.008366789565068082,198
+creative_self_efficacy,ridge,categorical__IC176Q01JA_About once or twice a month,0.008174488066734707,0.008174488066734707,199
+creative_self_efficacy,ridge,categorical__IC176Q04JA_About once or twice a month,-0.008173969579397426,0.008173969579397426,200
+creative_self_efficacy,ridge,categorical__IC174Q01JA_About once or twice a month,0.00813775537243968,0.00813775537243968,201
+creative_self_efficacy,ridge,numeric__AGE,0.008104890469246269,0.008104890469246269,202
+creative_self_efficacy,ridge,categorical__IC182Q03JA_Agree,-0.008047760703734079,0.008047760703734079,203
+creative_self_efficacy,ridge,numeric__weekend_practical_information_level,0.007953205170569161,0.007953205170569161,204
+creative_self_efficacy,ridge,categorical__IC174Q10JA_About once or twice a year,-0.007394702099536015,0.007394702099536015,205
+creative_self_efficacy,ridge,categorical__IC176Q05JA_About once or twice a year,-0.00730585970894865,0.00730585970894865,206
+creative_self_efficacy,ridge,categorical__IC176Q01JA_About once or twice a week,0.007239042884543891,0.007239042884543891,207
+creative_self_efficacy,ridge,categorical__IC179Q01JA_Disagree,-0.007157544877155697,0.007157544877155697,208
+creative_self_efficacy,ridge,categorical__IC176Q02JA_About once or twice a week,0.0065481426414544675,0.0065481426414544675,209
+creative_self_efficacy,ridge,categorical__IC176Q08JA_About once or twice a year,-0.006395598666505296,0.006395598666505296,210
+creative_self_efficacy,ridge,categorical__IC176Q02JA_Every day or almost every day,-0.00632226322512312,0.00632226322512312,211
+creative_self_efficacy,ridge,categorical__ST322Q02JA_About half of the time,-0.006316920381546293,0.006316920381546293,212
+creative_self_efficacy,ridge,numeric__OPENCUL,0.006061955235862111,0.006061955235862111,213
+creative_self_efficacy,ridge,numeric__SCHSIZE,-0.005853871393178323,0.005853871393178323,214
+creative_self_efficacy,ridge,categorical__CNT_Austria,-0.005532883448811829,0.005532883448811829,215
+creative_self_efficacy,ridge,categorical__IC176Q01JA_About once or twice a year,0.005530999982928012,0.005530999982928012,216
+creative_self_efficacy,ridge,categorical__IC176Q04JA_About once or twice a year,0.005415635458439379,0.005415635458439379,217
+creative_self_efficacy,ridge,categorical__IC180Q03JA_Agree,0.005414093605205885,0.005414093605205885,218
+creative_self_efficacy,ridge,categorical__ST322Q07JA_Less than half of the time,-0.00508744025079392,0.00508744025079392,219
+creative_self_efficacy,ridge,categorical__IC174Q10JA_About once or twice a week,0.005056846788243604,0.005056846788243604,220
+creative_self_efficacy,ridge,categorical__IC176Q05JA_About once or twice a month,-0.004527897158701454,0.004527897158701454,221
+creative_self_efficacy,ridge,numeric__STUBEHA,-0.004382502436331707,0.004382502436331707,222
+creative_self_efficacy,ridge,categorical__CNT_Kosovo,-0.004335366155366085,0.004335366155366085,223
+creative_self_efficacy,ridge,numeric__weekday_internet_entertainment_level,-0.004331095478178487,0.004331095478178487,224
+creative_self_efficacy,ridge,numeric__weekend_internet_entertainment_level,-0.004237967268545806,0.004237967268545806,225
+creative_self_efficacy,ridge,categorical__IC179Q06JA_Strongly agree,0.0041273795205156736,0.0041273795205156736,226
+creative_self_efficacy,ridge,categorical__IC176Q07JA_About once or twice a month,-0.003566265966533931,0.003566265966533931,227
+creative_self_efficacy,ridge,categorical__IC179Q05JA_Strongly disagree,0.00308561449522453,0.00308561449522453,228
+creative_self_efficacy,ridge,numeric__weekend_social_communication_level,-0.0030707232641834503,0.0030707232641834503,229
+creative_self_efficacy,ridge,numeric__DIGPREP,0.003013523369559437,0.003013523369559437,230
+creative_self_efficacy,ridge,categorical__ST322Q01JA_Not applicable,-0.002953315264151108,0.002953315264151108,231
+creative_self_efficacy,ridge,categorical__IC179Q01JA_Strongly disagree,0.002926955020256516,0.002926955020256516,232
+creative_self_efficacy,ridge,categorical__ST322Q01JA_About half of the time,0.002871252112907932,0.002871252112907932,233
+creative_self_efficacy,ridge,categorical__IC182Q02JA_Agree,0.0027669391403543956,0.0027669391403543956,234
+creative_self_efficacy,ridge,categorical__IC179Q01JA_Strongly agree,0.0026663480866357067,0.0026663480866357067,235
+creative_self_efficacy,ridge,categorical__IC176Q08JA_About once or twice a month,0.0025606704576614675,0.0025606704576614675,236
+creative_self_efficacy,ridge,categorical__ST322Q03JA_All or almost all of the time,-0.0025269522695374447,0.0025269522695374447,237
+creative_self_efficacy,ridge,numeric__weekday_social_communication_level,0.0022272427640690393,0.0022272427640690393,238
+creative_self_efficacy,ridge,categorical__IC179Q04JA_Agree,0.0021832766579493634,0.0021832766579493634,239
+creative_self_efficacy,ridge,categorical__IMMIG_Second-Generation student,0.002053424329037932,0.002053424329037932,240
+creative_self_efficacy,ridge,categorical__CNT_Argentina,0.0019778909364354287,0.0019778909364354287,241
+creative_self_efficacy,ridge,categorical__CNT_Hungary,-0.0018868729923338884,0.0018868729923338884,242
+creative_self_efficacy,ridge,numeric__GRADE,0.001882031797600875,0.001882031797600875,243
+creative_self_efficacy,ridge,categorical__IC176Q05JA_About once or twice a week,-0.0016915363085303109,0.0016915363085303109,244
+creative_self_efficacy,ridge,categorical__CNT_Republic of Moldova,-0.0016841591551394327,0.0016841591551394327,245
+creative_self_efficacy,ridge,categorical__IC179Q01JA_Agree,0.0015642417703653022,0.0015642417703653022,246
+creative_self_efficacy,ridge,categorical__IC176Q03JA_About once or twice a month,0.001316470738598568,0.001316470738598568,247
+creative_self_efficacy,ridge,numeric__weekday_practical_information_level,0.001131349236790206,0.001131349236790206,248
+creative_self_efficacy,ridge,categorical__IC176Q07JA_About once or twice a week,0.0010348869201163723,0.0010348869201163723,249
+creative_self_efficacy,ridge,categorical__ST250Q04JA_No,0.0009496418002182302,0.0009496418002182302,250
+creative_self_efficacy,ridge,categorical__ST250Q04JA_Yes,-0.000949641800188046,0.000949641800188046,251
+creative_self_efficacy,ridge,numeric__DIGDVPOL,-0.0005253870702646062,0.0005253870702646062,252
+creative_self_efficacy,ridge,numeric__NEGSCLIM,-0.0005249223471303376,0.0005249223471303376,253
+creative_self_efficacy,ridge,categorical__IC179Q06JA_Agree,0.00029332861943733924,0.00029332861943733924,254
+creative_self_efficacy,ridge,numeric__STRATIO,-0.00027621570877637875,0.00027621570877637875,255
+creative_self_efficacy,ridge,categorical__IC176Q07JA_About once or twice a year,-0.0001182985943522879,0.0001182985943522879,256
+creative_self_efficacy,ridge,categorical__SC190Q09JA_Yes,0.00011638465439680775,0.00011638465439680775,257
+creative_self_efficacy,ridge,categorical__SC190Q09JA_No,-0.00011638465435882094,0.00011638465435882094,258
+creative_self_efficacy,decision_tree,categorical__IC174Q07JA_Never or almost never,0.20403619646077892,0.20403619646077892,1
+creative_self_efficacy,decision_tree,categorical__IC180Q02JA_Strongly agree,0.15851238436371895,0.15851238436371895,2
+creative_self_efficacy,decision_tree,numeric__ESCS,0.15013824032856804,0.15013824032856804,3
+creative_self_efficacy,decision_tree,categorical__IC182Q03JA_Strongly agree,0.09422734657624537,0.09422734657624537,4
+creative_self_efficacy,decision_tree,categorical__IC182Q01JA_Strongly agree,0.04571703114873162,0.04571703114873162,5
+creative_self_efficacy,decision_tree,numeric__weekday_content_creation_level,0.04421346880750319,0.04421346880750319,6
+creative_self_efficacy,decision_tree,categorical__IC176Q06JA_Every day or almost every day,0.02995591809191027,0.02995591809191027,7
+creative_self_efficacy,decision_tree,numeric__weekday_tutorials_level,0.027748751685425142,0.027748751685425142,8
+creative_self_efficacy,decision_tree,categorical__IC180Q07JA_Agree,0.026948315599493716,0.026948315599493716,9
+creative_self_efficacy,decision_tree,categorical__CNT_Colombia,0.025301286765823158,0.025301286765823158,10
+creative_self_efficacy,decision_tree,categorical__IC180Q07JA_Strongly agree,0.01653663483013158,0.01653663483013158,11
+creative_self_efficacy,decision_tree,categorical__IC174Q07JA_About once or twice a year,0.015564716514074588,0.015564716514074588,12
+creative_self_efficacy,decision_tree,categorical__IC180Q02JA_Strongly disagree,0.015248053010364462,0.015248053010364462,13
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_Never or almost never,0.012001623306691071,0.012001623306691071,14
+creative_self_efficacy,decision_tree,categorical__IC182Q03JA_Agree,0.011877418863321497,0.011877418863321497,15
+creative_self_efficacy,decision_tree,categorical__IC180Q03JA_Strongly agree,0.011869819159114383,0.011869819159114383,16
+creative_self_efficacy,decision_tree,categorical__IC174Q08JA_Every day or almost every day,0.009004704197698698,0.009004704197698698,17
+creative_self_efficacy,decision_tree,categorical__IC180Q02JA_Disagree,0.008439126947276157,0.008439126947276157,18
+creative_self_efficacy,decision_tree,categorical__CNT_El Salvador,0.0076526412549384705,0.0076526412549384705,19
+creative_self_efficacy,decision_tree,categorical__IC176Q07JA_Never or almost never,0.0073179304343256825,0.0073179304343256825,20
+creative_self_efficacy,decision_tree,numeric__weekday_gaming_level,0.007102725499529998,0.007102725499529998,21
+creative_self_efficacy,decision_tree,categorical__IC176Q03JA_Every day or almost every day,0.006916522662651686,0.006916522662651686,22
+creative_self_efficacy,decision_tree,numeric__weekend_content_creation_level,0.005849261627900951,0.005849261627900951,23
+creative_self_efficacy,decision_tree,categorical__IC174Q01JA_Never or almost never,0.0055681590501097614,0.0055681590501097614,24
+creative_self_efficacy,decision_tree,categorical__IC176Q03JA_About once or twice a week,0.004744983247458816,0.004744983247458816,25
+creative_self_efficacy,decision_tree,numeric__SCHSIZE,0.004741231825246418,0.004741231825246418,26
+creative_self_efficacy,decision_tree,numeric__weekend_tutorials_level,0.004583523864688605,0.004583523864688605,27
+creative_self_efficacy,decision_tree,categorical__IC174Q09JA_Every day or almost every day,0.004183891274154405,0.004183891274154405,28
+creative_self_efficacy,decision_tree,numeric__weekend_gaming_level,0.003836008773702927,0.003836008773702927,29
+creative_self_efficacy,decision_tree,categorical__IC180Q07JA_Disagree,0.003540428824821422,0.003540428824821422,30
+creative_self_efficacy,decision_tree,categorical__IC180Q08JA_Disagree,0.003257373959646425,0.003257373959646425,31
+creative_self_efficacy,decision_tree,categorical__CNT_Norway,0.0031076429936850894,0.0031076429936850894,32
+creative_self_efficacy,decision_tree,categorical__IC180Q02JA_Agree,0.002993693330401867,0.002993693330401867,33
+creative_self_efficacy,decision_tree,categorical__IC174Q08JA_About once or twice a week,0.002594544952484125,0.002594544952484125,34
+creative_self_efficacy,decision_tree,categorical__IC180Q03JA_Disagree,0.0021378768022411237,0.0021378768022411237,35
+creative_self_efficacy,decision_tree,categorical__IC176Q05JA_Every day or almost every day,0.001962463684548608,0.001962463684548608,36
+creative_self_efficacy,decision_tree,categorical__IC174Q08JA_About once or twice a year,0.0016262811729872884,0.0016262811729872884,37
+creative_self_efficacy,decision_tree,categorical__IC180Q08JA_Strongly disagree,0.0014730013694255306,0.0014730013694255306,38
+creative_self_efficacy,decision_tree,numeric__DIGPREP,0.0013614240061989057,0.0013614240061989057,39
+creative_self_efficacy,decision_tree,categorical__IC179Q03JA_Agree,0.0011664380092104955,0.0011664380092104955,40
+creative_self_efficacy,decision_tree,categorical__IC176Q01JA_Every day or almost every day,0.001133189582140814,0.001133189582140814,41
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_All or almost all of the time,0.0010530970803772526,0.0010530970803772526,42
+creative_self_efficacy,decision_tree,categorical__IC182Q01JA_Agree,0.0008187293955034165,0.0008187293955034165,43
+creative_self_efficacy,decision_tree,categorical__IC180Q08JA_Agree,0.0007434113586772522,0.0007434113586772522,44
+creative_self_efficacy,decision_tree,categorical__IC182Q02JA_Agree,0.0006729686742259815,0.0006729686742259815,45
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_All or almost all of the time,0.00030392266392921703,0.00030392266392921703,46
+creative_self_efficacy,decision_tree,numeric__AGE,0.00021559596791666992,0.00021559596791666992,47
+creative_self_efficacy,decision_tree,categorical__CNT_Palestinian Authority,0.0,0.0,48
+creative_self_efficacy,decision_tree,categorical__CNT_Panama,0.0,0.0,49
+creative_self_efficacy,decision_tree,categorical__CNT_Peru,0.0,0.0,50
+creative_self_efficacy,decision_tree,categorical__CNT_Philippines,0.0,0.0,51
+creative_self_efficacy,decision_tree,categorical__CNT_Poland,0.0,0.0,52
+creative_self_efficacy,decision_tree,categorical__CNT_Portugal,0.0,0.0,53
+creative_self_efficacy,decision_tree,categorical__CNT_Qatar,0.0,0.0,54
+creative_self_efficacy,decision_tree,categorical__CNT_Republic of Moldova,0.0,0.0,55
+creative_self_efficacy,decision_tree,categorical__CNT_Romania,0.0,0.0,56
+creative_self_efficacy,decision_tree,categorical__CNT_Saudi Arabia,0.0,0.0,57
+creative_self_efficacy,decision_tree,categorical__CNT_Serbia,0.0,0.0,58
+creative_self_efficacy,decision_tree,numeric__GRADE,0.0,0.0,59
+creative_self_efficacy,decision_tree,numeric__STRATIO,0.0,0.0,60
+creative_self_efficacy,decision_tree,numeric__NEGSCLIM,0.0,0.0,61
+creative_self_efficacy,decision_tree,numeric__STUBEHA,0.0,0.0,62
+creative_self_efficacy,decision_tree,numeric__OPENCUL,0.0,0.0,63
+creative_self_efficacy,decision_tree,categorical__ST250Q02JA_No,0.0,0.0,64
+creative_self_efficacy,decision_tree,categorical__ST250Q02JA_Yes,0.0,0.0,65
+creative_self_efficacy,decision_tree,categorical__ST250Q04JA_No,0.0,0.0,66
+creative_self_efficacy,decision_tree,categorical__ST250Q04JA_Yes,0.0,0.0,67
+creative_self_efficacy,decision_tree,categorical__ST250Q05JA_No,0.0,0.0,68
+creative_self_efficacy,decision_tree,categorical__ST250Q05JA_Yes,0.0,0.0,69
+creative_self_efficacy,decision_tree,categorical__IC176Q01JA_About once or twice a month,0.0,0.0,70
+creative_self_efficacy,decision_tree,categorical__IC176Q01JA_About once or twice a week,0.0,0.0,71
+creative_self_efficacy,decision_tree,categorical__IC176Q01JA_Never or almost never,0.0,0.0,72
+creative_self_efficacy,decision_tree,categorical__IC176Q02JA_About once or twice a month,0.0,0.0,73
+creative_self_efficacy,decision_tree,categorical__IC176Q02JA_About once or twice a week,0.0,0.0,74
+creative_self_efficacy,decision_tree,categorical__IC176Q02JA_About once or twice a year,0.0,0.0,75
+creative_self_efficacy,decision_tree,categorical__IC176Q02JA_Every day or almost every day,0.0,0.0,76
+creative_self_efficacy,decision_tree,categorical__IC176Q02JA_Never or almost never,0.0,0.0,77
+creative_self_efficacy,decision_tree,categorical__IC176Q03JA_About once or twice a month,0.0,0.0,78
+creative_self_efficacy,decision_tree,categorical__IC176Q03JA_About once or twice a year,0.0,0.0,79
+creative_self_efficacy,decision_tree,categorical__IC176Q03JA_Never or almost never,0.0,0.0,80
+creative_self_efficacy,decision_tree,categorical__IC176Q04JA_About once or twice a month,0.0,0.0,81
+creative_self_efficacy,decision_tree,categorical__IC176Q04JA_About once or twice a week,0.0,0.0,82
+creative_self_efficacy,decision_tree,categorical__IC176Q04JA_About once or twice a year,0.0,0.0,83
+creative_self_efficacy,decision_tree,categorical__IC176Q04JA_Every day or almost every day,0.0,0.0,84
+creative_self_efficacy,decision_tree,categorical__IC176Q04JA_Never or almost never,0.0,0.0,85
+creative_self_efficacy,decision_tree,categorical__IC176Q05JA_About once or twice a month,0.0,0.0,86
+creative_self_efficacy,decision_tree,categorical__IC176Q05JA_About once or twice a week,0.0,0.0,87
+creative_self_efficacy,decision_tree,categorical__IC176Q05JA_About once or twice a year,0.0,0.0,88
+creative_self_efficacy,decision_tree,categorical__IC176Q05JA_Never or almost never,0.0,0.0,89
+creative_self_efficacy,decision_tree,categorical__IC176Q06JA_About once or twice a month,0.0,0.0,90
+creative_self_efficacy,decision_tree,categorical__IC176Q06JA_About once or twice a week,0.0,0.0,91
+creative_self_efficacy,decision_tree,categorical__IC176Q06JA_About once or twice a year,0.0,0.0,92
+creative_self_efficacy,decision_tree,categorical__IC176Q06JA_Never or almost never,0.0,0.0,93
+creative_self_efficacy,decision_tree,categorical__IC176Q07JA_About once or twice a month,0.0,0.0,94
+creative_self_efficacy,decision_tree,categorical__IC176Q07JA_About once or twice a week,0.0,0.0,95
+creative_self_efficacy,decision_tree,categorical__IC176Q07JA_About once or twice a year,0.0,0.0,96
+creative_self_efficacy,decision_tree,categorical__IC176Q07JA_Every day or almost every day,0.0,0.0,97
+creative_self_efficacy,decision_tree,categorical__IC176Q01JA_About once or twice a year,0.0,0.0,98
+creative_self_efficacy,decision_tree,categorical__IC176Q08JA_About once or twice a month,0.0,0.0,99
+creative_self_efficacy,decision_tree,categorical__IC176Q08JA_About once or twice a week,0.0,0.0,100
+creative_self_efficacy,decision_tree,categorical__IC176Q08JA_About once or twice a year,0.0,0.0,101
+creative_self_efficacy,decision_tree,categorical__IC176Q08JA_Every day or almost every day,0.0,0.0,102
+creative_self_efficacy,decision_tree,categorical__IC176Q08JA_Never or almost never,0.0,0.0,103
+creative_self_efficacy,decision_tree,categorical__IC174Q01JA_About once or twice a month,0.0,0.0,104
+creative_self_efficacy,decision_tree,categorical__IC174Q01JA_About once or twice a week,0.0,0.0,105
+creative_self_efficacy,decision_tree,categorical__IC174Q01JA_About once or twice a year,0.0,0.0,106
+creative_self_efficacy,decision_tree,categorical__IC174Q01JA_Every day or almost every day,0.0,0.0,107
+creative_self_efficacy,decision_tree,categorical__IC174Q07JA_About once or twice a month,0.0,0.0,108
+creative_self_efficacy,decision_tree,categorical__IC174Q07JA_About once or twice a week,0.0,0.0,109
+creative_self_efficacy,decision_tree,categorical__IC174Q07JA_Every day or almost every day,0.0,0.0,110
+creative_self_efficacy,decision_tree,categorical__IC174Q08JA_About once or twice a month,0.0,0.0,111
+creative_self_efficacy,decision_tree,categorical__IC174Q08JA_Never or almost never,0.0,0.0,112
+creative_self_efficacy,decision_tree,categorical__IC174Q09JA_About once or twice a month,0.0,0.0,113
+creative_self_efficacy,decision_tree,categorical__IC174Q09JA_About once or twice a week,0.0,0.0,114
+creative_self_efficacy,decision_tree,categorical__IC174Q09JA_About once or twice a year,0.0,0.0,115
+creative_self_efficacy,decision_tree,categorical__IC174Q09JA_Never or almost never,0.0,0.0,116
+creative_self_efficacy,decision_tree,categorical__IC174Q10JA_About once or twice a month,0.0,0.0,117
+creative_self_efficacy,decision_tree,categorical__IC174Q10JA_About once or twice a week,0.0,0.0,118
+creative_self_efficacy,decision_tree,categorical__IC174Q10JA_About once or twice a year,0.0,0.0,119
+creative_self_efficacy,decision_tree,categorical__IC174Q10JA_Every day or almost every day,0.0,0.0,120
+creative_self_efficacy,decision_tree,categorical__IC174Q10JA_Never or almost never,0.0,0.0,121
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_About half of the time,0.0,0.0,122
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_Less than half of the time,0.0,0.0,123
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_More than half of the time,0.0,0.0,124
+creative_self_efficacy,decision_tree,categorical__ST322Q01JA_Not applicable,0.0,0.0,125
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_About half of the time,0.0,0.0,126
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_Less than half of the time,0.0,0.0,127
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_More than half of the time,0.0,0.0,128
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_Never or almost never,0.0,0.0,129
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_Never or almost never,0.0,0.0,130
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_Not applicable,0.0,0.0,131
+creative_self_efficacy,decision_tree,categorical__IC179Q01JA_Agree,0.0,0.0,132
+creative_self_efficacy,decision_tree,categorical__IC179Q01JA_Disagree,0.0,0.0,133
+creative_self_efficacy,decision_tree,categorical__IC179Q01JA_Strongly agree,0.0,0.0,134
+creative_self_efficacy,decision_tree,categorical__IC179Q01JA_Strongly disagree,0.0,0.0,135
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_Less than half of the time,0.0,0.0,136
+creative_self_efficacy,decision_tree,categorical__IC179Q03JA_Disagree,0.0,0.0,137
+creative_self_efficacy,decision_tree,categorical__IC179Q03JA_Strongly agree,0.0,0.0,138
+creative_self_efficacy,decision_tree,categorical__IC179Q03JA_Strongly disagree,0.0,0.0,139
+creative_self_efficacy,decision_tree,categorical__IC179Q04JA_Agree,0.0,0.0,140
+creative_self_efficacy,decision_tree,categorical__IC179Q04JA_Disagree,0.0,0.0,141
+creative_self_efficacy,decision_tree,categorical__IC179Q04JA_Strongly agree,0.0,0.0,142
+creative_self_efficacy,decision_tree,categorical__IC179Q04JA_Strongly disagree,0.0,0.0,143
+creative_self_efficacy,decision_tree,categorical__IC179Q05JA_Agree,0.0,0.0,144
+creative_self_efficacy,decision_tree,categorical__IC179Q05JA_Disagree,0.0,0.0,145
+creative_self_efficacy,decision_tree,categorical__IC179Q05JA_Strongly agree,0.0,0.0,146
+creative_self_efficacy,decision_tree,categorical__IC179Q05JA_Strongly disagree,0.0,0.0,147
+creative_self_efficacy,decision_tree,categorical__IC179Q06JA_Agree,0.0,0.0,148
+creative_self_efficacy,decision_tree,categorical__IC179Q06JA_Disagree,0.0,0.0,149
+creative_self_efficacy,decision_tree,categorical__IC179Q06JA_Strongly agree,0.0,0.0,150
+creative_self_efficacy,decision_tree,categorical__IC179Q06JA_Strongly disagree,0.0,0.0,151
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_All or almost all of the time,0.0,0.0,152
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_About half of the time,0.0,0.0,153
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_Not applicable,0.0,0.0,154
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_Never or almost never,0.0,0.0,155
+creative_self_efficacy,decision_tree,categorical__IC180Q03JA_Agree,0.0,0.0,156
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_More than half of the time,0.0,0.0,157
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_Less than half of the time,0.0,0.0,158
+creative_self_efficacy,decision_tree,categorical__IC180Q03JA_Strongly disagree,0.0,0.0,159
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_All or almost all of the time,0.0,0.0,160
+creative_self_efficacy,decision_tree,categorical__ST322Q07JA_More than half of the time,0.0,0.0,161
+creative_self_efficacy,decision_tree,categorical__ST322Q06JA_About half of the time,0.0,0.0,162
+creative_self_efficacy,decision_tree,categorical__IC180Q07JA_Strongly disagree,0.0,0.0,163
+creative_self_efficacy,decision_tree,numeric__weekday_social_network_browsing_level,0.0,0.0,164
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_Not applicable,0.0,0.0,165
+creative_self_efficacy,decision_tree,categorical__IC180Q08JA_Strongly agree,0.0,0.0,166
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_Never or almost never,0.0,0.0,167
+creative_self_efficacy,decision_tree,numeric__weekday_internet_entertainment_level,0.0,0.0,168
+creative_self_efficacy,decision_tree,categorical__IC182Q01JA_Disagree,0.0,0.0,169
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_More than half of the time,0.0,0.0,170
+creative_self_efficacy,decision_tree,categorical__IC182Q01JA_Strongly disagree,0.0,0.0,171
+creative_self_efficacy,decision_tree,categorical__CNT_New Zealand,0.0,0.0,172
+creative_self_efficacy,decision_tree,categorical__IC182Q02JA_Disagree,0.0,0.0,173
+creative_self_efficacy,decision_tree,categorical__IC182Q02JA_Strongly agree,0.0,0.0,174
+creative_self_efficacy,decision_tree,categorical__IC182Q02JA_Strongly disagree,0.0,0.0,175
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_Less than half of the time,0.0,0.0,176
+creative_self_efficacy,decision_tree,categorical__IC182Q03JA_Disagree,0.0,0.0,177
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_All or almost all of the time,0.0,0.0,178
+creative_self_efficacy,decision_tree,categorical__IC182Q03JA_Strongly disagree,0.0,0.0,179
+creative_self_efficacy,decision_tree,categorical__SC190Q09JA_No,0.0,0.0,180
+creative_self_efficacy,decision_tree,categorical__SC190Q09JA_Yes,0.0,0.0,181
+creative_self_efficacy,decision_tree,categorical__CNT_Albania,0.0,0.0,182
+creative_self_efficacy,decision_tree,categorical__CNT_Argentina,0.0,0.0,183
+creative_self_efficacy,decision_tree,categorical__CNT_Australia,0.0,0.0,184
+creative_self_efficacy,decision_tree,categorical__CNT_Austria,0.0,0.0,185
+creative_self_efficacy,decision_tree,categorical__CNT_Baku (Azerbaijan),0.0,0.0,186
+creative_self_efficacy,decision_tree,categorical__CNT_Belgium,0.0,0.0,187
+creative_self_efficacy,decision_tree,categorical__CNT_Brazil,0.0,0.0,188
+creative_self_efficacy,decision_tree,categorical__CNT_Brunei Darussalam,0.0,0.0,189
+creative_self_efficacy,decision_tree,categorical__CNT_Bulgaria,0.0,0.0,190
+creative_self_efficacy,decision_tree,categorical__CNT_Canada,0.0,0.0,191
+creative_self_efficacy,decision_tree,categorical__CNT_Chile,0.0,0.0,192
+creative_self_efficacy,decision_tree,categorical__CNT_Chinese Taipei,0.0,0.0,193
+creative_self_efficacy,decision_tree,categorical__ST322Q04JA_About half of the time,0.0,0.0,194
+creative_self_efficacy,decision_tree,categorical__CNT_Costa Rica,0.0,0.0,195
+creative_self_efficacy,decision_tree,categorical__CNT_Croatia,0.0,0.0,196
+creative_self_efficacy,decision_tree,categorical__CNT_Czech Republic,0.0,0.0,197
+creative_self_efficacy,decision_tree,categorical__CNT_Denmark,0.0,0.0,198
+creative_self_efficacy,decision_tree,categorical__CNT_Dominican Republic,0.0,0.0,199
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_Not applicable,0.0,0.0,200
+creative_self_efficacy,decision_tree,categorical__CNT_Estonia,0.0,0.0,201
+creative_self_efficacy,decision_tree,categorical__CNT_Finland,0.0,0.0,202
+creative_self_efficacy,decision_tree,categorical__CNT_France,0.0,0.0,203
+creative_self_efficacy,decision_tree,categorical__CNT_Georgia,0.0,0.0,204
+creative_self_efficacy,decision_tree,categorical__CNT_Germany,0.0,0.0,205
+creative_self_efficacy,decision_tree,categorical__CNT_Greece,0.0,0.0,206
+creative_self_efficacy,decision_tree,categorical__CNT_Hong Kong (China),0.0,0.0,207
+creative_self_efficacy,decision_tree,categorical__CNT_Hungary,0.0,0.0,208
+creative_self_efficacy,decision_tree,categorical__CNT_Iceland,0.0,0.0,209
+creative_self_efficacy,decision_tree,categorical__CNT_Indonesia,0.0,0.0,210
+creative_self_efficacy,decision_tree,categorical__CNT_Ireland,0.0,0.0,211
+creative_self_efficacy,decision_tree,categorical__CNT_Italy,0.0,0.0,212
+creative_self_efficacy,decision_tree,categorical__CNT_Jamaica,0.0,0.0,213
+creative_self_efficacy,decision_tree,categorical__CNT_Jordan,0.0,0.0,214
+creative_self_efficacy,decision_tree,categorical__CNT_Kazakhstan,0.0,0.0,215
+creative_self_efficacy,decision_tree,categorical__CNT_Korea,0.0,0.0,216
+creative_self_efficacy,decision_tree,categorical__CNT_Kosovo,0.0,0.0,217
+creative_self_efficacy,decision_tree,categorical__CNT_Latvia,0.0,0.0,218
+creative_self_efficacy,decision_tree,categorical__CNT_Lithuania,0.0,0.0,219
+creative_self_efficacy,decision_tree,categorical__CNT_Macao (China),0.0,0.0,220
+creative_self_efficacy,decision_tree,categorical__CNT_Malaysia,0.0,0.0,221
+creative_self_efficacy,decision_tree,categorical__CNT_Malta,0.0,0.0,222
+creative_self_efficacy,decision_tree,categorical__CNT_Mexico,0.0,0.0,223
+creative_self_efficacy,decision_tree,categorical__CNT_Mongolia,0.0,0.0,224
+creative_self_efficacy,decision_tree,categorical__CNT_Montenegro,0.0,0.0,225
+creative_self_efficacy,decision_tree,categorical__CNT_Morocco,0.0,0.0,226
+creative_self_efficacy,decision_tree,categorical__CNT_Netherlands,0.0,0.0,227
+creative_self_efficacy,decision_tree,categorical__CNT_Slovenia,0.0,0.0,228
+creative_self_efficacy,decision_tree,categorical__CNT_Spain,0.0,0.0,229
+creative_self_efficacy,decision_tree,categorical__CNT_Switzerland,0.0,0.0,230
+creative_self_efficacy,decision_tree,categorical__CNT_Thailand,0.0,0.0,231
+creative_self_efficacy,decision_tree,categorical__CNT_Türkiye,0.0,0.0,232
+creative_self_efficacy,decision_tree,categorical__CNT_Ukrainian regions (18 of 27),0.0,0.0,233
+creative_self_efficacy,decision_tree,categorical__CNT_United Arab Emirates,0.0,0.0,234
+creative_self_efficacy,decision_tree,categorical__CNT_United Kingdom,0.0,0.0,235
+creative_self_efficacy,decision_tree,categorical__CNT_Uruguay,0.0,0.0,236
+creative_self_efficacy,decision_tree,categorical__CNT_Uzbekistan,0.0,0.0,237
+creative_self_efficacy,decision_tree,categorical__ST004D01T_Female,0.0,0.0,238
+creative_self_efficacy,decision_tree,categorical__ST004D01T_Male,0.0,0.0,239
+creative_self_efficacy,decision_tree,categorical__IMMIG_First-Generation student,0.0,0.0,240
+creative_self_efficacy,decision_tree,categorical__IMMIG_Native student,0.0,0.0,241
+creative_self_efficacy,decision_tree,categorical__CNT_Singapore,0.0,0.0,242
+creative_self_efficacy,decision_tree,categorical__CNT_Slovak Republic,0.0,0.0,243
+creative_self_efficacy,decision_tree,numeric__weekday_practical_information_level,0.0,0.0,244
+creative_self_efficacy,decision_tree,numeric__weekday_social_communication_level,0.0,0.0,245
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_Never or almost never,0.0,0.0,246
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_More than half of the time,0.0,0.0,247
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_Less than half of the time,0.0,0.0,248
+creative_self_efficacy,decision_tree,numeric__weekend_social_network_browsing_level,0.0,0.0,249
+creative_self_efficacy,decision_tree,numeric__weekend_internet_entertainment_level,0.0,0.0,250
+creative_self_efficacy,decision_tree,numeric__weekend_practical_information_level,0.0,0.0,251
+creative_self_efficacy,decision_tree,numeric__weekend_social_communication_level,0.0,0.0,252
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_All or almost all of the time,0.0,0.0,253
+creative_self_efficacy,decision_tree,categorical__ST322Q03JA_About half of the time,0.0,0.0,254
+creative_self_efficacy,decision_tree,numeric__DIGDVPOL,0.0,0.0,255
+creative_self_efficacy,decision_tree,categorical__ST322Q02JA_Not applicable,0.0,0.0,256
+creative_self_efficacy,decision_tree,categorical__CNT_North Macedonia,0.0,0.0,257
+creative_self_efficacy,decision_tree,categorical__IMMIG_Second-Generation student,0.0,0.0,258

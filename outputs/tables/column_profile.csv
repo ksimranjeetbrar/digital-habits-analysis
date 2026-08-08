@@ -1,0 +1,79 @@
+column,dtype,non_missing_count,missing_count,missing_percent,unique_non_missing,sample_values
+EXPWB,float64,86283,527461,85.94153262598087,491,-1.2332 | -0.6187 | 1.0514 | -3.0779 | -0.9209
+CREATOPN,float64,89488,524256,85.41932792825673,15422,-0.5447 | -0.0946 | 0.2437 | -0.9296 | 0.0427
+LIFESAT,float64,106752,506992,82.60642873901823,16421,-1.2056 | -0.7404 | 2.766 | -1.5059 | -0.5456
+ST307Q07JA,category,259022,354722,57.796410229672304,5,Neither agree nor disagree | Strongly agree | Strongly disagree | Agree | Disagree
+ST307Q10JA,category,259655,354089,57.693272765192006,5,Strongly disagree | Agree | Disagree | Strongly agree | Neither agree nor disagree
+ST307Q03JA,category,259969,353775,57.64211136890951,5,Strongly agree | Agree | Strongly disagree | Neither agree nor disagree | Disagree
+ST309Q02JA,category,276334,337410,54.97569019004666,5,Strongly agree | Strongly disagree | Agree | Disagree | Neither agree nor disagree
+DIGDVPOL,float64,293848,319896,52.12205740504184,1431,0.522 | -0.4729 | 1.1884 | 0.5587 | 1.3483
+IC178Q02JA,category,314250,299494,48.797870121744566,6,Less than 1 hour a day | More than 5 hours and up to 7 hours a day | More than 7 hours a day | More than 3 hours and up to 5 hours a day | Between 1 and 3 hours a day
+IC178Q04JA,category,314286,299458,48.79200448395422,6,No time at all | More than 3 hours and up to 5 hours a day | More than 5 hours and up to 7 hours a day | More than 7 hours a day | Less than 1 hour a day
+IC178Q07JA,category,314606,299138,48.73986548137334,6,More than 7 hours a day | More than 5 hours and up to 7 hours a day | Less than 1 hour a day | More than 3 hours and up to 5 hours a day | Between 1 and 3 hours a day
+IC178Q06JA,category,314863,298881,48.697991344925576,6,More than 3 hours and up to 5 hours a day | More than 7 hours a day | More than 5 hours and up to 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day
+IC180Q07JA,category,314919,298825,48.68886701947392,4,Agree | Strongly agree | Disagree | Strongly disagree
+IC178Q03JA,category,315708,298036,48.560311791235435,6,Between 1 and 3 hours a day | More than 5 hours and up to 7 hours a day | More than 7 hours a day | More than 3 hours and up to 5 hours a day | Less than 1 hour a day
+IC180Q03JA,category,315983,297761,48.515504835892486,4,Agree | Strongly agree | Disagree | Strongly disagree
+IC178Q05JA,category,316070,297674,48.50132954456581,6,No time at all | More than 5 hours and up to 7 hours a day | More than 7 hours a day | More than 3 hours and up to 5 hours a day | Less than 1 hour a day
+IC180Q02JA,category,317183,296561,48.319983576214184,4,Agree | Disagree | Strongly disagree | Strongly agree
+IC178Q01JA,category,317333,296411,48.2955434187544,6,Between 1 and 3 hours a day | More than 7 hours a day | More than 5 hours and up to 7 hours a day | Less than 1 hour a day | More than 3 hours and up to 5 hours a day
+IC180Q08JA,category,317642,296102,48.24519669438724,4,Agree | Disagree | Strongly agree | Strongly disagree
+IC179Q04JA,category,321786,291958,47.56999661096483,4,Agree | Strongly agree | Strongly disagree | Disagree
+IC182Q02JA,category,321983,291761,47.53789853750098,4,Agree | Strongly agree | Disagree | Strongly disagree
+IC182Q03JA,category,322211,291533,47.5007494981621,4,Strongly agree | Agree | Disagree | Strongly disagree
+IC179Q05JA,category,322250,291494,47.494395057222555,4,Agree | Disagree | Strongly agree | Strongly disagree
+IC182Q01JA,category,322568,291176,47.44258192340781,4,Agree | Disagree | Strongly agree | Strongly disagree
+IC179Q06JA,category,322780,290964,47.40803983419797,4,Agree | Strongly agree | Strongly disagree | Disagree
+IC179Q03JA,category,323318,290426,47.32038113610887,4,Agree | Disagree | Strongly agree | Strongly disagree
+IC174Q08JA,category,323485,290259,47.29317109413697,5,About once or twice a week | Every day or almost every day | Never or almost never | About once or twice a month | About once or twice a year
+IC177Q04JA,category,323572,290172,47.27899580281029,6,More than 5 hours and up to 7 hours a day | More than 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day | No time at all
+IC177Q02JA,category,323794,289950,47.24282436976981,6,More than 5 hours and up to 7 hours a day | Less than 1 hour a day | More than 3 hours and up to 5 hours a day | Between 1 and 3 hours a day | More than 7 hours a day
+IC176Q04JA,category,323839,289905,47.23549232253187,5,About once or twice a week | About once or twice a month | Never or almost never | Every day or almost every day | About once or twice a year
+IC176Q03JA,category,323866,289878,47.231093094189106,5,About once or twice a week | About once or twice a month | Never or almost never | About once or twice a year | Every day or almost every day
+IC176Q06JA,category,323923,289821,47.22180583435439,5,About once or twice a month | Every day or almost every day | Never or almost never | About once or twice a week | About once or twice a year
+IC177Q07JA,category,324378,289366,47.1476706900597,6,More than 5 hours and up to 7 hours a day | More than 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day | No time at all
+IC176Q08JA,category,324704,289040,47.094554081180426,5,Every day or almost every day | Never or almost never | About once or twice a week | About once or twice a year | About once or twice a month
+IC174Q10JA,category,324728,289016,47.09064365598687,5,Every day or almost every day | Never or almost never | About once or twice a week | About once or twice a year | About once or twice a month
+IC177Q06JA,category,324843,288901,47.071906201934354,6,More than 5 hours and up to 7 hours a day | More than 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day | More than 3 hours and up to 5 hours a day
+IC176Q02JA,category,324965,288779,47.052028207200394,5,About once or twice a week | Every day or almost every day | Never or almost never | About once or twice a year | About once or twice a month
+IC176Q05JA,category,325224,288520,47.0098282019865,5,About once or twice a year | About once or twice a month | About once or twice a week | Never or almost never | Every day or almost every day
+IC177Q03JA,category,325346,288398,46.989950207252534,6,More than 3 hours and up to 5 hours a day | No time at all | More than 5 hours and up to 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day
+IC176Q07JA,category,325361,288383,46.987506191506554,5,About once or twice a month | Every day or almost every day | About once or twice a week | Never or almost never | About once or twice a year
+IC177Q05JA,category,325441,288303,46.974471440861336,6,More than 3 hours and up to 5 hours a day | More than 7 hours a day | Less than 1 hour a day | Between 1 and 3 hours a day | More than 5 hours and up to 7 hours a day
+IC174Q09JA,category,325687,288057,46.93438958262728,5,About once or twice a week | Every day or almost every day | Never or almost never | About once or twice a year | About once or twice a month
+IC174Q07JA,category,326062,287682,46.873289188977814,5,Never or almost never | About once or twice a week | About once or twice a year | Every day or almost every day | About once or twice a month
+IC179Q01JA,category,326475,287269,46.80599728877187,4,Disagree | Strongly disagree | Strongly agree | Agree
+IC177Q01JA,category,326784,286960,46.755650564404704,6,Less than 1 hour a day | More than 3 hours and up to 5 hours a day | More than 5 hours and up to 7 hours a day | Between 1 and 3 hours a day | More than 7 hours a day
+IC176Q01JA,category,327411,286333,46.65349070622279,5,About once or twice a week | About once or twice a month | Every day or almost every day | Never or almost never | About once or twice a year
+IC174Q01JA,category,329103,284641,46.37780573007638,5,Never or almost never | About once or twice a month | About once or twice a year | About once or twice a week | Every day or almost every day
+PERSEVAGR,float64,347150,266594,43.437328918897784,35071,-0.7656 | -0.5132 | 0.9197 | -0.2384 | 0.2723
+ST322Q06JA,category,444857,168887,27.51749915274121,6,Never or almost never | About half of the time | More than half of the time | All or almost all of the time | Not applicable
+ST322Q03JA,category,445030,168714,27.48931150447092,6,About half of the time | Never or almost never | Less than half of the time | All or almost all of the time | Not applicable
+ST322Q04JA,category,445087,168657,27.480024244636198,6,About half of the time | Never or almost never | Not applicable | Less than half of the time | More than half of the time
+ST322Q07JA,category,445637,168107,27.39041033395031,6,Never or almost never | About half of the time | All or almost all of the time | Not applicable | Less than half of the time
+ST322Q02JA,category,446090,167654,27.316601058421753,6,All or almost all of the time | About half of the time | Less than half of the time | Never or almost never | Not applicable
+ST322Q01JA,category,447703,166041,27.0537878985375,6,All or almost all of the time | About half of the time | Never or almost never | Not applicable | More than half of the time
+CREATEFF,float64,464114,149630,24.37987173805365,31362,2.4021 | -0.4909 | -0.7475 | 2.3107 | 0.3045
+STUBEHA,float64,505557,108187,17.627382100680414,5092,-0.9198 | -0.1936 | -2.0719 | -0.501 | -0.6199
+DIGPREP,float64,508448,105296,17.15633879923877,5421,0.5908 | 0.0988 | -0.8981 | 0.0419 | 3.0051
+STRATIO,float64,516255,97489,15.88431007064835,12958,11.0789 | 20.973 | 13.24 | 9.2667 | 16.3784
+NEGSCLIM,float64,519242,94502,15.397625068432442,1995,-0.4315 | 0.3386 | -0.9382 | -1.6916 | -0.6145
+SCHSIZE,float64,534313,79431,12.942040981256028,2647,421.0 | 776.0 | 331.0 | 139.0 | 606.0
+OPENCUL,float64,538101,75643,12.324845538204855,6057,0.4217 | -0.545 | 1.2274 | 1.0318 | -0.4327
+SC190Q09JA,category,567600,46144,7.5184441721629875,2,No | Yes
+IMMIG,category,569045,44699,7.2830039886336975,3,Native student | Second-Generation student | First-Generation student
+ST250Q05JA,category,582810,30934,5.040212205740504,2,No | Yes
+ST250Q02JA,category,583643,30101,4.904487864647149,2,Yes | No
+ST250Q04JA,category,585263,28481,4.6405341640814415,2,Yes | No
+ESCS,float64,588276,25468,4.149612867905837,55630,1.1112 | -3.0507 | -0.1867 | -3.2198 | -1.0548
+GRADE,float64,589296,24448,3.98341979717928,8,0.0 | -1.0 | -2.0 | 1.0 | -3.0
+ST004D01T,category,613665,79,0.012871816262154907,2,Female | Male
+Option_CT,category,613744,0,0.0,2,Yes | No
+CNT,category,613744,0,0.0,80,Albania | Baku (Azerbaijan) | Argentina | Australia | Austria
+Option_WBQ,category,613744,0,0.0,2,No | Yes
+AGE,float64,613744,0,0.0,16,16.0 | 16.25 | 15.75 | 15.83 | 16.33
+CNTRYID,category,613744,0,0.0,80,Albania | Baku (Azerbaijan) | Argentina | Australia | Austria
+CNTSCHID,float64,613744,0,0.0,21629,800282.0 | 800115.0 | 800242.0 | 800245.0 | 800285.0
+CNTSTUID,float64,613744,0,0.0,613744,800001.0 | 800002.0 | 800003.0 | 800005.0 | 800006.0
+OECD,category,613744,0,0.0,2,No | Yes
+Option_ICTQ,category,613744,0,0.0,2,Yes | No

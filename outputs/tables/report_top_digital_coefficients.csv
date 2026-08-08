@@ -1,0 +1,21 @@
+target,target_label,model,feature,effect_value,importance,rank,feature_name,feature_label,absolute_coefficient,digital_rank
+persistence,Persistence,ridge,numeric__weekday_tutorials_level,0.0181,0.0180907388746698,137,weekday_tutorials_level,Weekday tutorials,0.0181,5
+persistence,Persistence,ridge,numeric__weekday_internet_entertainment_level,-0.0253,0.0253077317734129,116,weekday_internet_entertainment_level,Weekday internet entertainment,0.0253,3
+persistence,Persistence,ridge,numeric__weekend_gaming_level,-0.0346,0.0346482655607432,97,weekend_gaming_level,Weekend gaming,0.0346,2
+persistence,Persistence,ridge,numeric__weekday_gaming_level,-0.0361,0.036146633993345,95,weekday_gaming_level,Weekday gaming,0.0361,1
+persistence,Persistence,ridge,numeric__weekend_internet_entertainment_level,-0.0215,0.021541019748468,123,weekend_internet_entertainment_level,Weekend internet entertainment,0.0215,4
+attention_control,Attention control,ridge,numeric__weekend_gaming_level,-0.0518,0.0518113930213989,78,weekend_gaming_level,Weekend gaming,0.0518,1
+attention_control,Attention control,ridge,numeric__weekday_gaming_level,-0.021,0.0209857750459983,143,weekday_gaming_level,Weekday gaming,0.021,5
+attention_control,Attention control,ridge,numeric__weekday_practical_information_level,0.0216,0.02159162493866,138,weekday_practical_information_level,Weekday practical information,0.0216,4
+attention_control,Attention control,ridge,numeric__weekend_social_network_browsing_level,-0.0231,0.0231395807122264,130,weekend_social_network_browsing_level,Weekend social-network browsing,0.0231,3
+attention_control,Attention control,ridge,numeric__weekday_social_network_browsing_level,-0.0276,0.027553860671121,112,weekday_social_network_browsing_level,Weekday social-network browsing,0.0276,2
+life_satisfaction,Life satisfaction,ridge,numeric__weekend_tutorials_level,-0.0246,0.0245966457618755,97,weekend_tutorials_level,Weekend tutorials,0.0246,1
+life_satisfaction,Life satisfaction,ridge,numeric__weekend_internet_entertainment_level,-0.0194,0.0193915407610876,110,weekend_internet_entertainment_level,Weekend internet entertainment,0.0194,2
+life_satisfaction,Life satisfaction,ridge,numeric__weekday_internet_entertainment_level,-0.0189,0.0189424420463311,113,weekday_internet_entertainment_level,Weekday internet entertainment,0.0189,3
+life_satisfaction,Life satisfaction,ridge,numeric__weekend_social_communication_level,0.0149,0.0149182058777133,125,weekend_social_communication_level,Weekend social communication,0.0149,4
+life_satisfaction,Life satisfaction,ridge,numeric__weekend_practical_information_level,0.0146,0.014629834554322,127,weekend_practical_information_level,Weekend practical information,0.0146,5
+creative_self_efficacy,Creative self-efficacy,ridge,numeric__weekend_gaming_level,-0.0219,0.0218612513214037,131,weekend_gaming_level,Weekend gaming,0.0219,2
+creative_self_efficacy,Creative self-efficacy,ridge,numeric__weekend_content_creation_level,0.0194,0.0194317876423763,140,weekend_content_creation_level,Weekend content creation,0.0194,3
+creative_self_efficacy,Creative self-efficacy,ridge,numeric__weekday_tutorials_level,0.0163,0.0163313166174025,149,weekday_tutorials_level,Weekday tutorials,0.0163,4
+creative_self_efficacy,Creative self-efficacy,ridge,numeric__weekday_content_creation_level,0.0345,0.0344703269829912,102,weekday_content_creation_level,Weekday content creation,0.0345,1
+creative_self_efficacy,Creative self-efficacy,ridge,numeric__weekend_social_network_browsing_level,-0.0162,0.0161848302730675,152,weekend_social_network_browsing_level,Weekend social-network browsing,0.0162,5

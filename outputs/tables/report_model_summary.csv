@@ -1,0 +1,5 @@
+target,target_label,testing_rows,baseline_mae,ridge_mae,ridge_rmse,ridge_r2,ridge_prediction_spearman,tree_mae,tree_rmse,tree_r2,tree_prediction_spearman,ridge_mae_improvement_vs_baseline_percent,controls_only_r2,combined_r2,digital_only_r2,r2_gain_vs_controls
+persistence,Persistence,50633,0.7105,0.6619,0.9316,0.1216,0.3567,0.6849,0.9603,0.0667,0.2526,6.8386,0.0353,0.1216,0.0999,0.0864
+attention_control,Attention control,50609,1.0379,0.9503,1.138,0.1136,0.3273,0.9906,1.1753,0.0546,0.2255,8.4449,0.0799,0.1136,0.0547,0.0338
+life_satisfaction,Life satisfaction,21303,0.828,0.7876,1.0727,0.0958,0.3013,0.8003,1.091,0.0647,0.2383,4.8783,0.0474,0.0958,0.0644,0.0484
+creative_self_efficacy,Creative self-efficacy,49462,0.765,0.7229,0.9688,0.1006,0.3088,0.7438,0.9928,0.0554,0.2182,5.4969,0.0408,0.1006,0.0753,0.0598

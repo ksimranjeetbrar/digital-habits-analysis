@@ -1,0 +1,49 @@
+predictor,outcome,complete_cases,spearman_correlation
+Weekend social-network browsing,Attention control,145360,-0.14394840881858167
+Weekday social-network browsing,Attention control,149498,-0.12846797915641078
+Weekday tutorials,Creative self-efficacy,279646,0.123908258546531
+Weekend tutorials,Creative self-efficacy,273020,0.11892593253340251
+Weekday content creation,Creative self-efficacy,279378,0.11497692185106359
+Weekday social-network browsing,Persistence,229788,-0.11411767549966935
+Weekend content creation,Creative self-efficacy,272837,0.11252702879504667
+Weekend social-network browsing,Persistence,223404,-0.10788696413213492
+Weekday gaming,Persistence,231485,-0.10116294315925538
+Weekday social communication,Persistence,230724,-0.09610340317630241
+Weekend internet entertainment,Attention control,145929,-0.09467509780596396
+Weekend gaming,Attention control,146622,-0.08946183698440058
+Weekend gaming,Persistence,225248,-0.08876328719489561
+Weekend social communication,Persistence,224402,-0.08844698945743433
+Weekday internet entertainment,Persistence,230554,-0.08657490704385672
+Weekday internet entertainment,Attention control,150160,-0.08400893781936533
+Weekend internet entertainment,Persistence,224200,-0.08057688269502195
+Weekday gaming,Attention control,150734,-0.0640618149754842
+Weekend social communication,Attention control,146121,-0.06155309449016103
+Weekend social communication,Creative self-efficacy,273819,0.06098743867268727
+Weekday social communication,Creative self-efficacy,280262,0.060229515611425956
+Weekday social communication,Attention control,150263,-0.05721016067394227
+Weekday content creation,Persistence,230380,-0.057194257123406284
+Weekend content creation,Persistence,223743,-0.056543223710744495
+Weekday internet entertainment,Creative self-efficacy,279903,0.0533642663115877
+Weekend internet entertainment,Creative self-efficacy,273455,0.049583653223113616
+Weekend internet entertainment,Life satisfaction,64972,-0.04556608480126401
+Weekday internet entertainment,Life satisfaction,67133,-0.041729705451168955
+Weekend social-network browsing,Life satisfaction,64859,-0.03931678435795602
+Weekday social-network browsing,Life satisfaction,66973,-0.03552819853697767
+Weekday social-network browsing,Creative self-efficacy,278604,0.0345524045284458
+Weekday tutorials,Attention control,149992,0.03234577764887419
+Weekday content creation,Attention control,149782,0.02937835931184741
+Weekend tutorials,Attention control,145590,0.0289489588850163
+Weekday social communication,Life satisfaction,67120,-0.02779620133004095
+Weekend content creation,Attention control,145515,0.0264868099420161
+Weekend social-network browsing,Creative self-efficacy,272256,0.024273305345112503
+Weekend social communication,Life satisfaction,65059,-0.02419319790170813
+Weekend gaming,Creative self-efficacy,274415,-0.019386614569584133
+Weekday gaming,Creative self-efficacy,280716,-0.01521520522618369
+Weekday gaming,Life satisfaction,67424,-0.014090877912360055
+Weekend tutorials,Persistence,223719,-0.013376531794420166
+Weekend content creation,Life satisfaction,64917,-0.01306341597871697
+Weekend gaming,Life satisfaction,65287,-0.008326734067722712
+Weekend tutorials,Life satisfaction,64892,-0.0077335415772704875
+Weekday content creation,Life satisfaction,67150,-0.007543844072521504
+Weekday tutorials,Persistence,230375,-0.0013820574961987844
+Weekday tutorials,Life satisfaction,67090,0.00013854183765806566

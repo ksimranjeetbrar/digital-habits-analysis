@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large source and generated datasets
+data/external/
+data/raw/
+data/interim/
+data/processed/
+
+# Trained model files
+outputs/models/
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db

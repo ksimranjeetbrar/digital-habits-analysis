@@ -1,0 +1,16 @@
+feature,non_missing_count,missing_percent
+weekday_gaming_level,326784,46.76
+weekend_gaming_level,317333,48.3
+weekday_social_network_browsing_level,323794,47.24
+weekend_social_network_browsing_level,314250,48.8
+weekday_internet_entertainment_level,325346,46.99
+weekend_internet_entertainment_level,315708,48.56
+weekday_practical_information_level,323572,47.28
+weekend_practical_information_level,314286,48.79
+weekday_social_communication_level,325441,46.97
+weekend_social_communication_level,316070,48.5
+weekday_tutorials_level,324843,47.07
+weekend_tutorials_level,314863,48.7
+weekday_content_creation_level,324378,47.15
+weekend_content_creation_level,314606,48.74
+attention_control_from_distraction,276334,54.98

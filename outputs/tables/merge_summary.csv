@@ -1,0 +1,8 @@
+metric,value
+student_rows_before_merge,613744.0
+school_rows,21629.0
+matched_student_rows,613744.0
+unmatched_student_rows,0.0
+match_rate_percent,100.0
+merged_rows,613744.0
+merged_columns,78.0

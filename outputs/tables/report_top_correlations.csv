@@ -1,0 +1,21 @@
+predictor,target_label,outcome,complete_cases,spearman_correlation,target,absolute_correlation,correlation_rank
+Weekend gaming,Persistence,Persistence,225248,-0.0888,persistence,0.0888,5
+Weekday gaming,Persistence,Persistence,231485,-0.1012,persistence,0.1012,3
+Weekend social-network browsing,Persistence,Persistence,223404,-0.1079,persistence,0.1079,2
+Weekday social-network browsing,Persistence,Persistence,229788,-0.1141,persistence,0.1141,1
+Weekday social communication,Persistence,Persistence,230724,-0.0961,persistence,0.0961,4
+Weekend social-network browsing,Attention control,Attention control,145360,-0.1439,attention_control,0.1439,1
+Weekday internet entertainment,Attention control,Attention control,150160,-0.084,attention_control,0.084,5
+Weekend gaming,Attention control,Attention control,146622,-0.0895,attention_control,0.0895,4
+Weekend internet entertainment,Attention control,Attention control,145929,-0.0947,attention_control,0.0947,3
+Weekday social-network browsing,Attention control,Attention control,149498,-0.1285,attention_control,0.1285,2
+Weekend internet entertainment,Life satisfaction,Life satisfaction,64972,-0.0456,life_satisfaction,0.0456,1
+Weekday internet entertainment,Life satisfaction,Life satisfaction,67133,-0.0417,life_satisfaction,0.0417,2
+Weekend social-network browsing,Life satisfaction,Life satisfaction,64859,-0.0393,life_satisfaction,0.0393,3
+Weekday social-network browsing,Life satisfaction,Life satisfaction,66973,-0.0355,life_satisfaction,0.0355,4
+Weekday social communication,Life satisfaction,Life satisfaction,67120,-0.0278,life_satisfaction,0.0278,5
+Weekend tutorials,Creative self-efficacy,Creative self-efficacy,273020,0.1189,creative_self_efficacy,0.1189,2
+Weekday content creation,Creative self-efficacy,Creative self-efficacy,279378,0.115,creative_self_efficacy,0.115,3
+Weekend content creation,Creative self-efficacy,Creative self-efficacy,272837,0.1125,creative_self_efficacy,0.1125,4
+Weekday tutorials,Creative self-efficacy,Creative self-efficacy,279646,0.1239,creative_self_efficacy,0.1239,1
+Weekend social communication,Creative self-efficacy,Creative self-efficacy,273819,0.061,creative_self_efficacy,0.061,5

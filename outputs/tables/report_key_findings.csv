@@ -1,0 +1,5 @@
+target,target_label,testing_rows,ridge_r2,tree_r2,controls_only_r2,digital_only_r2,combined_r2,r2_gain_vs_controls,strongest_bivariate_predictor,strongest_spearman,correlation_complete_cases,strongest_adjusted_digital_feature,adjusted_ridge_coefficient
+persistence,Persistence,50633,0.1216,0.0667,0.0353,0.0999,0.1216,0.0864,Weekday social-network browsing,-0.1141,229788,Weekday gaming,-0.0361
+attention_control,Attention control,50609,0.1136,0.0546,0.0799,0.0547,0.1136,0.0338,Weekend social-network browsing,-0.1439,145360,Weekend gaming,-0.0518
+life_satisfaction,Life satisfaction,21303,0.0958,0.0647,0.0474,0.0644,0.0958,0.0484,Weekend internet entertainment,-0.0456,64972,Weekend tutorials,-0.0246
+creative_self_efficacy,Creative self-efficacy,49462,0.1006,0.0554,0.0408,0.0753,0.1006,0.0598,Weekday tutorials,0.1239,279646,Weekday content creation,0.0345
